@@ -1,0 +1,42 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Пациенты · Symphony Study{% endblock %}
+
+{% block body %}
+    <div class="page-heading">
+        <div><p class="eyebrow">PATIENTS</p><h1>Пациенты</h1></div>
+        <a class="button button-primary" href="{{ path('app_patient_new') }}">Новый пациент</a>
+    </div>
+
+    <form class="filter-bar" method="get">
+        <input type="search" name="q" value="{{ query }}" placeholder="Фамилия, имя или номер карты">
+        <label class="check-inline"><input type="checkbox" name="archived" value="1" {{ include_archived ? 'checked' }}> Показать архив</label>
+        <button class="button" type="submit">Найти</button>
+    </form>
+
+    <section class="panel">
+        {% if patients is empty %}
+            <div class="empty-state"><h3>Ничего не найдено</h3><p>Измените фильтр или добавьте пациента.</p></div>
+        {% else %}
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Карта</th><th>ФИО</th><th>Дата рождения</th><th>Контакты</th><th></th></tr></thead>
+                    <tbody>
+                    {% for patient in patients %}
+                        <tr class="{{ patient.archived ? 'muted-row' }}">
+                            <td><code>{{ patient.medicalRecordNumber }}</code></td>
+                            <td>
+                                <strong>{{ patient.fullName }}</strong>
+                                {% if patient.archived %}<span class="badge">архив</span>{% endif %}
+                            </td>
+                            <td>{{ patient.birthDate|date('d.m.Y') }}</td>
+                            <td>{{ patient.phone ?: patient.email ?: '—' }}</td>
+                            <td><a href="{{ path('app_patient_show', {id: patient.id}) }}">Карточка</a></td>
+                        </tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% endif %}
+    </section>
+{% endblock %}

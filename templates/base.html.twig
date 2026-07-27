@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Symphony Study MIS{% endblock %}</title>
+    <link rel="stylesheet" href="{{ asset('styles/app.css') }}">
+</head>
+<body>
+<header class="topbar">
+    <a class="brand" href="{{ path('app_dashboard') }}">
+        <span class="brand-mark">S</span>
+        <span>Symphony Study <small>учебная МИС</small></span>
+    </a>
+    <nav>
+        <a href="{{ path('app_dashboard') }}">Обзор</a>
+        <a href="{{ path('app_patient_index') }}">Пациенты</a>
+        <a href="{{ path('app_consultation_index') }}">Приёмы</a>
+        <a href="{{ path('app_care_model_index') }}">Модели и шаблоны</a>
+    </nav>
+</header>
+
+<main class="page-shell">
+    {% for label, messages in app.flashes %}
+        {% for message in messages %}
+            <div class="flash flash-{{ label }}">{{ message }}</div>
+        {% endfor %}
+    {% endfor %}
+
+    {% block body %}{% endblock %}
+</main>
+
+<footer>
+    Учебный проект на Symfony 7.4 · не используйте реальные медицинские данные
+</footer>
+</body>
+</html>

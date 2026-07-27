@@ -1,0 +1,61 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Приём #{{ consultation.id }} · Symphony Study{% endblock %}
+
+{% block body %}
+    <div class="page-heading">
+        <div>
+            <p class="eyebrow">Приём #{{ consultation.id }}</p>
+            <h1>{{ consultation.patient.fullName }}</h1>
+            <p>{{ consultation.consultationDate|date('d.m.Y H:i') }} · {{ consultation.careModel.name }}</p>
+        </div>
+        <div class="button-row">
+            <span class="badge badge-{{ consultation.status.value }}">{{ consultation.status.label }}</span>
+            <a class="button" href="{{ path('app_consultation_edit', {id: consultation.id}) }}">Редактировать</a>
+        </div>
+    </div>
+
+    <div class="detail-grid">
+        <section class="panel">
+            <h2>Осмотр</h2>
+            <h3>Причина обращения</h3><p class="preserve-lines">{{ consultation.reason }}</p>
+            <h3>История заболевания</h3><p class="preserve-lines">{{ consultation.history ?: '—' }}</p>
+            <h3>Общий осмотр</h3><p class="preserve-lines">{{ consultation.examination ?: '—' }}</p>
+        </section>
+
+        <section class="panel accent-panel">
+            <div class="section-heading">
+                <div><p class="eyebrow">DATA_W671_VRT_ZAKL</p><h2>Заключение</h2></div>
+                {% if consultation.conclusion %}
+                    <a href="{{ path('app_conclusion_edit', {id: consultation.conclusion.id}) }}">Редактировать</a>
+                {% endif %}
+            </div>
+            {% if consultation.conclusion %}
+                {% set conclusion = consultation.conclusion %}
+                <dl class="details">
+                    <dt>ID диагноза</dt><dd>{{ conclusion.primaryDiagnosisId ?: '—' }}</dd>
+                    <dt>Сопутствующие</dt><dd class="preserve-lines">{{ conclusion.additionalDiagnoses ?: '—' }}</dd>
+                    <dt>План</dt><dd class="preserve-lines">{{ conclusion.examinationPlan ?: '—' }}</dd>
+                    <dt>Повторный визит</dt><dd>{{ conclusion.followUp ?: '—' }}</dd>
+                    <dt>ID метода лечения</dt><dd>{{ conclusion.recommendedTreatmentMethodId ?: '—' }}</dd>
+                </dl>
+                <form method="post" action="{{ path('app_conclusion_delete', {id: conclusion.id}) }}" onsubmit="return confirm('Удалить заключение?')">
+                    <input type="hidden" name="_token" value="{{ csrf_token('delete-conclusion-' ~ conclusion.id) }}">
+                    <button class="button button-danger button-small" type="submit">Удалить заключение</button>
+                </form>
+            {% else %}
+                <div class="empty-state compact">
+                    <p>Для этого приёма заключение ещё не заполнено.</p>
+                    <a class="button button-primary" href="{{ path('app_conclusion_new', {consultation: consultation.id}) }}">Создать заключение</a>
+                </div>
+            {% endif %}
+        </section>
+    </div>
+
+    <section class="danger-zone">
+        <form method="post" action="{{ path('app_consultation_delete', {id: consultation.id}) }}" onsubmit="return confirm('Удалить приём и его заключение?')">
+            <input type="hidden" name="_token" value="{{ csrf_token('delete-consultation-' ~ consultation.id) }}">
+            <button class="button button-danger" type="submit">Удалить приём</button>
+        </form>
+    </section>
+{% endblock %}

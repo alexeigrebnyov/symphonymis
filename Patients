@@ -1,0 +1,5479 @@
+create table PATIENTS
+(
+    PATIENTS_ID               int not null
+        constraint PK_PATIENTS
+            primary key
+                with (fillfactor = 80),
+    EMK_SINHRO                bit,
+    MEDECINS_MODIFY_ID        int,
+    CREATE_DATE_TIME          datetime,
+    MODIFY_DATE_TIME          datetime,
+    DERN_CONS                 datetime,
+    PL_SUBJ_ID                int,
+    PL_PATGR_ID               int,
+    AGE                       numeric(20, 6),
+    SV_LAB                    text collate SQL_Latin1_General_CP1251_CI_AS,
+    SV_LAF                    text collate SQL_Latin1_General_CP1251_CI_AS,
+    F_PRINCPERC               numeric(20, 6),
+    C_COMP                    int,
+    F_PERC                    numeric(20, 6),
+    IMC                       numeric(20, 6),
+    SIGEMS_IPP                int,
+    MEDECIN_REFERENT          bit,
+    WEB_PASSWORD              varchar(100) collate SQL_Latin1_General_CP1251_CI_AS,
+    DUP_CHECK_DATE            datetime,
+    SYS_SNILS                 varchar(30) collate SQL_Latin1_General_CP1251_CI_AS,
+    LPU_CLINK_PATIENTS        int,
+    PASPORT_LPU_FM_ORG_ID     int,
+    N_OMON                    varchar(25) collate SQL_Latin1_General_CP1251_CI_AS,
+    NOMER_MEDICISKOJ_KART     varchar(50) collate SQL_Latin1_General_CP1251_CI_AS,
+    NOM                       varchar(254) collate SQL_Latin1_General_CP1251_CI_AS,
+    PRENOM                    varchar(254) collate SQL_Latin1_General_CP1251_CI_AS,
+    PATRONYME                 varchar(50) collate SQL_Latin1_General_CP1251_CI_AS,
+    FIO                       varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    POL                       int,
+    NE_LE                     datetime,
+    FM_ORG_ID                 int,
+    VES                       numeric(20, 6),
+    ROST                      numeric(20, 6),
+    PROIS_OGDENIE             int,
+    MEDECINS_CREATE_ID        int,
+    DOSSIER_EXIT              bit,
+    DATA_SMERTI               datetime,
+    ARCHIVE                   bit,
+    ALSAC                     bit,
+    N_OMON_CHILD              varchar(60) collate SQL_Latin1_General_CP1251_CI_AS,
+    GOD_ROGDENIQ              varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    EMAIL                     varchar(60) collate SQL_Latin1_General_CP1251_CI_AS,
+    MMK                       varchar(30) collate SQL_Latin1_General_CP1251_CI_AS,
+    DUBL_NOMERA               varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    SHETHIK_MEDKART           numeric(20, 6),
+    DLQ_MAKROSA_MEDKART       bit,
+    SERIQ_POMS                varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    NOMER_POMS                varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    OMS                       bit,
+    VID_OMS                   int,
+    PRIZNAK_OMS_MOSKVA        int,
+    PRIZNAK_OMS_REGION        int,
+    BYDGET                    bit,
+    VID_BYDGETA               int,
+    PLATN_J                   bit,
+    DMS                       bit,
+    VID_DMS                   int,
+    GITEL_GORODA_SELA         int,
+    PROPISKA                  int,
+    INDEKS                    varchar(9) collate SQL_Latin1_General_CP1251_CI_AS,
+    STRANA1                   int,
+    STRANA                    varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    KOD_TERRITORII            int,
+    OBLAST                    varchar(254) collate SQL_Latin1_General_CP1251_CI_AS,
+    RAJON_ROSSII              int,
+    RAJON                     varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    KOD_NASELENNOGO_PUNKTA    int,
+    OBLAST_GOROD              int,
+    NASELENN_J_PUNKT          varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    ULICA_MOSKVA1             int,
+    ULICA_MOSKVA              int,
+    ULICA                     varchar(254) collate SQL_Latin1_General_CP1251_CI_AS,
+    DOM                       varchar(9) collate SQL_Latin1_General_CP1251_CI_AS,
+    KORPUS                    varchar(9) collate SQL_Latin1_General_CP1251_CI_AS,
+    STROENIE                  varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    KVARTIRA                  varchar(9) collate SQL_Latin1_General_CP1251_CI_AS,
+    POD_EZD                   varchar(30) collate SQL_Latin1_General_CP1251_CI_AS,
+    ETAG                      varchar(9) collate SQL_Latin1_General_CP1251_CI_AS,
+    KOD_DOMOFON               varchar(49) collate SQL_Latin1_General_CP1251_CI_AS,
+    ADRES_PO_PROPISKE         text collate SQL_Latin1_General_CP1251_CI_AS,
+    ADRES_FAKTIHESKIJ         text collate SQL_Latin1_General_CP1251_CI_AS,
+    TEL                       varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    MOBIL_TELEFON             varchar(15) collate SQL_Latin1_General_CP1251_CI_AS,
+    SNILS                     varchar(40) collate SQL_Latin1_General_CP1251_CI_AS,
+    ISTOHNIK_FINANSIROVANIQ   int,
+    DOKUMENT_UDOSTOVERQYHIJ_P varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    DOKUMENT_L_GOTA           varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    KOGDA_V_DAN_L_GOTA        datetime,
+    KEM_V_DAN_L_GOTA          varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    DOKUMENT_O_L_GOTE         text collate SQL_Latin1_General_CP1251_CI_AS,
+    INVALIDNOST               int,
+    STEPEN_INVALIDNOSTI       int,
+    DISPANSERNAQ_GRUPPA       int,
+    DATA_POSTANOVKI_NA_UHET   datetime,
+    DATA_SNQTIQ_S_UHETA       datetime,
+    NOMER_LPU                 numeric(20, 6),
+    UHASTOK                   numeric(20, 6),
+    INOSTRANN_J_GRAGDANIN     bit,
+    GRAGDANSTVO               varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    NACIONAL_NOST             varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    VID_DOKUMENTA             int,
+    SERIQ_DOKUMENTA           varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    PASPORT_N                 varchar(49) collate SQL_Latin1_General_CP1251_CI_AS,
+    KOGDA_V_DAN               datetime,
+    KEM_V_DAN                 varchar(254) collate SQL_Latin1_General_CP1251_CI_AS,
+    UDOSTOVERENIE_LIHNOSTI    text collate SQL_Latin1_General_CP1251_CI_AS,
+    FAMILIQ_RODITELQ          varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    IMQ_RODITELQ              varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    OTHESTVO_RODITELQ         varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    DOKUMENT_RODITELQ         bit,
+    PORQDKOV_J_NOMER_REBENKA  varchar(2) collate SQL_Latin1_General_CP1251_CI_AS,
+    DOKUMENT_V_ROLI_POLISA    bit,
+    SOCIAL_N_J_STATUS         varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    SOCIAL_N_J_STATUS1        int,
+    RABOTA1                   int,
+    RABOTA                    varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    DOLGNOST                  varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    RAB_TEL                   varchar(30) collate SQL_Latin1_General_CP1251_CI_AS,
+    FAKS                      varchar(49) collate SQL_Latin1_General_CP1251_CI_AS,
+    PRIMEHANIE                text collate SQL_Latin1_General_CP1251_CI_AS,
+    KATEGORIQ                 int,
+    APTEHNAQ_KATEGORIQ        int,
+    KATEGORIQ_L_GOTNOSTI      varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    GOSPITALIZIROVAN          bit,
+    ISTORIYA_RODOV            int,
+    TERAPEVT                  int,
+    NAPRAVLENIE               varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    NAPRAVLENIE_S             datetime,
+    NAPRAVLENIE_PO            datetime,
+    PRIZNAK_DVIGENIQ          int,
+    NOMER_KMS                 varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    SERIQ_KMS                 varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    SOCIAL_NAQ_GRUPPA_DLQ_089 varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    KATEGORIIQ_BOL_NOGO_DLQ_0 varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    DETSKOE_UHREGDENIE        varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    PRIZYVNIK                 bit,
+    REG                       bit,
+    SOGLASIE_POLUCHENO        bit,
+    SUPRUG                    int,
+    KOD_DONORA                varchar(9) collate SQL_Latin1_General_CP1251_CI_AS,
+    NOT_IDENTIFIED            bit,
+    WEB_PLANNING_LOCKED       bit,
+    KARTA_V_ARHIVE            bit,
+    NOT_SEND_SMS              bit,
+    NOT_SEND_MAILING_SMS      bit,
+    KATEGORIQ_L_GOT           int,
+    FIO_TRENERA               varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    TEL_TRENERA               varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    FIO_SPORTIVNOGO_VRACHA    varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    TEL_SPORTIVNOGO_VRACHA    varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    SPORTIVNYY_RAZRYAD        int,
+    SOSTAV                    int,
+    E_MAIL                    varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    SEMEYNOE_POLOZHENIE       int,
+    NALICHIE_DETEY            bit,
+    SPORTIVNYY_VRACH          int,
+    KLASS_SHKOLY              numeric(20, 6),
+    MESTO_RABOTY_ADRES        varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    PROFESSIYA                varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    NAZVANIE_LECHEBNOGO_UCHRE varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    ADRES_LECHEBNOGO_UCHREZHD varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    SEZONNOST_SPORTA          int,
+    PLACE_OF_BIRTH_COUNTRY    int,
+    PLACE_OF_BIRTH_OBLAST     int,
+    PLACE_OF_BIRTH_REGION     int,
+    PLACE_OF_BIRTH_CITY       int,
+    PLACE_OF_BIRTH_COUNTRY_TE varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    PLACE_OF_BIRTH_REGION_TEX varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    PLACE_OF_BIRTH_CITY_TEXT  varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    REG_COUNTRY               int,
+    REG_COUNTRY_TEXT          varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    REG_TERRITORY             int,
+    REG_AREA                  varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    REG_RUSSIA_REGION         int,
+    REG_DISTRICT              varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    REG_SETTLEMENT_CODE       int,
+    REG_SETTLEMENT            int,
+    REG_SETTLEMENT_TEXT       varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    REG_STREET_MOSCOW         int,
+    REG_STREET                int,
+    REG_STREET_TEXT           varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    REG_HOUSE                 varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    REG_HOUSING               varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    REG_BUILDING              varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    REG_FLAT                  varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    REG_ENTRANCE              varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    REG_FLOOR                 varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    ADDRESS_MATCH             bit,
+    PEREMENA_ADRESA           bit,
+    PRICHINA_PEREMENY         varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    ED_AGENCIES_ID            int,
+    MIL_RANK                  varchar(100) collate SQL_Latin1_General_CP1251_CI_AS,
+    BYUDZHETNAYA_ORGANIZACIYA bit,
+    PRIKREPLEN_K_LPU          int,
+    TELEFON_LECHEBNOGO_UCHREZ varchar(19) collate SQL_Latin1_General_CP1251_CI_AS,
+    PRINT_SETUP               varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    NAHOZHDENIE_V_ZONE_AVARII int,
+    POKOLENIE                 int,
+    INOGORODNIY               bit,
+    KOD_VOENNOSLUZHASCHEGO    numeric(20, 6),
+    ADRES_NE_KLADR            bit,
+    ADRES_FAKT_NE_KLADR       bit,
+    FIO_POLNOST_YU            varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    DR_NEIZVESTNA             bit
+        constraint DF_DR_NEIZVESTNA default 0,
+    NUMERO_MEDTR              varchar(10) collate SQL_Latin1_General_CP1251_CI_AS,
+    C_PRINC                   int,
+    AGE_AUTO                  numeric(20, 6),
+    MEDECINS_ID               int not null,
+    FAMILIYA_MUZHA            varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    IMYA_MUZHA                varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    DATA_PRISVOENIYA_NOMERA_R datetime,
+    NACIONAL_NOST_MUZHA       varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    MESTO_RABOTY_MUZHA        varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    PROFESSIYA_MUZHA          varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    TELEFON_MUZHA             varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    DOLZHNOST_MUZHA           varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    EDUCATION                 int,
+    OTCHESTVO_MUZHA           varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    DATA_ROZHDENIYA_MUZHA     datetime,
+    KRN_CREATE_DATE           datetime,
+    KRN_CREATE_USER_ID        int,
+    KRN_MODIFY_DATE           datetime,
+    KRN_MODIFY_USER_ID        int,
+    KRN_CREATE_DATABASE_ID    int,
+    KRN_MODIFY_DATABASE_ID    int,
+    KRN_GUID                  varchar(36)
+        constraint DF_PATIENTS_KRN_GUID default CONVERT([varchar](36), [dbo].[pmt_guid](), 0) collate SQL_Latin1_General_CP1251_CI_AS,
+    VID_DOCUMENTA             int,
+    SUMMA_NA_SCHETE           numeric(20, 6),
+    VES_IZ_DOVRACHEBNOGO_OSMO numeric(20, 6),
+    NASTOYASCHAYA_FAMILIYA    varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    RECIPIENT                 bit,
+    RECIPIENT_FIO_1           varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    RECIPIENT_FIO_2           varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    RECIPIENT_FIO_3           varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    RECIPIENT_FIO_4           varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    RECIPIENT_FIO_5           varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    RECIPIENT_FIO_6           varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    BIO_MAMA                  bit,
+    BIO_MAMA_FIO_1            varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    BIO_MAMA_FIO_2            varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    BIO_MAMA_FIO_3            varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    BIO_MAMA_FIO_4            varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    BIO_MAMA_FIO_5            varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    BIO_MAMA_FIO_6            varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    FOTO                      text collate SQL_Latin1_General_CP1251_CI_AS,
+    PACIENT_DONOR             int,
+    STATUS_DONORA             int,
+    PREZHNYAYA_FAMILIYA       varchar(49) collate SQL_Latin1_General_CP1251_CI_AS,
+    V_DONORSTVE_OTKAZAT_      bit,
+    ZAYAVLENIE_NA_PEREDACHU_P bit,
+    SHIFR_PACIENTA            varchar(24) collate SQL_Latin1_General_CP1251_CI_AS,
+    KRIOBANK_KDO              varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    SOGLASIE_NA_OBRABOTKU_MED int,
+    OPLATA_ZA_HRANENIE        bit,
+    SKRIPT                    varchar(9) collate SQL_Latin1_General_CP1251_CI_AS,
+    KARIOTIP                  bit,
+    POLE_DLYA_KRIOBANKA       varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    IMYA_DONORA               varchar(199) collate SQL_Latin1_General_CP1251_CI_AS,
+    TELEFON_DONORA            varchar(11) collate SQL_Latin1_General_CP1251_CI_AS,
+    TELEFON_DONORA1           varchar(11) collate SQL_Latin1_General_CP1251_CI_AS,
+    VIRTUAL_NYY_DOPUSK        bit,
+    VOZRAST                   numeric(20, 6),
+    IMYA_DONORA_SPERMY        varchar(50) collate SQL_Latin1_General_CP1251_CI_AS,
+    TELEFON_DONORA_SPERMY     varchar(11) collate SQL_Latin1_General_CP1251_CI_AS,
+    UNIKAL_NYY_ID             varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    ANKETA_POLUCHENA          bit,
+    NAZVANIE_OMS              varchar(254) collate SQL_Latin1_General_CP1251_CI_AS,
+    ADRES_PROZHIVANIYA_TOT_ZH bit,
+    GOROD_PROZHIVANIYA        varchar(254) collate SQL_Latin1_General_CP1251_CI_AS,
+    ULICA_PROZHIVANIYA        varchar(254) collate SQL_Latin1_General_CP1251_CI_AS,
+    KVARTIRA_PROZHIVANIYA     varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    DOM_PROZHIVANIYA          varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    SKYPE                     varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    TELEFON_DOPOLNITEL_NYY_2_ varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    OTKAZ_V_OTSROCHKE         bit,
+    DATA_OTKAZA_V_OTSROCHKE   datetime,
+    KODOVOE_SOLOVO            varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    DATA_DOGOVORA_ANON        datetime,
+    DATA_DOGOVORA             datetime,
+    SKIDKA_OTZYV              bit,
+    GEPATIT_V_KAZAN_          bit,
+    GEPATIT_S_KAZAN_          bit,
+    VICH_KAZAN_               bit,
+    SIFILIS_KAZAN_            bit,
+    MRP_KAZAN_                bit,
+    GEPATIT_V_BESEDA_KAZAN_   datetime,
+    GEPATIT_S_BESEDA_KAZAN_   datetime,
+    VICH_BESEDA_KAZAN_        datetime,
+    SIFILIS_BESEDA_KAZAN_     datetime,
+    MRP_BESEDA_KAZAN_         datetime,
+    GEPATIT_V_CHELNY          bit,
+    GEPATIT_S_CHELNY          bit,
+    VICH_CHELNY               bit,
+    SIFILIS_CHELNY            bit,
+    MRP_CHELNY                bit,
+    GEPATIT_V_BESEDA_CHELNY   datetime,
+    GEPATIT_S_BESEDA_CHELNY   datetime,
+    VICH_BESEDA_CHELNY        datetime,
+    SIFILIS_BESEDA_CHELNY     datetime,
+    MRP_BESEDA_CHELNY         datetime,
+    GEPATIT_V_KIROV           bit,
+    GEPATIT_S_KIROV           bit,
+    VICH_KIROV                bit,
+    SIFILIS_KIROV             bit,
+    MRP_KIROV                 bit,
+    GEPATIT_V_BESEDA_KIROV    datetime,
+    GEPATIT_S_BESEDA_KIROV    datetime,
+    VICH_BESEDA_KIROV         datetime,
+    SIFILIS_BESEDA_KIROV      datetime,
+    MRP_BESEDA_KIROV          datetime,
+    FAMILIYA_TEST             varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    DATA_IS_606               datetime,
+    STATUS_DONORA_OOCITOV     int,
+    ORGANIZACIYA_PARTNER      int,
+    KODOVOE_SLOVO             varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    BANK_DE_                  bit,
+    BYL_OBZ                   bit,
+    DATA_DOGOVORA_ANON_KMDC   datetime,
+    DATA_DOGOVORA_ANON_VRT    datetime,
+    DATA_DOGOVORA_KMDC        datetime,
+    DATA_DOGOVORA_VRT         datetime,
+    DATA_PODPISANIYA_IS_NA_EL datetime,
+    DOKUMENT                  varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    FOMS_BYUDZHET             int,
+    INN                       varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    KARTA_V_ARHIVE_           bit,
+    KOD_PODRAZDELENIYA_DOK    varchar(9) collate SQL_Latin1_General_CP1251_CI_AS,
+    KORPUS_PROZHIVANIYA       varchar(19) collate SQL_Latin1_General_CP1251_CI_AS,
+    LICHNYY_DONOR             bit,
+    NALICHIE_INFORMIROVANNOGO bit,
+    NOMER_DONORA              varchar(9) collate SQL_Latin1_General_CP1251_CI_AS,
+    NOZOLOGIYA                int,
+    POLIKLINIKA               int,
+    RAYON_PROZHIVANIYA        varchar(254) collate SQL_Latin1_General_CP1251_CI_AS,
+    RECIPIENT_                bit,
+    RT                        bit,
+    SEM_POLOZHENIE_M          int,
+    SKIDKA_SEROVA             bit,
+    SOGLASIE_NA_OBRABOTKU_PER bit,
+    SOKRASCHENNYY_VVOD_DANNYH bit,
+    TELEFON_KOPIYA            varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    UD_LICHNOSTI              text collate SQL_Latin1_General_CP1251_CI_AS,
+    SRM_VEKTOR                bit,
+    FILIAL                    int,
+    NON_STANDART_FIO          bit,
+    FULL_NAME                 varchar(249) collate SQL_Latin1_General_CP1251_CI_AS,
+    SEND_AUTO_EMAIL           bit,
+    SYS_PHONE                 varchar(15) collate SQL_Latin1_General_CP1251_CI_AS,
+    SYS_POLIS                 varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    SYS_ID                    varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    GOD_DLYA_SPRAVKI          numeric(20, 6),
+    FILIAL_DLYA_SPRAVKI       int,
+    ZAPRET_KAZAN_             bit,
+    ZAPRET_CHELNY             bit,
+    ZAPRET_KIROV              bit,
+    ZAPRET_IZHEVSK            bit,
+    FIO_NALOGOPLATEL_SCHIKA   varchar(254) collate SQL_Latin1_General_CP1251_CI_AS,
+    INN_NALOGOPLATEL_SCHIKA   varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    SHTRIH_KOD                text collate SQL_Latin1_General_CP1251_CI_AS,
+    OTKAZ_OT_POCHTY           bit,
+    SRM_IND_                  bit,
+    SRM_PAPA_MAMA_YA          bit,
+    SOGLASIE_NA_RASSYLKU      int,
+    SKIDKA_SBERZDOROV_E_15    bit,
+    DATA_IZMENENIYA_FAMILII   datetime,
+    DATA_DOGOVORA_KRIOCIT     datetime,
+    OTSUTSTVIE_POLOVOGO_PARTN bit,
+    PACIENT_UMER              bit,
+    DISCOUNT_MOVING           bit,
+    DISCOUNT_DEPOSIT          bit,
+    CKIDKA_PENSIONERAM        bit,
+    SOGLASIE_NA_OBRABOTKU_ME1 int,
+    SOGLASIE_NA_OBRABOTKU_ME2 int,
+    SOGLASIE_NA_OBRABOTKU_ME3 int,
+    SOGLASIE_NA_OBRABOTKU_ME4 int,
+    DATA_DOGOVORA_CHELNY      datetime,
+    DATA_DOGOVORA_IZHEVSK     datetime,
+    DATA_DOGOVORA_KIROV       datetime,
+    SKRIPT_SOGLASIE           bit,
+    SOGLASIE_NA_RASSYLKU_KMDC int,
+    SOGLASIE_NA_RASSYLKU_CHEL int,
+    SOGLASIE_NA_RASSYLKU_IZHE int,
+    SOGLASIE_NA_RASSYLKU_KIRO int,
+    REGION_PROZHIVANIYA       varchar(254) collate SQL_Latin1_General_CP1251_CI_AS,
+    IDP_UROLOG_OTPRAVLEN      bit,
+    IDP_GINEKOLOG_OTPRAVLEN   bit,
+    IDP_UZD_OTPRAVLEN         bit,
+    IDP_VRT_OTPRAVLEN         bit,
+    TELEGRAMM                 varchar(49) collate SQL_Latin1_General_CP1251_CI_AS,
+    RASSA                     varchar(49) collate SQL_Latin1_General_CP1251_CI_AS,
+    SOGLASIE_NA_OBRABOTKU_ME5 int,
+    SOGLASIE_NA_OBRABOTKU_ME6 int,
+    SOGLASIE_NA_OBRABOTKU_ME7 int,
+    SOGLASIE_NA_OBRABOTKU_ME8 int,
+    SOGLASIE_NA_OBRABOTKU_ME9 int,
+    DATA_DOGOVORA_KASIMOVA_AN datetime,
+    DATA_DOGOVORA_SEROVA_ANON datetime,
+    DATA_DOGOVORA_CHELNY_ANON datetime,
+    DATA_DOGOVORA_IZHEVSK_ANO datetime,
+    DATA_DOGOVORA_KIROV_ANONI datetime,
+    CKIDKA_20_NA_PRIEM_ZA_REK bit,
+    CKIDKA_20_NA_PRIEM_ZA_RE1 datetime,
+    CKIDKA_20_NA_PRIEM_ZA_RE2 bit,
+    SOGLASIE_NA_INVAZIV       int,
+    RASPECHATAT_SOGLASIE_NA_I bit,
+    RASPECHATAT_SOGLASIE_NA_N bit,
+    OTKAZ_OT_INSULINA         int,
+    OTKAZ_OT_INSULINA_RASPECH bit,
+    FILIAL_OFORMLENIYA        int,
+    PFR_PO_VEDENII_BEREMENNOS bit,
+    DATA_OMS                  datetime,
+    DOVERENNOE_LICO           varchar(249) collate SQL_Latin1_General_CP1251_CI_AS,
+    TELEFON_DOVRENNOGO_LICA   varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    RODITEL_                  int,
+    SERIYA_SVIDETEL_STVO_O_RO varchar(24) collate SQL_Latin1_General_CP1251_CI_AS,
+    NOMER_SVIDETEL_STVO_O_ROZ varchar(24) collate SQL_Latin1_General_CP1251_CI_AS,
+    KOGDA_VYDAN_SVIDETEL_STVO datetime,
+    KEM_VYDAN_SVIDETEL_STVO_O varchar(254) collate SQL_Latin1_General_CP1251_CI_AS,
+    SKIDKA_PEDIATRA_POSLE_VB  bit,
+    INFORMIROVANIE_POSLE_PERV bit,
+    VB_DO_18_LET              bit,
+    PODTVERZHDENIE_KARTY_REBE bit,
+    SOGLASIE_NA_OBRABOTKU_M10 int,
+    DATA_DOGOVORA_LAVRET_EVA  datetime,
+    SOGLASIE_NA_RASSYLKU_LAVR int,
+    SOGLASIE_NA_OBRABOTKU_M11 int,
+    DATA_DOGOVORA_LAVRET_EVA_ datetime,
+    SOGLASIE_NA_RASSYLKU_LAV1 int,
+    INOSTRANEC                bit,
+    DISCOUNT_GO               bit,
+    ANDROID                   text collate SQL_Latin1_General_CP1251_CI_AS,
+    IPHONE                    text collate SQL_Latin1_General_CP1251_CI_AS,
+    MESTO_ROZHDENIYA          text collate SQL_Latin1_General_CP1251_CI_AS,
+    GRAZHDANSTVO_             int,
+    OBNOVI_QR                 bit,
+    DATA_IZMENENIYA_GRUPPY    datetime,
+    KTO_IZMENIL_GRUPPU        int,
+    IS_PEREDACHE_POLUCHENII_M bit,
+    IS_PEREDACHE_POLUCHENII_1 datetime,
+    IS_PEREDACHE_POLUCHENII_2 bit,
+    IS_PEREDACHE_POLUCHENII_3 datetime,
+    IS_PEREDACHE_POLUCHENII_4 bit,
+    IS_PEREDACHE_POLUCHENII_5 datetime,
+    IS_PEREDACHE_POLUCHENII_6 bit,
+    IS_PEREDACHE_POLUCHENII_7 datetime,
+    IS_PEREDACHE_POLUCHENII_8 bit,
+    IS_PEREDACHE_POLUCHENII_9 datetime,
+    SKRIPT_SOGLASIE_IS_MD     bit,
+    POCHTY_NET_OTKAZ          bit,
+    DOP_POCHTA                varchar(99) collate SQL_Latin1_General_CP1251_CI_AS,
+    DATA_VYDACHI_OMS          datetime,
+    ELEKTRONNAYA_PODPIS_      bit,
+    MAKS                      bit
+)
+go
+
+create index idxSYS_AUTOGENERATED_KRN_CREATE_DATABASE_ID
+    on PATIENTS (KRN_CREATE_DATABASE_ID)
+    with (fillfactor = 80)
+go
+
+create unique index idxSYS_AUTOGENERATED_KRN_GUID
+    on PATIENTS (KRN_GUID)
+    with (fillfactor = 80)
+go
+
+create index idxN_Omon
+    on PATIENTS (N_OMON)
+    with (fillfactor = 80)
+go
+
+create index idxNE_LE
+    on PATIENTS (NE_LE)
+    with (fillfactor = 80)
+go
+
+create index idxSYS_SNILS
+    on PATIENTS (SYS_SNILS)
+    with (fillfactor = 80)
+go
+
+create index MedecinNomPrenom
+    on PATIENTS (MEDECINS_ID, NOM, PRENOM)
+go
+
+create index NomPrenomPatronyme
+    on PATIENTS (NOM, PRENOM, PATRONYME)
+go
+
+create index SYS_PHONE_idx
+    on PATIENTS (SYS_PHONE)
+    with (fillfactor = 80)
+go
+
+create index idxTEL
+    on PATIENTS (TEL)
+    with (fillfactor = 80)
+go
+
+create index idxEMAIL
+    on PATIENTS (EMAIL)
+    with (fillfactor = 80)
+go
+
+create index idxPATIENTS_TEL
+    on PATIENTS (TEL)
+    with (fillfactor = 80)
+go
+
+create index idxSUPRUG
+    on PATIENTS (SUPRUG)
+    with (fillfactor = 80)
+go
+
+CREATE trigger tD_PATIENTS on PATIENTS for DELETE as
+begin
+declare  @ERRNO   int,
+         @NUMROWS int,
+         @ERRMSG  varchar(255),
+         @ERRCHILD  varchar(255),
+         @ERRPARENT  varchar(255)
+set @NUMROWS = @@ROWCOUNT
+if @NUMROWS = 0 or dbo.TriggersEnabled() = 0
+  return
+--------- Begin of user section -----------
+
+/* Custom trigger is empty */
+
+---------- End of user section ------------
+if exists(
+  select 1 from deleted D
+    inner join DATA_AMBULAT_PATIENT_COUPON Z with (nolock)
+      on Z.PATIENTS_ID = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_AMBULAT_PATIENT_COUPON', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_CRYOCONS_STAGES Z with (nolock)
+      on Z.DLYA_KOGO = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_CRYOCONS_STAGES', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_CULTIVATION_PROT Z with (nolock)
+      on Z.SSYLKA_NA_GENETICHESKOGO_ = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_CULTIVATION_PROT', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_CULTIVATION_PROT Z with (nolock)
+      on Z.SSYLKA_NA_GENETICHESKUYU_ = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_CULTIVATION_PROT', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_CULTIVATION_PROT Z with (nolock)
+      on Z.SSYLKA_NA_SURROGATNUYU_MA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_CULTIVATION_PROT', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_CULTIVATION_PROT Z with (nolock)
+      on Z.SSYLKA_NA_VLADEL_CA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_CULTIVATION_PROT', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_DONOR_SPERM Z with (nolock)
+      on Z.SSYLKA_NA_DONORA_SPERMY = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_DONOR_SPERM', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_DONOR_OOCYTE Z with (nolock)
+      on Z.SSYLKA_NA_DONORA_OOCITOV = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_DONOR_OOCYTE', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_INSEMIN_PROTOCOL Z with (nolock)
+      on Z.EMK_SPERMY = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_INSEMIN_PROTOCOL', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_PUNCTION Z with (nolock)
+      on Z.DLYA_PACIENTKI_1 = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_PUNCTION', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_PUNCTION Z with (nolock)
+      on Z.DONOR_OOCITOV = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_PUNCTION', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_PUNCTION Z with (nolock)
+      on Z.PARTNER = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_PUNCTION', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_PUNCTION_PROTOCOL Z with (nolock)
+      on Z.SSYLKA_NA_PACIENTA_POLUCH = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_PUNCTION_PROTOCOL', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_SUM_OF_CULTIVATION Z with (nolock)
+      on Z.SSYLKA_NA_GENETICHESKUYU_ = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_SUM_OF_CULTIVATION', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_TRANSFER Z with (nolock)
+      on Z.FAMILIYA_FLADEL_CA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_TRANSFER', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_TRANSFER Z with (nolock)
+      on Z.FIO_GEN_MATERI = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_TRANSFER', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_EPICRISIS Z with (nolock)
+      on Z.PATIENTS_ID = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_EPICRISIS', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_DIAGNOSIS Z with (nolock)
+      on Z.VYDAETSYA_BOL_NICHNYY = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_DIAGNOSIS', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_NEWBORN Z with (nolock)
+      on Z.ISTORIYA_RAZVITIYA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_NEWBORN', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_PATIENT_ADDIT_INFO Z with (nolock)
+      on Z.MOTHER = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_PATIENT_ADDIT_INFO', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_PMT_PATIENTS_HISTORY Z with (nolock)
+      on Z.SUPRUG = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_PMT_PATIENTS_HISTORY', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_PMT_ART_CYCLE Z with (nolock)
+      on Z.SPERMA_DONORA_ = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_PMT_ART_CYCLE', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_PMT_ART_CYCLE Z with (nolock)
+      on Z.SURR_DLYA_PACIENTKI = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_PMT_ART_CYCLE', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_PMT_ART_CYCLE Z with (nolock)
+      on Z.SURR_MAT_1 = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_PMT_ART_CYCLE', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_PMT_ART_CYCLE Z with (nolock)
+      on Z.SURR_MAT_2 = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_PMT_ART_CYCLE', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_PMT_ART_SURR_MOTHER Z with (nolock)
+      on Z.SSYLKA_NA_SURROGATNUYU_MA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_PMT_ART_SURR_MOTHER', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W671_VRT_ZAKL Z with (nolock)
+      on Z.EMK_GEN_OTCA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W671_VRT_ZAKL', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_PMT_ART_CYCLE Z with (nolock)
+      on Z.DLYA_PACIENTKI = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_PMT_ART_CYCLE', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_PMT_ART_CYCLE Z with (nolock)
+      on Z.DLYA_PACIENTKI_2 = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_PMT_ART_CYCLE', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_PMT_ART_CYCLE Z with (nolock)
+      on Z.DLYA_PACIENTKI3 = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_PMT_ART_CYCLE', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_PMT_ART_CYCLE Z with (nolock)
+      on Z.DONOR_OOC1 = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_PMT_ART_CYCLE', @ERRPARENT = 'patiENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_PMT_ART_CYCLE Z with (nolock)
+      on Z.DONOR_OOC2 = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_PMT_ART_CYCLE', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_PMT_ART_CYCLE Z with (nolock)
+      on Z.PARTNER = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_PMT_ART_CYCLE', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W671_VRT_KRIO Z with (nolock)
+      on Z.VLADELEC = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W671_VRT_KRIO', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_ART_BRON_SPERM Z with (nolock)
+      on Z.DLYA_KOGO = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_ART_BRON_SPERM', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_ART_CRYO_OOCITS Z with (nolock)
+      on Z.EMK_POKUPATELYA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_ART_CRYO_OOCITS', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_ART_CRYO_OOCITS Z with (nolock)
+      on Z.VLADELEC = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_ART_CRYO_OOCITS', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_BANK_CRYOSPERM Z with (nolock)
+      on Z.VLADELEC = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_BANK_CRYOSPERM', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_CRYOBANK_SPERMI Z with (nolock)
+      on Z.DLYA_KOGO_BRON_REZERV = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_CRYOBANK_SPERMI', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_ART_OOCITS_TRANS Z with (nolock)
+      on Z.VLADELEC = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_ART_OOCITS_TRANS', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_ART_POKUPKA_SPERM Z with (nolock)
+      on Z.EMK_DONORA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_ART_POKUPKA_SPERM', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_ART_TH_OOCITS Z with (nolock)
+      on Z.SSYLKA_NA_DO = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_ART_TH_OOCITS', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_ART_TH_OOCITS Z with (nolock)
+      on Z.VLADELEC = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_ART_TH_OOCITS', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_ART_TH_OOCITS Z with (nolock)
+      on Z.EMK_POKUPATELYA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_ART_TH_OOCITS', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_CRYO_CICLE_FREEZ Z with (nolock)
+      on Z.PRAVOPREEMNIK = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_CRYO_CICLE_FREEZ', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_CRYO_POKUP_SPERM Z with (nolock)
+      on Z.POKUPATEL_ = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_CRYO_POKUP_SPERM', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_CRYO_ZHYRN_ZAYAV Z with (nolock)
+      on Z.NOMER_DONORA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_CRYO_ZHYRN_ZAYAV', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_DOPUSK_K_DONOR Z with (nolock)
+      on Z.DOPUSK_K_SRM_PACIENTKA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_DOPUSK_K_DONOR', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_DOVERENNOST_3 Z with (nolock)
+      on Z.PACIENT_EMK = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_DOVERENNOST_3', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_INFORM_SOGLASIE Z with (nolock)
+      on Z.PACIENT_EMK = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_INFORM_SOGLASIE', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_PARENT_CHILDREN Z with (nolock)
+      on Z.BABUSHKA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_PARENT_CHILDREN', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_PARENT_CHILDREN Z with (nolock)
+      on Z.DEDUSHKA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_PARENT_CHILDREN', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_PARENT_CHILDREN Z with (nolock)
+      on Z.MAT_ = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_PARENT_CHILDREN', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_PARENT_CHILDREN Z with (nolock)
+      on Z.OPEKUN = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_PARENT_CHILDREN', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_PARENT_CHILDREN Z with (nolock)
+      on Z.OTEC = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_PARENT_CHILDREN', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_SPERM_SALE Z with (nolock)
+      on Z.VLADELEC = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_SPERM_SALE', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_TRANSFER_INVOICE Z with (nolock)
+      on Z.EMK = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_TRANSFER_INVOICE', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_VACCINE_SERTIF_VR Z with (nolock)
+      on Z.FIO_RODITELYA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_VACCINE_SERTIF_VR', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_DOPUSK_K_DONOR Z with (nolock)
+      on Z.RECIPIENTKA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_DOPUSK_K_DONOR', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_DOVERENNOST Z with (nolock)
+      on Z.PACIENT_EMK = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_DOVERENNOST', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_VACCINE_SERTIF Z with (nolock)
+      on Z.FIO_RODITELYA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_VACCINE_SERTIF', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W74_SPRAVKA_NALOGOVAYA Z with (nolock)
+      on Z.PLATEL_SCHIK = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W74_SPRAVKA_NALOGOVAYA', @ERRPARENT = 'patiENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W84_DONOR_CYR_MAM Z with (nolock)
+      on Z.DONOR = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W84_DONOR_CYR_MAM', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA277 Z with (nolock)
+      on Z.EMK_SP_NOMER_FIO = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA277', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA277 Z with (nolock)
+      on Z.FAMILIYA_GEN_MATERI = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA277', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA277 Z with (nolock)
+      on Z.FAMILIYA_VLADEL_CA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA277', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA304 Z with (nolock)
+      on Z.SPERMA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA304', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA304 Z with (nolock)
+      on Z.VLADELEC = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA304', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA304 Z with (nolock)
+      on Z.ZAKAZHIK = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA304', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W84_CRYOBANK_OOCITS Z with (nolock)
+      on Z.VLADELEC = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W84_CRYOBANK_OOCITS', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA304 Z with (nolock)
+      on Z.KOMU_ET = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA304', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA304 Z with (nolock)
+      on Z.OOCIT = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA304', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA344 Z with (nolock)
+      on Z.RECIPIENTKA = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA344', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DM_DOC Z with (nolock)
+      on Z.PATIENTS_ID = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DM_DOC', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DM_LOTS Z with (nolock)
+      on Z.PATIENTS_ID = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DM_LOTS', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join EXT_BILL Z with (nolock)
+      on Z.PATIENTS_ID = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'EXT_BILL', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join FM_ACCOUNT Z with (nolock)
+      on Z.PATIENTS_ID = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'FM_ACCOUNT', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join FM_ACQUIRING_CARD Z with (nolock)
+      on Z.PATIENTS_ID = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'FM_ACQUIRING_CARD', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join FM_BILL Z with (nolock)
+      on Z.PATIENTS_ID = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'FM_BILL', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join FM_BILLDET Z with (nolock)
+      on Z.PATIENTS_ID = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'FM_BILLDET', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join FM_BILLDET_PAY Z with (nolock)
+      on Z.PATIENTS_ID = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'FM_BILLDET_PAY', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DM_TRANSFERS Z with (nolock)
+      on Z.PATIENTS_ID = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DM_TRANSFERS', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join FM_CONTR Z with (nolock)
+      on Z.PATIENTS_ID = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'FM_CONTR', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join HO_RESDET Z with (nolock)
+      on Z.PATIENTS_ID = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'HO_RESDET', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join MOTCONSU Z with (nolock)
+      on Z.KONTRAGENT_ID = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join MOTCONSU_XML_HISTORY Z with (nolock)
+      on Z.PATIENTS_ID = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'MOTCONSU_XML_HISTORY', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join PATIENTS Z with (nolock)
+      on Z.RODITEL_ = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join PATIENTS Z with (nolock)
+      on Z.SUPRUG = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join PATIENTS_DISCOUNT Z with (nolock)
+      on Z.RODSTVENNIK = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'PATIENTS_DISCOUNT', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join PR_PRESCRIPTIONS Z with (nolock)
+      on Z.PATIENTS_ID = D.PATIENTS_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'PR_PRESCRIPTIONS', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+delete QUEUE
+from deleted, QUEUE
+where deleted.PATIENTS_ID = QUEUE.PATIENTS_ID
+
+delete SURGICAL_PROCEDURE
+from deleted, SURGICAL_PROCEDURE
+where deleted.PATIENTS_ID = SURGICAL_PROCEDURE.PATIENTS_ID
+
+delete SYS_FILTER_PAT
+from deleted, SYS_FILTER_PAT
+where deleted.PATIENTS_ID = SYS_FILTER_PAT.PATIENTS_ID
+
+delete TICK_BORNE_ENCEPHAL
+from deleted, TICK_BORNE_ENCEPHAL
+where deleted.PATIENTS_ID = TICK_BORNE_ENCEPHAL.PATIENTS_ID
+
+delete VIP_PATIENTS
+from deleted, VIP_PATIENTS
+where deleted.PATIENTS_ID = VIP_PATIENTS.PATIENTS_ID
+
+delete PATIENTS_DUPLICATE
+from deleted, PATIENTS_DUPLICATE
+where deleted.PATIENTS_ID = PATIENTS_DUPLICATE.PATIENTS_ID
+
+delete PATMEDTR
+from deleted, PATMEDTR
+where deleted.PATIENTS_ID = PATMEDTR.PATIENTS_ID
+
+delete PLANNING
+from deleted, PLANNING
+where deleted.PATIENTS_ID = PLANNING.PATIENTS_ID
+
+delete PMT_DATA_PMT_ACUPUNCT_EXAM
+from deleted, PMT_DATA_PMT_ACUPUNCT_EXAM
+where deleted.PATIENTS_ID = PMT_DATA_PMT_ACUPUNCT_EXAM.PATIENTS_ID
+
+delete PMT_DATA387
+from deleted, PMT_DATA387
+where deleted.PATIENTS_ID = PMT_DATA387.PATIENTS_ID
+
+delete PATIENTS_DATA_SYNC
+from deleted, PATIENTS_DATA_SYNC
+where deleted.PATIENTS_ID = PATIENTS_DATA_SYNC.PATIENTS_ID
+
+delete PATIENTS_DISCOUNT
+from deleted, PATIENTS_DISCOUNT
+where deleted.PATIENTS_ID = PATIENTS_DISCOUNT.PATIENTS_ID
+
+delete LETTERS
+from deleted, LETTERS
+where deleted.PATIENTS_ID = LETTERS.PATIENTS_ID
+
+delete OPHTHALMOLOGIST_EXAM2
+from deleted, OPHTHALMOLOGIST_EXAM2
+where deleted.PATIENTS_ID = OPHTHALMOLOGIST_EXAM2.PATIENTS_ID
+
+delete PATDIREC
+from deleted, PATDIREC
+where deleted.PATIENTS_ID = PATDIREC.PATIENTS_ID
+
+delete LAB_CONTS
+from deleted, LAB_CONTS
+where deleted.PATIENTS_ID = LAB_CONTS.PATIENTS_ID
+
+delete MOTCONSU
+from deleted, MOTCONSU
+where deleted.PATIENTS_ID = MOTCONSU.PATIENTS_ID
+
+delete MOTCONSU_FLDR_RECORDS
+from deleted, MOTCONSU_FLDR_RECORDS
+where deleted.PATIENTS_ID = MOTCONSU_FLDR_RECORDS.PATIENTS_ID
+
+delete MOTCONSU_FLDRS
+from deleted, MOTCONSU_FLDRS
+where deleted.PATIENTS_ID = MOTCONSU_FLDRS.PATIENTS_ID
+
+delete MOTCONSU_KARTS
+from deleted, MOTCONSU_KARTS
+where deleted.PATIENTS_ID = MOTCONSU_KARTS.PATIENTS_ID
+
+delete MOTCONSU_XML
+from deleted, MOTCONSU_XML
+where deleted.PATIENTS_ID = MOTCONSU_XML.PATIENTS_ID
+
+delete IMAGES
+from deleted, IMAGES
+where deleted.PATIENTS_ID = IMAGES.PATIENTS_ID
+
+delete FM_ORG
+from deleted, FM_ORG
+where deleted.PATIENTS_ID = FM_ORG.PATIENTS_ID
+
+delete DM_WAREHOUSES
+from deleted, DM_WAREHOUSES
+where deleted.PATIENTS_ID = DM_WAREHOUSES.PATIENTS_ID
+
+delete DS_ACK
+from deleted, DS_ACK
+where deleted.PATIENTS_ID = DS_ACK.PATIENTS_ID
+
+delete EVLINK
+from deleted, EVLINK
+where deleted.PATIENTS_ID = EVLINK.PATIENTS_ID
+
+delete FM_BILLDET_TASK
+from deleted, FM_BILLDET_TASK
+where deleted.PATIENTS_ID = FM_BILLDET_TASK.PATIENTS_ID
+
+delete FM_CLINK_PATIENTS
+from deleted, FM_CLINK_PATIENTS
+where deleted.PATIENTS_ID = FM_CLINK_PATIENTS.PATIENTS_ID
+
+delete DATA58
+from deleted, DATA58
+where deleted.PATIENTS_ID = DATA58.PATIENTS_ID
+
+delete DIR_SERV
+from deleted, DIR_SERV
+where deleted.PATIENTS_ID = DIR_SERV.PATIENTS_ID
+
+delete DATA304
+from deleted, DATA304
+where deleted.PATIENTS_ID = DATA304.PATIENTS_ID
+
+delete DATA_W84_DATE_ANALIS
+from deleted, DATA_W84_DATE_ANALIS
+where deleted.PATIENTS_ID = DATA_W84_DATE_ANALIS.PATIENTS_ID
+
+delete DATA307
+from deleted, DATA307
+where deleted.PATIENTS_ID = DATA307.PATIENTS_ID
+
+delete DATA328
+from deleted, DATA328
+where deleted.PATIENTS_ID = DATA328.PATIENTS_ID
+
+delete DATA332
+from deleted, DATA332
+where deleted.PATIENTS_ID = DATA332.PATIENTS_ID
+
+delete DATA335
+from deleted, DATA335
+where deleted.PATIENTS_ID = DATA335.PATIENTS_ID
+
+delete DATA339
+from deleted, DATA339
+where deleted.PATIENTS_ID = DATA339.PATIENTS_ID
+
+delete DATA344
+from deleted, DATA344
+where deleted.PATIENTS_ID = DATA344.PATIENTS_ID
+
+delete DATA277
+from deleted, DATA277
+where deleted.PATIENTS_ID = DATA277.PATIENTS_ID
+
+delete DATA278
+from deleted, DATA278
+where deleted.PATIENTS_ID = DATA278.PATIENTS_ID
+
+delete DATA285
+from deleted, DATA285
+where deleted.PATIENTS_ID = DATA285.PATIENTS_ID
+
+delete DATA293
+from deleted, DATA293
+where deleted.PATIENTS_ID = DATA293.PATIENTS_ID
+
+delete DATA296
+from deleted, DATA296
+where deleted.PATIENTS_ID = DATA296.PATIENTS_ID
+
+delete DATA3_EXAMINATION
+from deleted, DATA3_EXAMINATION
+where deleted.PATIENTS_ID = DATA3_EXAMINATION.PATIENTS_ID
+
+delete DATA300
+from deleted, DATA300
+where deleted.PATIENTS_ID = DATA300.PATIENTS_ID
+
+delete DATA302
+from deleted, DATA302
+where deleted.PATIENTS_ID = DATA302.PATIENTS_ID
+
+delete DATA303
+from deleted, DATA303
+where deleted.PATIENTS_ID = DATA303.PATIENTS_ID
+
+delete DATA_W84_DONOR_CYR_MAM
+from deleted, DATA_W84_DONOR_CYR_MAM
+where deleted.PATIENTS_ID = DATA_W84_DONOR_CYR_MAM.PATIENTS_ID
+
+delete DATA_W84_ENDOKRINOLOG
+from deleted, DATA_W84_ENDOKRINOLOG
+where deleted.PATIENTS_ID = DATA_W84_ENDOKRINOLOG.PATIENTS_ID
+
+delete DATA_W84_KOLPORAFIA
+from deleted, DATA_W84_KOLPORAFIA
+where deleted.PATIENTS_ID = DATA_W84_KOLPORAFIA.PATIENTS_ID
+
+delete DATA_W84_KONIZ_SH_MATKI
+from deleted, DATA_W84_KONIZ_SH_MATKI
+where deleted.PATIENTS_ID = DATA_W84_KONIZ_SH_MATKI.PATIENTS_ID
+
+delete DATA_W84_MOCHA_AT_KLETKI
+from deleted, DATA_W84_MOCHA_AT_KLETKI
+where deleted.PATIENTS_ID = DATA_W84_MOCHA_AT_KLETKI.PATIENTS_ID
+
+delete DATA_W84_NAPRAV_NA_OPER
+from deleted, DATA_W84_NAPRAV_NA_OPER
+where deleted.PATIENTS_ID = DATA_W84_NAPRAV_NA_OPER.PATIENTS_ID
+
+delete DATA_W84_NOT_RESULT
+from deleted, DATA_W84_NOT_RESULT
+where deleted.PATIENTS_ID = DATA_W84_NOT_RESULT.PATIENTS_ID
+
+delete DATA_W84_OPER_TVT
+from deleted, DATA_W84_OPER_TVT
+where deleted.PATIENTS_ID = DATA_W84_OPER_TVT.PATIENTS_ID
+
+delete DATA_W84_TEMP_TABLE
+from deleted, DATA_W84_TEMP_TABLE
+where deleted.PATIENTS_ID = DATA_W84_TEMP_TABLE.PATIENTS_ID
+
+delete DATA_W84_USLUGI_NASHI
+from deleted, DATA_W84_USLUGI_NASHI
+where deleted.PATIENTS_ID = DATA_W84_USLUGI_NASHI.PATIENTS_ID
+
+delete DATA_W84_USLUGI_NE_NASHI
+from deleted, DATA_W84_USLUGI_NE_NASHI
+where deleted.PATIENTS_ID = DATA_W84_USLUGI_NE_NASHI.PATIENTS_ID
+
+delete DATA_W84_UZI_TKANEI_LIMFOUZ
+from deleted, DATA_W84_UZI_TKANEI_LIMFOUZ
+where deleted.PATIENTS_ID = DATA_W84_UZI_TKANEI_LIMFOUZ.PATIENTS_ID
+
+delete DATA_W84_VIPISKA_EKO
+from deleted, DATA_W84_VIPISKA_EKO
+where deleted.PATIENTS_ID = DATA_W84_VIPISKA_EKO.PATIENTS_ID
+
+delete DATA_WAITING_SHEET
+from deleted, DATA_WAITING_SHEET
+where deleted.PATIENTS_ID = DATA_WAITING_SHEET.PATIENTS_ID
+
+delete DATA_WKLNUR_MZHELEZI
+from deleted, DATA_WKLNUR_MZHELEZI
+where deleted.PATIENTS_ID = DATA_WKLNUR_MZHELEZI.PATIENTS_ID
+
+delete DATA_WNIIPK_ONLYPATIENT
+from deleted, DATA_WNIIPK_ONLYPATIENT
+where deleted.PATIENTS_ID = DATA_WNIIPK_ONLYPATIENT.PATIENTS_ID
+
+delete DATA_X_RAY
+from deleted, DATA_X_RAY
+where deleted.PATIENTS_ID = DATA_X_RAY.PATIENTS_ID
+
+delete DATA_X_RAY_RADIAT_EXPOS
+from deleted, DATA_X_RAY_RADIAT_EXPOS
+where deleted.PATIENTS_ID = DATA_X_RAY_RADIAT_EXPOS.PATIENTS_ID
+
+delete DATA_X_RAY_RADIOGRAPH
+from deleted, DATA_X_RAY_RADIOGRAPH
+where deleted.PATIENTS_ID = DATA_X_RAY_RADIOGRAPH.PATIENTS_ID
+
+delete DATA_ZEMNITSKI_URINE_AN
+from deleted, DATA_ZEMNITSKI_URINE_AN
+where deleted.PATIENTS_ID = DATA_ZEMNITSKI_URINE_AN.PATIENTS_ID
+
+delete DATA178
+from deleted, DATA178
+where deleted.PATIENTS_ID = DATA178.PATIENTS_ID
+
+delete DATA179
+from deleted, DATA179
+where deleted.PATIENTS_ID = DATA179.PATIENTS_ID
+
+delete DATA213
+from deleted, DATA213
+where deleted.PATIENTS_ID = DATA213.PATIENTS_ID
+
+delete DATA246
+from deleted, DATA246
+where deleted.PATIENTS_ID = DATA246.PATIENTS_ID
+
+delete DATA_W74_USLUGI_V_SPRAVKE
+from deleted, DATA_W74_USLUGI_V_SPRAVKE
+where deleted.PATIENTS_ID = DATA_W74_USLUGI_V_SPRAVKE.PATIENTS_ID
+
+delete DATA_W84_BEREMEN_RASP
+from deleted, DATA_W84_BEREMEN_RASP
+where deleted.PATIENTS_ID = DATA_W84_BEREMEN_RASP.PATIENTS_ID
+
+delete DATA_W84_BIOPSY_MAN
+from deleted, DATA_W84_BIOPSY_MAN
+where deleted.PATIENTS_ID = DATA_W84_BIOPSY_MAN.PATIENTS_ID
+
+delete DATA_W84_CHECH_LIST_DE
+from deleted, DATA_W84_CHECH_LIST_DE
+where deleted.PATIENTS_ID = DATA_W84_CHECH_LIST_DE.PATIENTS_ID
+
+delete DATA_W84_CHEKI_DLYA_NALOG
+from deleted, DATA_W84_CHEKI_DLYA_NALOG
+where deleted.PATIENTS_ID = DATA_W84_CHEKI_DLYA_NALOG.PATIENTS_ID
+
+delete DATA_W84_CRYO_OOCIT_NEW
+from deleted, DATA_W84_CRYO_OOCIT_NEW
+where deleted.PATIENTS_ID = DATA_W84_CRYO_OOCIT_NEW.PATIENTS_ID
+
+delete DATA_W84_CRYOBANK_OOCITS
+from deleted, DATA_W84_CRYOBANK_OOCITS
+where deleted.PATIENTS_ID = DATA_W84_CRYOBANK_OOCITS.PATIENTS_ID
+
+delete DATA_W693_VACCINE_SERTIF
+from deleted, DATA_W693_VACCINE_SERTIF
+where deleted.PATIENTS_ID = DATA_W693_VACCINE_SERTIF.PATIENTS_ID
+
+delete DATA_W693_DOVERENNOST
+from deleted, DATA_W693_DOVERENNOST
+where deleted.PATIENTS_ID = DATA_W693_DOVERENNOST.PATIENTS_ID
+
+delete DATA_W693_DOPUSK_K_MATERI
+from deleted, DATA_W693_DOPUSK_K_MATERI
+where deleted.PATIENTS_ID = DATA_W693_DOPUSK_K_MATERI.PATIENTS_ID
+
+delete DATA_W693_DOPUSK_K_PROCEDUR
+from deleted, DATA_W693_DOPUSK_K_PROCEDUR
+where deleted.PATIENTS_ID = DATA_W693_DOPUSK_K_PROCEDUR.PATIENTS_ID
+
+delete DATA_W693_DOPUSK_K_STARTU
+from deleted, DATA_W693_DOPUSK_K_STARTU
+where deleted.PATIENTS_ID = DATA_W693_DOPUSK_K_STARTU.PATIENTS_ID
+
+delete DATA_W693_DOPUSK_POREZANAL1
+from deleted, DATA_W693_DOPUSK_POREZANAL1
+where deleted.PATIENTS_ID = DATA_W693_DOPUSK_POREZANAL1.PATIENTS_ID
+
+delete DATA_W693_VACCINE_SERTIF_VR
+from deleted, DATA_W693_VACCINE_SERTIF_VR
+where deleted.PATIENTS_ID = DATA_W693_VACCINE_SERTIF_VR.PATIENTS_ID
+
+delete DATA_W693_VB_ANALIZES
+from deleted, DATA_W693_VB_ANALIZES
+where deleted.PATIENTS_ID = DATA_W693_VB_ANALIZES.PATIENTS_ID
+
+delete DATA_W693_VICH_SIFIL_GEPAT
+from deleted, DATA_W693_VICH_SIFIL_GEPAT
+where deleted.PATIENTS_ID = DATA_W693_VICH_SIFIL_GEPAT.PATIENTS_ID
+
+delete DATA_W693_VOZRAT_R_S
+from deleted, DATA_W693_VOZRAT_R_S
+where deleted.PATIENTS_ID = DATA_W693_VOZRAT_R_S.PATIENTS_ID
+
+delete DATA_W693_VOZVRAT_DENEG
+from deleted, DATA_W693_VOZVRAT_DENEG
+where deleted.PATIENTS_ID = DATA_W693_VOZVRAT_DENEG.PATIENTS_ID
+
+delete DATA_W693_VOZVRAT_GO
+from deleted, DATA_W693_VOZVRAT_GO
+where deleted.PATIENTS_ID = DATA_W693_VOZVRAT_GO.PATIENTS_ID
+
+delete DATA_W693_VOZVRAT_IMBRIO
+from deleted, DATA_W693_VOZVRAT_IMBRIO
+where deleted.PATIENTS_ID = DATA_W693_VOZVRAT_IMBRIO.PATIENTS_ID
+
+delete DATA_W693_VOZVRAT_USLUGI
+from deleted, DATA_W693_VOZVRAT_USLUGI
+where deleted.PATIENTS_ID = DATA_W693_VOZVRAT_USLUGI.PATIENTS_ID
+
+delete DATA_W693_VOZVRAT_VB
+from deleted, DATA_W693_VOZVRAT_VB
+where deleted.PATIENTS_ID = DATA_W693_VOZVRAT_VB.PATIENTS_ID
+
+delete DATA_W693_VRT_HIRURG
+from deleted, DATA_W693_VRT_HIRURG
+where deleted.PATIENTS_ID = DATA_W693_VRT_HIRURG.PATIENTS_ID
+
+delete DATA_W693_VRT_HIRURG_MOT
+from deleted, DATA_W693_VRT_HIRURG_MOT
+where deleted.PATIENTS_ID = DATA_W693_VRT_HIRURG_MOT.PATIENTS_ID
+
+delete DATA_W693_VRT_RECEPTU
+from deleted, DATA_W693_VRT_RECEPTU
+where deleted.PATIENTS_ID = DATA_W693_VRT_RECEPTU.PATIENTS_ID
+
+delete DATA_W693_VUI
+from deleted, DATA_W693_VUI
+where deleted.PATIENTS_ID = DATA_W693_VUI.PATIENTS_ID
+
+delete DATA_W693_VVED_DEL_IMPLAN
+from deleted, DATA_W693_VVED_DEL_IMPLAN
+where deleted.PATIENTS_ID = DATA_W693_VVED_DEL_IMPLAN.PATIENTS_ID
+
+delete DATA_W693_WORK_WITH_DEB_USL
+from deleted, DATA_W693_WORK_WITH_DEB_USL
+where deleted.PATIENTS_ID = DATA_W693_WORK_WITH_DEB_USL.PATIENTS_ID
+
+delete DATA_W693_WORK_WITH_DEBTORS
+from deleted, DATA_W693_WORK_WITH_DEBTORS
+where deleted.PATIENTS_ID = DATA_W693_WORK_WITH_DEBTORS.PATIENTS_ID
+
+delete DATA_W693_ZABOR_MAZKA
+from deleted, DATA_W693_ZABOR_MAZKA
+where deleted.PATIENTS_ID = DATA_W693_ZABOR_MAZKA.PATIENTS_ID
+
+delete DATA_W693_ZAYAV_CRYO
+from deleted, DATA_W693_ZAYAV_CRYO
+where deleted.PATIENTS_ID = DATA_W693_ZAYAV_CRYO.PATIENTS_ID
+
+delete DATA_W693_ZAYAVKA_DO
+from deleted, DATA_W693_ZAYAVKA_DO
+where deleted.PATIENTS_ID = DATA_W693_ZAYAVKA_DO.PATIENTS_ID
+
+delete DATA_W693_ZOND_NOS_KANAL
+from deleted, DATA_W693_ZOND_NOS_KANAL
+where deleted.PATIENTS_ID = DATA_W693_ZOND_NOS_KANAL.PATIENTS_ID
+
+delete DATA_W693_ZVONOK_PACIENTU
+from deleted, DATA_W693_ZVONOK_PACIENTU
+where deleted.PATIENTS_ID = DATA_W693_ZVONOK_PACIENTU.PATIENTS_ID
+
+delete DATA_W74_SPRAVKA_NALOGOVAYA
+from deleted, DATA_W74_SPRAVKA_NALOGOVAYA
+where deleted.PATIENTS_ID = DATA_W74_SPRAVKA_NALOGOVAYA.PATIENTS_ID
+
+delete DATA_W693_TRANSFER_INVOICE
+from deleted, DATA_W693_TRANSFER_INVOICE
+where deleted.PATIENTS_ID = DATA_W693_TRANSFER_INVOICE.PATIENTS_ID
+
+delete DATA_W693_TRNSFER_OOCITS
+from deleted, DATA_W693_TRNSFER_OOCITS
+where deleted.PATIENTS_ID = DATA_W693_TRNSFER_OOCITS.PATIENTS_ID
+
+delete DATA_W693_TUBERKULEZ
+from deleted, DATA_W693_TUBERKULEZ
+where deleted.PATIENTS_ID = DATA_W693_TUBERKULEZ.PATIENTS_ID
+
+delete DATA_W693_UCHET_PREPARATOV
+from deleted, DATA_W693_UCHET_PREPARATOV
+where deleted.PATIENTS_ID = DATA_W693_UCHET_PREPARATOV.PATIENTS_ID
+
+delete DATA_W693_UROLOG_STATUS
+from deleted, DATA_W693_UROLOG_STATUS
+where deleted.PATIENTS_ID = DATA_W693_UROLOG_STATUS.PATIENTS_ID
+
+delete DATA_W693_UZI_APPARATI
+from deleted, DATA_W693_UZI_APPARATI
+where deleted.PATIENTS_ID = DATA_W693_UZI_APPARATI.PATIENTS_ID
+
+delete DATA_W693_UZI_CHEST_LUNGS
+from deleted, DATA_W693_UZI_CHEST_LUNGS
+where deleted.PATIENTS_ID = DATA_W693_UZI_CHEST_LUNGS.PATIENTS_ID
+
+delete DATA_W693_UZI_IKDS
+from deleted, DATA_W693_UZI_IKDS
+where deleted.PATIENTS_ID = DATA_W693_UZI_IKDS.PATIENTS_ID
+
+delete DATA_W693_UZI_KNE
+from deleted, DATA_W693_UZI_KNE
+where deleted.PATIENTS_ID = DATA_W693_UZI_KNE.PATIENTS_ID
+
+delete DATA_W693_UZI_PORTALNOI_ZON
+from deleted, DATA_W693_UZI_PORTALNOI_ZON
+where deleted.PATIENTS_ID = DATA_W693_UZI_PORTALNOI_ZON.PATIENTS_ID
+
+delete DATA_W693_UZI_STOMACH
+from deleted, DATA_W693_UZI_STOMACH
+where deleted.PATIENTS_ID = DATA_W693_UZI_STOMACH.PATIENTS_ID
+
+delete DATA_W693_UZI_TCDS
+from deleted, DATA_W693_UZI_TCDS
+where deleted.PATIENTS_ID = DATA_W693_UZI_TCDS.PATIENTS_ID
+
+delete DATA_W693_UZI_TIMUS
+from deleted, DATA_W693_UZI_TIMUS
+where deleted.PATIENTS_ID = DATA_W693_UZI_TIMUS.PATIENTS_ID
+
+delete DATA_W693_UZI_VB_PLOD
+from deleted, DATA_W693_UZI_VB_PLOD
+where deleted.PATIENTS_ID = DATA_W693_UZI_VB_PLOD.PATIENTS_ID
+
+delete DATA_W693_UZI_VEN_NIZ_KON
+from deleted, DATA_W693_UZI_VEN_NIZ_KON
+where deleted.PATIENTS_ID = DATA_W693_UZI_VEN_NIZ_KON.PATIENTS_ID
+
+delete DATA_W693_SPERMA_NEW
+from deleted, DATA_W693_SPERMA_NEW
+where deleted.PATIENTS_ID = DATA_W693_SPERMA_NEW.PATIENTS_ID
+
+delete DATA_W693_SPIRAL
+from deleted, DATA_W693_SPIRAL
+where deleted.PATIENTS_ID = DATA_W693_SPIRAL.PATIENTS_ID
+
+delete DATA_W693_SPRAVKA_VB
+from deleted, DATA_W693_SPRAVKA_VB
+where deleted.PATIENTS_ID = DATA_W693_SPRAVKA_VB.PATIENTS_ID
+
+delete DATA_W693_SPRAVKI_NALOG
+from deleted, DATA_W693_SPRAVKI_NALOG
+where deleted.PATIENTS_ID = DATA_W693_SPRAVKI_NALOG.PATIENTS_ID
+
+delete DATA_W693_ST_PRAESMOMOL
+from deleted, DATA_W693_ST_PRAESMOMOL
+where deleted.PATIENTS_ID = DATA_W693_ST_PRAESMOMOL.PATIENTS_ID
+
+delete DATA_W693_STAC_DNEVNIK
+from deleted, DATA_W693_STAC_DNEVNIK
+where deleted.PATIENTS_ID = DATA_W693_STAC_DNEVNIK.PATIENTS_ID
+
+delete DATA_W693_STACIONAR_ANALIZ
+from deleted, DATA_W693_STACIONAR_ANALIZ
+where deleted.PATIENTS_ID = DATA_W693_STACIONAR_ANALIZ.PATIENTS_ID
+
+delete DATA_W693_STACIONAR_KN
+from deleted, DATA_W693_STACIONAR_KN
+where deleted.PATIENTS_ID = DATA_W693_STACIONAR_KN.PATIENTS_ID
+
+delete DATA_W693_STM
+from deleted, DATA_W693_STM
+where deleted.PATIENTS_ID = DATA_W693_STM.PATIENTS_ID
+
+delete DATA_W693_TEST_BULAT1
+from deleted, DATA_W693_TEST_BULAT1
+where deleted.PATIENTS_ID = DATA_W693_TEST_BULAT1.PATIENTS_ID
+
+delete DATA_W693_TESTFORSKILL
+from deleted, DATA_W693_TESTFORSKILL
+where deleted.PATIENTS_ID = DATA_W693_TESTFORSKILL.PATIENTS_ID
+
+delete DATA_W693_TESTFORTREINING
+from deleted, DATA_W693_TESTFORTREINING
+where deleted.PATIENTS_ID = DATA_W693_TESTFORTREINING.PATIENTS_ID
+
+delete DATA_W693_THYROID
+from deleted, DATA_W693_THYROID
+where deleted.PATIENTS_ID = DATA_W693_THYROID.PATIENTS_ID
+
+delete DATA_W693_TMK_PROTOKOL
+from deleted, DATA_W693_TMK_PROTOKOL
+where deleted.PATIENTS_ID = DATA_W693_TMK_PROTOKOL.PATIENTS_ID
+
+delete DATA_W693_TRANS_BIO
+from deleted, DATA_W693_TRANS_BIO
+where deleted.PATIENTS_ID = DATA_W693_TRANS_BIO.PATIENTS_ID
+
+delete DATA_W693_TRANS_OPRED_BIL
+from deleted, DATA_W693_TRANS_OPRED_BIL
+where deleted.PATIENTS_ID = DATA_W693_TRANS_OPRED_BIL.PATIENTS_ID
+
+delete DATA_W693_PARENT_CHILDREN
+from deleted, DATA_W693_PARENT_CHILDREN
+where deleted.PATIENTS_ID = DATA_W693_PARENT_CHILDREN.PATIENTS_ID
+
+delete DATA_W693_PAROTITIS
+from deleted, DATA_W693_PAROTITIS
+where deleted.PATIENTS_ID = DATA_W693_PAROTITIS.PATIENTS_ID
+
+delete DATA_W693_PARSE_ANALYS
+from deleted, DATA_W693_PARSE_ANALYS
+where deleted.PATIENTS_ID = DATA_W693_PARSE_ANALYS.PATIENTS_ID
+
+delete DATA_W693_PARSED_ANALYSIS
+from deleted, DATA_W693_PARSED_ANALYSIS
+where deleted.PATIENTS_ID = DATA_W693_PARSED_ANALYSIS.PATIENTS_ID
+
+delete DATA_W693_PAT_GENETIC
+from deleted, DATA_W693_PAT_GENETIC
+where deleted.PATIENTS_ID = DATA_W693_PAT_GENETIC.PATIENTS_ID
+
+delete DATA_W693_PATIENT_REVIEWS
+from deleted, DATA_W693_PATIENT_REVIEWS
+where deleted.PATIENTS_ID = DATA_W693_PATIENT_REVIEWS.PATIENTS_ID
+
+delete DATA_W693_PATRONAG_7_DAY
+from deleted, DATA_W693_PATRONAG_7_DAY
+where deleted.PATIENTS_ID = DATA_W693_PATRONAG_7_DAY.PATIENTS_ID
+
+delete DATA_W693_PATRONAGH_YAVKI
+from deleted, DATA_W693_PATRONAGH_YAVKI
+where deleted.PATIENTS_ID = DATA_W693_PATRONAGH_YAVKI.PATIENTS_ID
+
+delete DATA_W693_PAYMENT_AFTER
+from deleted, DATA_W693_PAYMENT_AFTER
+where deleted.PATIENTS_ID = DATA_W693_PAYMENT_AFTER.PATIENTS_ID
+
+delete DATA_W693_PCR_EJACULATE
+from deleted, DATA_W693_PCR_EJACULATE
+where deleted.PATIENTS_ID = DATA_W693_PCR_EJACULATE.PATIENTS_ID
+
+delete DATA_W693_PCR_GENETIKA
+from deleted, DATA_W693_PCR_GENETIKA
+where deleted.PATIENTS_ID = DATA_W693_PCR_GENETIKA.PATIENTS_ID
+
+delete DATA_W693_PCR_KOZA
+from deleted, DATA_W693_PCR_KOZA
+where deleted.PATIENTS_ID = DATA_W693_PCR_KOZA.PATIENTS_ID
+
+delete DATA_W693_PCR_SLIZ_RTA
+from deleted, DATA_W693_PCR_SLIZ_RTA
+where deleted.PATIENTS_ID = DATA_W693_PCR_SLIZ_RTA.PATIENTS_ID
+
+delete DATA_W693_PCR_SMEAR
+from deleted, DATA_W693_PCR_SMEAR
+where deleted.PATIENTS_ID = DATA_W693_PCR_SMEAR.PATIENTS_ID
+
+delete DATA_W693_PCR_URINE
+from deleted, DATA_W693_PCR_URINE
+where deleted.PATIENTS_ID = DATA_W693_PCR_URINE.PATIENTS_ID
+
+delete DATA_W693_PED_PROC
+from deleted, DATA_W693_PED_PROC
+where deleted.PATIENTS_ID = DATA_W693_PED_PROC.PATIENTS_ID
+
+delete DATA_W693_PEDIATR_OSMOTR
+from deleted, DATA_W693_PEDIATR_OSMOTR
+where deleted.PATIENTS_ID = DATA_W693_PEDIATR_OSMOTR.PATIENTS_ID
+
+delete DATA_W693_PEDIATR_REFERENCE
+from deleted, DATA_W693_PEDIATR_REFERENCE
+where deleted.PATIENTS_ID = DATA_W693_PEDIATR_REFERENCE.PATIENTS_ID
+
+delete DATA_W693_PERINATAL_RISK
+from deleted, DATA_W693_PERINATAL_RISK
+where deleted.PATIENTS_ID = DATA_W693_PERINATAL_RISK.PATIENTS_ID
+
+delete DATA_W693_PGS_RODSTVENNIKI
+from deleted, DATA_W693_PGS_RODSTVENNIKI
+where deleted.PATIENTS_ID = DATA_W693_PGS_RODSTVENNIKI.PATIENTS_ID
+
+delete DATA_W693_PLANING_PROCEDURE
+from deleted, DATA_W693_PLANING_PROCEDURE
+where deleted.PATIENTS_ID = DATA_W693_PLANING_PROCEDURE.PATIENTS_ID
+
+delete DATA_W693_PLANNING_PREG
+from deleted, DATA_W693_PLANNING_PREG
+where deleted.PATIENTS_ID = DATA_W693_PLANNING_PREG.PATIENTS_ID
+
+delete DATA_W693_PODVEDENIE_ITOG
+from deleted, DATA_W693_PODVEDENIE_ITOG
+where deleted.PATIENTS_ID = DATA_W693_PODVEDENIE_ITOG.PATIENTS_ID
+
+delete DATA_W693_POKUPKA_OOCITOV
+from deleted, DATA_W693_POKUPKA_OOCITOV
+where deleted.PATIENTS_ID = DATA_W693_POKUPKA_OOCITOV.PATIENTS_ID
+
+delete DATA_W693_POLOVAYA_ZHIZN
+from deleted, DATA_W693_POLOVAYA_ZHIZN
+where deleted.PATIENTS_ID = DATA_W693_POLOVAYA_ZHIZN.PATIENTS_ID
+
+delete DATA_W693_POSTORGAZM_MOCHA
+from deleted, DATA_W693_POSTORGAZM_MOCHA
+where deleted.PATIENTS_ID = DATA_W693_POSTORGAZM_MOCHA.PATIENTS_ID
+
+delete DATA_W693_PRCYHYRETR
+from deleted, DATA_W693_PRCYHYRETR
+where deleted.PATIENTS_ID = DATA_W693_PRCYHYRETR.PATIENTS_ID
+
+delete DATA_W693_PREGNANCY_LEVEL
+from deleted, DATA_W693_PREGNANCY_LEVEL
+where deleted.PATIENTS_ID = DATA_W693_PREGNANCY_LEVEL.PATIENTS_ID
+
+delete DATA_W693_PROCEDURES_DOP
+from deleted, DATA_W693_PROCEDURES_DOP
+where deleted.PATIENTS_ID = DATA_W693_PROCEDURES_DOP.PATIENTS_ID
+
+delete DATA_W693_PROTOKOL_DLT
+from deleted, DATA_W693_PROTOKOL_DLT
+where deleted.PATIENTS_ID = DATA_W693_PROTOKOL_DLT.PATIENTS_ID
+
+delete DATA_W693_PROTOKOL_UR_SPORA
+from deleted, DATA_W693_PROTOKOL_UR_SPORA
+where deleted.PATIENTS_ID = DATA_W693_PROTOKOL_UR_SPORA.PATIENTS_ID
+
+delete DATA_W693_PROTOKOL_VK
+from deleted, DATA_W693_PROTOKOL_VK
+where deleted.PATIENTS_ID = DATA_W693_PROTOKOL_VK.PATIENTS_ID
+
+delete DATA_W693_PROVED_VRT_MOT
+from deleted, DATA_W693_PROVED_VRT_MOT
+where deleted.PATIENTS_ID = DATA_W693_PROVED_VRT_MOT.PATIENTS_ID
+
+delete DATA_W693_PROVEDENNIE_VRT
+from deleted, DATA_W693_PROVEDENNIE_VRT
+where deleted.PATIENTS_ID = DATA_W693_PROVEDENNIE_VRT.PATIENTS_ID
+
+delete DATA_W693_PSIHOLOG
+from deleted, DATA_W693_PSIHOLOG
+where deleted.PATIENTS_ID = DATA_W693_PSIHOLOG.PATIENTS_ID
+
+delete DATA_W693_PUNKCIYA_MZ
+from deleted, DATA_W693_PUNKCIYA_MZ
+where deleted.PATIENTS_ID = DATA_W693_PUNKCIYA_MZ.PATIENTS_ID
+
+delete DATA_W693_RASSECHENIYE_UZD
+from deleted, DATA_W693_RASSECHENIYE_UZD
+where deleted.PATIENTS_ID = DATA_W693_RASSECHENIYE_UZD.PATIENTS_ID
+
+delete DATA_W693_RASSROCHKA_INV
+from deleted, DATA_W693_RASSROCHKA_INV
+where deleted.PATIENTS_ID = DATA_W693_RASSROCHKA_INV.PATIENTS_ID
+
+delete DATA_W693_RASSROCHKA_PAY
+from deleted, DATA_W693_RASSROCHKA_PAY
+where deleted.PATIENTS_ID = DATA_W693_RASSROCHKA_PAY.PATIENTS_ID
+
+delete DATA_W693_RASSROCHKA_PAY_N
+from deleted, DATA_W693_RASSROCHKA_PAY_N
+where deleted.PATIENTS_ID = DATA_W693_RASSROCHKA_PAY_N.PATIENTS_ID
+
+delete DATA_W693_REDUK_MAMOPLAS
+from deleted, DATA_W693_REDUK_MAMOPLAS
+where deleted.PATIENTS_ID = DATA_W693_REDUK_MAMOPLAS.PATIENTS_ID
+
+delete DATA_W693_REPLACE_DRAINAGE
+from deleted, DATA_W693_REPLACE_DRAINAGE
+where deleted.PATIENTS_ID = DATA_W693_REPLACE_DRAINAGE.PATIENTS_ID
+
+delete DATA_W693_RETICULOCYTES
+from deleted, DATA_W693_RETICULOCYTES
+where deleted.PATIENTS_ID = DATA_W693_RETICULOCYTES.PATIENTS_ID
+
+delete DATA_W693_REZULT_HGCH
+from deleted, DATA_W693_REZULT_HGCH
+where deleted.PATIENTS_ID = DATA_W693_REZULT_HGCH.PATIENTS_ID
+
+delete DATA_W693_RINOCHITOGRAMMA
+from deleted, DATA_W693_RINOCHITOGRAMMA
+where deleted.PATIENTS_ID = DATA_W693_RINOCHITOGRAMMA.PATIENTS_ID
+
+delete DATA_W693_RISCI_BEREMENNOST
+from deleted, DATA_W693_RISCI_BEREMENNOST
+where deleted.PATIENTS_ID = DATA_W693_RISCI_BEREMENNOST.PATIENTS_ID
+
+delete DATA_W693_RISK_FACTORS_VTEO
+from deleted, DATA_W693_RISK_FACTORS_VTEO
+where deleted.PATIENTS_ID = DATA_W693_RISK_FACTORS_VTEO.PATIENTS_ID
+
+delete DATA_W693_RISK_R_SH_M
+from deleted, DATA_W693_RISK_R_SH_M
+where deleted.PATIENTS_ID = DATA_W693_RISK_R_SH_M.PATIENTS_ID
+
+delete DATA_W693_RUBELLA
+from deleted, DATA_W693_RUBELLA
+where deleted.PATIENTS_ID = DATA_W693_RUBELLA.PATIENTS_ID
+
+delete DATA_W693_SAPOD
+from deleted, DATA_W693_SAPOD
+where deleted.PATIENTS_ID = DATA_W693_SAPOD.PATIENTS_ID
+
+delete DATA_W693_SAPOD_PEDIATR
+from deleted, DATA_W693_SAPOD_PEDIATR
+where deleted.PATIENTS_ID = DATA_W693_SAPOD_PEDIATR.PATIENTS_ID
+
+delete DATA_W693_SELECT_PROC
+from deleted, DATA_W693_SELECT_PROC
+where deleted.PATIENTS_ID = DATA_W693_SELECT_PROC.PATIENTS_ID
+
+delete DATA_W693_SHEMA_PICTURES
+from deleted, DATA_W693_SHEMA_PICTURES
+where deleted.PATIENTS_ID = DATA_W693_SHEMA_PICTURES.PATIENTS_ID
+
+delete DATA_W693_SKIDKI_PATIENTS
+from deleted, DATA_W693_SKIDKI_PATIENTS
+where deleted.PATIENTS_ID = DATA_W693_SKIDKI_PATIENTS.PATIENTS_ID
+
+delete DATA_W693_SNYATIE_SHVOV
+from deleted, DATA_W693_SNYATIE_SHVOV
+where deleted.PATIENTS_ID = DATA_W693_SNYATIE_SHVOV.PATIENTS_ID
+
+delete DATA_W693_SPAVKA_LN
+from deleted, DATA_W693_SPAVKA_LN
+where deleted.PATIENTS_ID = DATA_W693_SPAVKA_LN.PATIENTS_ID
+
+delete DATA_W693_SPERM_DIAGNOST
+from deleted, DATA_W693_SPERM_DIAGNOST
+where deleted.PATIENTS_ID = DATA_W693_SPERM_DIAGNOST.PATIENTS_ID
+
+delete DATA_W693_SPERM_SALE
+from deleted, DATA_W693_SPERM_SALE
+where deleted.PATIENTS_ID = DATA_W693_SPERM_SALE.PATIENTS_ID
+
+delete DATA_W693_INFORM_SOGLASIE
+from deleted, DATA_W693_INFORM_SOGLASIE
+where deleted.PATIENTS_ID = DATA_W693_INFORM_SOGLASIE.PATIENTS_ID
+
+delete DATA_W693_INTIM_PLASTIC
+from deleted, DATA_W693_INTIM_PLASTIC
+where deleted.PATIENTS_ID = DATA_W693_INTIM_PLASTIC.PATIENTS_ID
+
+delete DATA_W693_IRA_TEST
+from deleted, DATA_W693_IRA_TEST
+where deleted.PATIENTS_ID = DATA_W693_IRA_TEST.PATIENTS_ID
+
+delete DATA_W693_ISHOD_BEREM_2
+from deleted, DATA_W693_ISHOD_BEREM_2
+where deleted.PATIENTS_ID = DATA_W693_ISHOD_BEREM_2.PATIENTS_ID
+
+delete DATA_W693_ISHOD_OPERACII
+from deleted, DATA_W693_ISHOD_OPERACII
+where deleted.PATIENTS_ID = DATA_W693_ISHOD_OPERACII.PATIENTS_ID
+
+delete DATA_W693_KAL
+from deleted, DATA_W693_KAL
+where deleted.PATIENTS_ID = DATA_W693_KAL.PATIENTS_ID
+
+delete DATA_W693_KARTA_DON_OOCIT
+from deleted, DATA_W693_KARTA_DON_OOCIT
+where deleted.PATIENTS_ID = DATA_W693_KARTA_DON_OOCIT.PATIENTS_ID
+
+delete DATA_W693_KARTADONSPERM
+from deleted, DATA_W693_KARTADONSPERM
+where deleted.PATIENTS_ID = DATA_W693_KARTADONSPERM.PATIENTS_ID
+
+delete DATA_W693_KOLPOTEST
+from deleted, DATA_W693_KOLPOTEST
+where deleted.PATIENTS_ID = DATA_W693_KOLPOTEST.PATIENTS_ID
+
+delete DATA_W693_KONSILIUM
+from deleted, DATA_W693_KONSILIUM
+where deleted.PATIENTS_ID = DATA_W693_KONSILIUM.PATIENTS_ID
+
+delete DATA_W693_KTG
+from deleted, DATA_W693_KTG
+where deleted.PATIENTS_ID = DATA_W693_KTG.PATIENTS_ID
+
+delete DATA_W693_LAPAROSCOPYA
+from deleted, DATA_W693_LAPAROSCOPYA
+where deleted.PATIENTS_ID = DATA_W693_LAPAROSCOPYA.PATIENTS_ID
+
+delete DATA_W693_LASER_OTBEL_INTIM
+from deleted, DATA_W693_LASER_OTBEL_INTIM
+where deleted.PATIENTS_ID = DATA_W693_LASER_OTBEL_INTIM.PATIENTS_ID
+
+delete DATA_W693_LIST_SERV
+from deleted, DATA_W693_LIST_SERV
+where deleted.PATIENTS_ID = DATA_W693_LIST_SERV.PATIENTS_ID
+
+delete DATA_W693_LN
+from deleted, DATA_W693_LN
+where deleted.PATIENTS_ID = DATA_W693_LN.PATIENTS_ID
+
+delete DATA_W693_MANTOUX_TEST
+from deleted, DATA_W693_MANTOUX_TEST
+where deleted.PATIENTS_ID = DATA_W693_MANTOUX_TEST.PATIENTS_ID
+
+delete DATA_W693_MEASLES
+from deleted, DATA_W693_MEASLES
+where deleted.PATIENTS_ID = DATA_W693_MEASLES.PATIENTS_ID
+
+delete DATA_W693_NAPR_MEDPRED
+from deleted, DATA_W693_NAPR_MEDPRED
+where deleted.PATIENTS_ID = DATA_W693_NAPR_MEDPRED.PATIENTS_ID
+
+delete DATA_W693_NAPR_PROC
+from deleted, DATA_W693_NAPR_PROC
+where deleted.PATIENTS_ID = DATA_W693_NAPR_PROC.PATIENTS_ID
+
+delete DATA_W693_NEINFORMAT_BIOMAT
+from deleted, DATA_W693_NEINFORMAT_BIOMAT
+where deleted.PATIENTS_ID = DATA_W693_NEINFORMAT_BIOMAT.PATIENTS_ID
+
+delete DATA_W693_NPR_RED_FLAGS
+from deleted, DATA_W693_NPR_RED_FLAGS
+where deleted.PATIENTS_ID = DATA_W693_NPR_RED_FLAGS.PATIENTS_ID
+
+delete DATA_W693_OBZVON_CHZ
+from deleted, DATA_W693_OBZVON_CHZ
+where deleted.PATIENTS_ID = DATA_W693_OBZVON_CHZ.PATIENTS_ID
+
+delete DATA_W693_OBZVON_TERAPEVT
+from deleted, DATA_W693_OBZVON_TERAPEVT
+where deleted.PATIENTS_ID = DATA_W693_OBZVON_TERAPEVT.PATIENTS_ID
+
+delete DATA_W693_OBZVON_VP
+from deleted, DATA_W693_OBZVON_VP
+where deleted.PATIENTS_ID = DATA_W693_OBZVON_VP.PATIENTS_ID
+
+delete DATA_W693_OBZVON_VRT
+from deleted, DATA_W693_OBZVON_VRT
+where deleted.PATIENTS_ID = DATA_W693_OBZVON_VRT.PATIENTS_ID
+
+delete DATA_W693_OFTALMO_EXAM
+from deleted, DATA_W693_OFTALMO_EXAM
+where deleted.PATIENTS_ID = DATA_W693_OFTALMO_EXAM.PATIENTS_ID
+
+delete DATA_W693_OPER_ANAMNEZ
+from deleted, DATA_W693_OPER_ANAMNEZ
+where deleted.PATIENTS_ID = DATA_W693_OPER_ANAMNEZ.PATIENTS_ID
+
+delete DATA_W693_OSLOJNENIE
+from deleted, DATA_W693_OSLOJNENIE
+where deleted.PATIENTS_ID = DATA_W693_OSLOJNENIE.PATIENTS_ID
+
+delete DATA_W693_OSMOTR_AKUSHERKI
+from deleted, DATA_W693_OSMOTR_AKUSHERKI
+where deleted.PATIENTS_ID = DATA_W693_OSMOTR_AKUSHERKI.PATIENTS_ID
+
+delete DATA_W693_OSTATKI_PREP
+from deleted, DATA_W693_OSTATKI_PREP
+where deleted.PATIENTS_ID = DATA_W693_OSTATKI_PREP.PATIENTS_ID
+
+delete DATA_W693_OSTATKI_PREP_CHZ
+from deleted, DATA_W693_OSTATKI_PREP_CHZ
+where deleted.PATIENTS_ID = DATA_W693_OSTATKI_PREP_CHZ.PATIENTS_ID
+
+delete DATA_W693_OTMENA_PREDSTARTA
+from deleted, DATA_W693_OTMENA_PREDSTARTA
+where deleted.PATIENTS_ID = DATA_W693_OTMENA_PREDSTARTA.PATIENTS_ID
+
+delete DATA_W693_OTMENPROCEDUR
+from deleted, DATA_W693_OTMENPROCEDUR
+where deleted.PATIENTS_ID = DATA_W693_OTMENPROCEDUR.PATIENTS_ID
+
+delete DATA_W693_OTSROCHKA_PAY
+from deleted, DATA_W693_OTSROCHKA_PAY
+where deleted.PATIENTS_ID = DATA_W693_OTSROCHKA_PAY.PATIENTS_ID
+
+delete DATA_W693_DOVERENNOST_3
+from deleted, DATA_W693_DOVERENNOST_3
+where deleted.PATIENTS_ID = DATA_W693_DOVERENNOST_3.PATIENTS_ID
+
+delete DATA_W693_DYNAMIC_ENDOCRIN
+from deleted, DATA_W693_DYNAMIC_ENDOCRIN
+where deleted.PATIENTS_ID = DATA_W693_DYNAMIC_ENDOCRIN.PATIENTS_ID
+
+delete DATA_W693_DYNAMICS_ENDOC
+from deleted, DATA_W693_DYNAMICS_ENDOC
+where deleted.PATIENTS_ID = DATA_W693_DYNAMICS_ENDOC.PATIENTS_ID
+
+delete DATA_W693_ECHOCARDIOGRAPHY
+from deleted, DATA_W693_ECHOCARDIOGRAPHY
+where deleted.PATIENTS_ID = DATA_W693_ECHOCARDIOGRAPHY.PATIENTS_ID
+
+delete DATA_W693_ENDOC_THERAPY
+from deleted, DATA_W693_ENDOC_THERAPY
+where deleted.PATIENTS_ID = DATA_W693_ENDOC_THERAPY.PATIENTS_ID
+
+delete DATA_W693_ENDOMETR_QUESTION
+from deleted, DATA_W693_ENDOMETR_QUESTION
+where deleted.PATIENTS_ID = DATA_W693_ENDOMETR_QUESTION.PATIENTS_ID
+
+delete DATA_W693_GENETIC_SCREENING
+from deleted, DATA_W693_GENETIC_SCREENING
+where deleted.PATIENTS_ID = DATA_W693_GENETIC_SCREENING.PATIENTS_ID
+
+delete DATA_W693_GENETIK
+from deleted, DATA_W693_GENETIK
+where deleted.PATIENTS_ID = DATA_W693_GENETIK.PATIENTS_ID
+
+delete DATA_W693_GENETIS_ANAMNEZ
+from deleted, DATA_W693_GENETIS_ANAMNEZ
+where deleted.PATIENTS_ID = DATA_W693_GENETIS_ANAMNEZ.PATIENTS_ID
+
+delete DATA_W693_GINEKOLOG_OPOSNIK
+from deleted, DATA_W693_GINEKOLOG_OPOSNIK
+where deleted.PATIENTS_ID = DATA_W693_GINEKOLOG_OPOSNIK.PATIENTS_ID
+
+delete DATA_W693_GISTEROSKOPIYA
+from deleted, DATA_W693_GISTEROSKOPIYA
+where deleted.PATIENTS_ID = DATA_W693_GISTEROSKOPIYA.PATIENTS_ID
+
+delete DATA_W693_GLASS_RECIEPT
+from deleted, DATA_W693_GLASS_RECIEPT
+where deleted.PATIENTS_ID = DATA_W693_GLASS_RECIEPT.PATIENTS_ID
+
+delete DATA_W693_GODOVOE_OBSL
+from deleted, DATA_W693_GODOVOE_OBSL
+where deleted.PATIENTS_ID = DATA_W693_GODOVOE_OBSL.PATIENTS_ID
+
+delete DATA_W693_GOMOTRANSFUZIYA
+from deleted, DATA_W693_GOMOTRANSFUZIYA
+where deleted.PATIENTS_ID = DATA_W693_GOMOTRANSFUZIYA.PATIENTS_ID
+
+delete DATA_W693_GORMONU
+from deleted, DATA_W693_GORMONU
+where deleted.PATIENTS_ID = DATA_W693_GORMONU.PATIENTS_ID
+
+delete DATA_W693_GRAVIDOGRAMMA
+from deleted, DATA_W693_GRAVIDOGRAMMA
+where deleted.PATIENTS_ID = DATA_W693_GRAVIDOGRAMMA.PATIENTS_ID
+
+delete DATA_W693_GRIPP
+from deleted, DATA_W693_GRIPP
+where deleted.PATIENTS_ID = DATA_W693_GRIPP.PATIENTS_ID
+
+delete DATA_W693_HTB
+from deleted, DATA_W693_HTB
+where deleted.PATIENTS_ID = DATA_W693_HTB.PATIENTS_ID
+
+delete DATA_W693_IMMUNOGLOBULINS
+from deleted, DATA_W693_IMMUNOGLOBULINS
+where deleted.PATIENTS_ID = DATA_W693_IMMUNOGLOBULINS.PATIENTS_ID
+
+delete DATA_W693_INFECTION_EXPRESS
+from deleted, DATA_W693_INFECTION_EXPRESS
+where deleted.PATIENTS_ID = DATA_W693_INFECTION_EXPRESS.PATIENTS_ID
+
+delete DATA_W693_INFO_FEO
+from deleted, DATA_W693_INFO_FEO
+where deleted.PATIENTS_ID = DATA_W693_INFO_FEO.PATIENTS_ID
+
+delete DATA_W693_DOPUSK_K_DONOR
+from deleted, DATA_W693_DOPUSK_K_DONOR
+where deleted.PATIENTS_ID = DATA_W693_DOPUSK_K_DONOR.PATIENTS_ID
+
+delete DATA_W693_CRYO_ZHYRN_ZAYAV
+from deleted, DATA_W693_CRYO_ZHYRN_ZAYAV
+where deleted.PATIENTS_ID = DATA_W693_CRYO_ZHYRN_ZAYAV.PATIENTS_ID
+
+delete DATA_W693_CRYO_ISHOD
+from deleted, DATA_W693_CRYO_ISHOD
+where deleted.PATIENTS_ID = DATA_W693_CRYO_ISHOD.PATIENTS_ID
+
+delete DATA_W693_CRYO_POKUP_SPERM
+from deleted, DATA_W693_CRYO_POKUP_SPERM
+where deleted.PATIENTS_ID = DATA_W693_CRYO_POKUP_SPERM.PATIENTS_ID
+
+delete DATA_W693_ART_TH_OOCITS
+from deleted, DATA_W693_ART_TH_OOCITS
+where deleted.PATIENTS_ID = DATA_W693_ART_TH_OOCITS.PATIENTS_ID
+
+delete DATA_W693_ART_TRAN_INFO
+from deleted, DATA_W693_ART_TRAN_INFO
+where deleted.PATIENTS_ID = DATA_W693_ART_TRAN_INFO.PATIENTS_ID
+
+delete DATA_W693_AVANSOVII_PLATEG
+from deleted, DATA_W693_AVANSOVII_PLATEG
+where deleted.PATIENTS_ID = DATA_W693_AVANSOVII_PLATEG.PATIENTS_ID
+
+delete DATA_W693_BANK_CRYOS_SVOD
+from deleted, DATA_W693_BANK_CRYOS_SVOD
+where deleted.PATIENTS_ID = DATA_W693_BANK_CRYOS_SVOD.PATIENTS_ID
+
+delete DATA_W693_BANK_CRYOSPERM
+from deleted, DATA_W693_BANK_CRYOSPERM
+where deleted.PATIENTS_ID = DATA_W693_BANK_CRYOSPERM.PATIENTS_ID
+
+delete DATA_W693_ART_POKUPKA_SPERM
+from deleted, DATA_W693_ART_POKUPKA_SPERM
+where deleted.PATIENTS_ID = DATA_W693_ART_POKUPKA_SPERM.PATIENTS_ID
+
+delete DATA_W693_ART_SPERM_DEFREEZ
+from deleted, DATA_W693_ART_SPERM_DEFREEZ
+where deleted.PATIENTS_ID = DATA_W693_ART_SPERM_DEFREEZ.PATIENTS_ID
+
+delete DATA_W693_CRYOBANK_SPERMI
+from deleted, DATA_W693_CRYOBANK_SPERMI
+where deleted.PATIENTS_ID = DATA_W693_CRYOBANK_SPERMI.PATIENTS_ID
+
+delete DATA_W693_DANNUE_KRIOBANK
+from deleted, DATA_W693_DANNUE_KRIOBANK
+where deleted.PATIENTS_ID = DATA_W693_DANNUE_KRIOBANK.PATIENTS_ID
+
+delete DATA_W693_DATA_SPR_NALOG
+from deleted, DATA_W693_DATA_SPR_NALOG
+where deleted.PATIENTS_ID = DATA_W693_DATA_SPR_NALOG.PATIENTS_ID
+
+delete DATA_W693_DATA_VB
+from deleted, DATA_W693_DATA_VB
+where deleted.PATIENTS_ID = DATA_W693_DATA_VB.PATIENTS_ID
+
+delete DATA_W693_DATA185
+from deleted, DATA_W693_DATA185
+where deleted.PATIENTS_ID = DATA_W693_DATA185.PATIENTS_ID
+
+delete DATA_W693_DATA249
+from deleted, DATA_W693_DATA249
+where deleted.PATIENTS_ID = DATA_W693_DATA249.PATIENTS_ID
+
+delete DATA_W693_DATA258
+from deleted, DATA_W693_DATA258
+where deleted.PATIENTS_ID = DATA_W693_DATA258.PATIENTS_ID
+
+delete DATA_W693_DATA259
+from deleted, DATA_W693_DATA259
+where deleted.PATIENTS_ID = DATA_W693_DATA259.PATIENTS_ID
+
+delete DATA_W693_DATA260
+from deleted, DATA_W693_DATA260
+where deleted.PATIENTS_ID = DATA_W693_DATA260.PATIENTS_ID
+
+delete DATA_W693_DATA262
+from deleted, DATA_W693_DATA262
+where deleted.PATIENTS_ID = DATA_W693_DATA262.PATIENTS_ID
+
+delete DATA_W693_DATA286
+from deleted, DATA_W693_DATA286
+where deleted.PATIENTS_ID = DATA_W693_DATA286.PATIENTS_ID
+
+delete DATA_W693_DATA287
+from deleted, DATA_W693_DATA287
+where deleted.PATIENTS_ID = DATA_W693_DATA287.PATIENTS_ID
+
+delete DATA_W693_DATA288
+from deleted, DATA_W693_DATA288
+where deleted.PATIENTS_ID = DATA_W693_DATA288.PATIENTS_ID
+
+delete DATA_W693_DATA298
+from deleted, DATA_W693_DATA298
+where deleted.PATIENTS_ID = DATA_W693_DATA298.PATIENTS_ID
+
+delete DATA_W693_DATA306
+from deleted, DATA_W693_DATA306
+where deleted.PATIENTS_ID = DATA_W693_DATA306.PATIENTS_ID
+
+delete DATA_W693_DATA311
+from deleted, DATA_W693_DATA311
+where deleted.PATIENTS_ID = DATA_W693_DATA311.PATIENTS_ID
+
+delete DATA_W693_DATA312
+from deleted, DATA_W693_DATA312
+where deleted.PATIENTS_ID = DATA_W693_DATA312.PATIENTS_ID
+
+delete DATA_W693_DATA315
+from deleted, DATA_W693_DATA315
+where deleted.PATIENTS_ID = DATA_W693_DATA315.PATIENTS_ID
+
+delete DATA_W693_DATA327
+from deleted, DATA_W693_DATA327
+where deleted.PATIENTS_ID = DATA_W693_DATA327.PATIENTS_ID
+
+delete DATA_W693_DATA334
+from deleted, DATA_W693_DATA334
+where deleted.PATIENTS_ID = DATA_W693_DATA334.PATIENTS_ID
+
+delete DATA_W693_DATA336
+from deleted, DATA_W693_DATA336
+where deleted.PATIENTS_ID = DATA_W693_DATA336.PATIENTS_ID
+
+delete DATA_W693_DATA337
+from deleted, DATA_W693_DATA337
+where deleted.PATIENTS_ID = DATA_W693_DATA337.PATIENTS_ID
+
+delete DATA_W693_DATA345
+from deleted, DATA_W693_DATA345
+where deleted.PATIENTS_ID = DATA_W693_DATA345.PATIENTS_ID
+
+delete DATA_W693_DECRET
+from deleted, DATA_W693_DECRET
+where deleted.PATIENTS_ID = DATA_W693_DECRET.PATIENTS_ID
+
+delete DATA_W693_DEFLORATION
+from deleted, DATA_W693_DEFLORATION
+where deleted.PATIENTS_ID = DATA_W693_DEFLORATION.PATIENTS_ID
+
+delete DATA_W693_DIASKIN_TEST
+from deleted, DATA_W693_DIASKIN_TEST
+where deleted.PATIENTS_ID = DATA_W693_DIASKIN_TEST.PATIENTS_ID
+
+delete DATA_W693_DISCOUNT_BOSS
+from deleted, DATA_W693_DISCOUNT_BOSS
+where deleted.PATIENTS_ID = DATA_W693_DISCOUNT_BOSS.PATIENTS_ID
+
+delete DATA_W693_DISTR_CERTIFICATE
+from deleted, DATA_W693_DISTR_CERTIFICATE
+where deleted.PATIENTS_ID = DATA_W693_DISTR_CERTIFICATE.PATIENTS_ID
+
+delete DATA_W693_DNEVNIK_NABLUDENI
+from deleted, DATA_W693_DNEVNIK_NABLUDENI
+where deleted.PATIENTS_ID = DATA_W693_DNEVNIK_NABLUDENI.PATIENTS_ID
+
+delete DATA_W693_DOC_FOMS
+from deleted, DATA_W693_DOC_FOMS
+where deleted.PATIENTS_ID = DATA_W693_DOC_FOMS.PATIENTS_ID
+
+delete DATA_W693_DOCTORS_VACATIOT
+from deleted, DATA_W693_DOCTORS_VACATIOT
+where deleted.PATIENTS_ID = DATA_W693_DOCTORS_VACATIOT.PATIENTS_ID
+
+delete DATA_W693_DOPUSK
+from deleted, DATA_W693_DOPUSK
+where deleted.PATIENTS_ID = DATA_W693_DOPUSK.PATIENTS_ID
+
+delete DATA_W693_BELOK_MOCHA
+from deleted, DATA_W693_BELOK_MOCHA
+where deleted.PATIENTS_ID = DATA_W693_BELOK_MOCHA.PATIENTS_ID
+
+delete DATA_W693_BEREM_OBZV
+from deleted, DATA_W693_BEREM_OBZV
+where deleted.PATIENTS_ID = DATA_W693_BEREM_OBZV.PATIENTS_ID
+
+delete DATA_W693_BIM
+from deleted, DATA_W693_BIM
+where deleted.PATIENTS_ID = DATA_W693_BIM.PATIENTS_ID
+
+delete DATA_W693_BUGIROVANIE
+from deleted, DATA_W693_BUGIROVANIE
+where deleted.PATIENTS_ID = DATA_W693_BUGIROVANIE.PATIENTS_ID
+
+delete DATA_W693_CALL_BY_PRISKA
+from deleted, DATA_W693_CALL_BY_PRISKA
+where deleted.PATIENTS_ID = DATA_W693_CALL_BY_PRISKA.PATIENTS_ID
+
+delete DATA_W693_CATEGORY_DOCTOR
+from deleted, DATA_W693_CATEGORY_DOCTOR
+where deleted.PATIENTS_ID = DATA_W693_CATEGORY_DOCTOR.PATIENTS_ID
+
+delete DATA_W693_CEL_ZNACH_SPER
+from deleted, DATA_W693_CEL_ZNACH_SPER
+where deleted.PATIENTS_ID = DATA_W693_CEL_ZNACH_SPER.PATIENTS_ID
+
+delete DATA_W693_CERTIFICATE
+from deleted, DATA_W693_CERTIFICATE
+where deleted.PATIENTS_ID = DATA_W693_CERTIFICATE.PATIENTS_ID
+
+delete DATA_W693_CHECK_LIST_DE_SV
+from deleted, DATA_W693_CHECK_LIST_DE_SV
+where deleted.PATIENTS_ID = DATA_W693_CHECK_LIST_DE_SV.PATIENTS_ID
+
+delete DATA_W693_CHECK_LIST_DO
+from deleted, DATA_W693_CHECK_LIST_DO
+where deleted.PATIENTS_ID = DATA_W693_CHECK_LIST_DO.PATIENTS_ID
+
+delete DATA_W693_CHECK_PP
+from deleted, DATA_W693_CHECK_PP
+where deleted.PATIENTS_ID = DATA_W693_CHECK_PP.PATIENTS_ID
+
+delete DATA_W693_CHICKENPOX
+from deleted, DATA_W693_CHICKENPOX
+where deleted.PATIENTS_ID = DATA_W693_CHICKENPOX.PATIENTS_ID
+
+delete DATA_W693_CHILD_INFECTION
+from deleted, DATA_W693_CHILD_INFECTION
+where deleted.PATIENTS_ID = DATA_W693_CHILD_INFECTION.PATIENTS_ID
+
+delete DATA_W693_CHITOLOG_KISTA
+from deleted, DATA_W693_CHITOLOG_KISTA
+where deleted.PATIENTS_ID = DATA_W693_CHITOLOG_KISTA.PATIENTS_ID
+
+delete DATA_W693_CHITOLOG_PR_GHIDK
+from deleted, DATA_W693_CHITOLOG_PR_GHIDK
+where deleted.PATIENTS_ID = DATA_W693_CHITOLOG_PR_GHIDK.PATIENTS_ID
+
+delete DATA_W693_CITOLOGY_BREAST
+from deleted, DATA_W693_CITOLOGY_BREAST
+where deleted.PATIENTS_ID = DATA_W693_CITOLOGY_BREAST.PATIENTS_ID
+
+delete DATA_W693_COMMUNICATION
+from deleted, DATA_W693_COMMUNICATION
+where deleted.PATIENTS_ID = DATA_W693_COMMUNICATION.PATIENTS_ID
+
+delete DATA_W693_CONTR_KARTA_VESA
+from deleted, DATA_W693_CONTR_KARTA_VESA
+where deleted.PATIENTS_ID = DATA_W693_CONTR_KARTA_VESA.PATIENTS_ID
+
+delete DATA_W693_CONVERSATION_CITO
+from deleted, DATA_W693_CONVERSATION_CITO
+where deleted.PATIENTS_ID = DATA_W693_CONVERSATION_CITO.PATIENTS_ID
+
+delete DATA_W693_COPROGRAM
+from deleted, DATA_W693_COPROGRAM
+where deleted.PATIENTS_ID = DATA_W693_COPROGRAM.PATIENTS_ID
+
+delete DATA_W693_CRYO_CICLE_FREEZ
+from deleted, DATA_W693_CRYO_CICLE_FREEZ
+where deleted.PATIENTS_ID = DATA_W693_CRYO_CICLE_FREEZ.PATIENTS_ID
+
+delete DATA_W693_ART_DOSTUP_OOCITS
+from deleted, DATA_W693_ART_DOSTUP_OOCITS
+where deleted.PATIENTS_ID = DATA_W693_ART_DOSTUP_OOCITS.PATIENTS_ID
+
+delete DATA_W693_ART_EMBR_DEFRIZ
+from deleted, DATA_W693_ART_EMBR_DEFRIZ
+where deleted.PATIENTS_ID = DATA_W693_ART_EMBR_DEFRIZ.PATIENTS_ID
+
+delete DATA_W693_ART_HRAN
+from deleted, DATA_W693_ART_HRAN
+where deleted.PATIENTS_ID = DATA_W693_ART_HRAN.PATIENTS_ID
+
+delete DATA_W693_ART_OOCITS_TRANS
+from deleted, DATA_W693_ART_OOCITS_TRANS
+where deleted.PATIENTS_ID = DATA_W693_ART_OOCITS_TRANS.PATIENTS_ID
+
+delete DATA_W693_ART_CRYO_OOCITS
+from deleted, DATA_W693_ART_CRYO_OOCITS
+where deleted.PATIENTS_ID = DATA_W693_ART_CRYO_OOCITS.PATIENTS_ID
+
+delete DATA_W693_ART_BRON_SPERM
+from deleted, DATA_W693_ART_BRON_SPERM
+where deleted.PATIENTS_ID = DATA_W693_ART_BRON_SPERM.PATIENTS_ID
+
+delete DATA_W671_VRT_OBZVON
+from deleted, DATA_W671_VRT_OBZVON
+where deleted.PATIENTS_ID = DATA_W671_VRT_OBZVON.PATIENTS_ID
+
+delete DATA_W671_VRT_PER_REPR_MUZ
+from deleted, DATA_W671_VRT_PER_REPR_MUZ
+where deleted.PATIENTS_ID = DATA_W671_VRT_PER_REPR_MUZ.PATIENTS_ID
+
+delete DATA_W671_VRT_REPR_FUNK
+from deleted, DATA_W671_VRT_REPR_FUNK
+where deleted.PATIENTS_ID = DATA_W671_VRT_REPR_FUNK.PATIENTS_ID
+
+delete DATA_W671_VRT_VAG_OSM
+from deleted, DATA_W671_VRT_VAG_OSM
+where deleted.PATIENTS_ID = DATA_W671_VRT_VAG_OSM.PATIENTS_ID
+
+delete DATA_W671_VRT_VNESH_OSM
+from deleted, DATA_W671_VRT_VNESH_OSM
+where deleted.PATIENTS_ID = DATA_W671_VRT_VNESH_OSM.PATIENTS_ID
+
+delete DATA_W671_VRT_VOZVRAT
+from deleted, DATA_W671_VRT_VOZVRAT
+where deleted.PATIENTS_ID = DATA_W671_VRT_VOZVRAT.PATIENTS_ID
+
+delete DATA_PMT_ART_CYCLE
+from deleted, DATA_PMT_ART_CYCLE
+where deleted.PATIENTS_ID = DATA_PMT_ART_CYCLE.PATIENTS_ID
+
+delete DATA_W671_VRT_ZAKL
+from deleted, DATA_W671_VRT_ZAKL
+where deleted.PATIENTS_ID = DATA_W671_VRT_ZAKL.PATIENTS_ID
+
+delete DATA_W671_VRTBL
+from deleted, DATA_W671_VRTBL
+where deleted.PATIENTS_ID = DATA_W671_VRTBL.PATIENTS_ID
+
+delete DATA_W693_057_COUNTER
+from deleted, DATA_W693_057_COUNTER
+where deleted.PATIENTS_ID = DATA_W693_057_COUNTER.PATIENTS_ID
+
+delete DATA_W693_ACT_DONE_SERV
+from deleted, DATA_W693_ACT_DONE_SERV
+where deleted.PATIENTS_ID = DATA_W693_ACT_DONE_SERV.PATIENTS_ID
+
+delete DATA_W693_ACTS_DONE_SERV
+from deleted, DATA_W693_ACTS_DONE_SERV
+where deleted.PATIENTS_ID = DATA_W693_ACTS_DONE_SERV.PATIENTS_ID
+
+delete DATA_W693_AGREESTATUS
+from deleted, DATA_W693_AGREESTATUS
+where deleted.PATIENTS_ID = DATA_W693_AGREESTATUS.PATIENTS_ID
+
+delete DATA_W693_ALENA_OTCHET
+from deleted, DATA_W693_ALENA_OTCHET
+where deleted.PATIENTS_ID = DATA_W693_ALENA_OTCHET.PATIENTS_ID
+
+delete DATA_W693_ALENA_PERIOD
+from deleted, DATA_W693_ALENA_PERIOD
+where deleted.PATIENTS_ID = DATA_W693_ALENA_PERIOD.PATIENTS_ID
+
+delete DATA_W693_ALEXTEST
+from deleted, DATA_W693_ALEXTEST
+where deleted.PATIENTS_ID = DATA_W693_ALEXTEST.PATIENTS_ID
+
+delete DATA_W693_AN_UROLOG
+from deleted, DATA_W693_AN_UROLOG
+where deleted.PATIENTS_ID = DATA_W693_AN_UROLOG.PATIENTS_ID
+
+delete DATA_W693_ANALISZ_SPERM_KDS
+from deleted, DATA_W693_ANALISZ_SPERM_KDS
+where deleted.PATIENTS_ID = DATA_W693_ANALISZ_SPERM_KDS.PATIENTS_ID
+
+delete DATA_W693_ANALIZ_DONORAM
+from deleted, DATA_W693_ANALIZ_DONORAM
+where deleted.PATIENTS_ID = DATA_W693_ANALIZ_DONORAM.PATIENTS_ID
+
+delete DATA_W693_ANALIZI_PRIEM
+from deleted, DATA_W693_ANALIZI_PRIEM
+where deleted.PATIENTS_ID = DATA_W693_ANALIZI_PRIEM.PATIENTS_ID
+
+delete DATA_W693_ANAMNEZ_REPRODUKR
+from deleted, DATA_W693_ANAMNEZ_REPRODUKR
+where deleted.PATIENTS_ID = DATA_W693_ANAMNEZ_REPRODUKR.PATIENTS_ID
+
+delete DATA_W693_ANEST_POSOBIE
+from deleted, DATA_W693_ANEST_POSOBIE
+where deleted.PATIENTS_ID = DATA_W693_ANEST_POSOBIE.PATIENTS_ID
+
+delete DATA_W693_ANESWT_KATETER
+from deleted, DATA_W693_ANESWT_KATETER
+where deleted.PATIENTS_ID = DATA_W693_ANESWT_KATETER.PATIENTS_ID
+
+delete DATA_W693_ANKETA_KOVID
+from deleted, DATA_W693_ANKETA_KOVID
+where deleted.PATIENTS_ID = DATA_W693_ANKETA_KOVID.PATIENTS_ID
+
+delete DATA_W693_ANNUAL_GO
+from deleted, DATA_W693_ANNUAL_GO
+where deleted.PATIENTS_ID = DATA_W693_ANNUAL_GO.PATIENTS_ID
+
+delete DATA_W693_APPOINTMENT_LIST
+from deleted, DATA_W693_APPOINTMENT_LIST
+where deleted.PATIENTS_ID = DATA_W693_APPOINTMENT_LIST.PATIENTS_ID
+
+delete DATA_W693_ART_AFTER_PUNC
+from deleted, DATA_W693_ART_AFTER_PUNC
+where deleted.PATIENTS_ID = DATA_W693_ART_AFTER_PUNC.PATIENTS_ID
+
+delete DATA_PMT_ART_TRANSFER_CATH
+from deleted, DATA_PMT_ART_TRANSFER_CATH
+where deleted.PATIENTS_ID = DATA_PMT_ART_TRANSFER_CATH.PATIENTS_ID
+
+delete DATA_PMT_CARD_TRANSFERS
+from deleted, DATA_PMT_CARD_TRANSFERS
+where deleted.PATIENTS_ID = DATA_PMT_CARD_TRANSFERS.PATIENTS_ID
+
+delete DATA_PMT_CHILDREN
+from deleted, DATA_PMT_CHILDREN
+where deleted.PATIENTS_ID = DATA_PMT_CHILDREN.PATIENTS_ID
+
+delete DATA_PMT_CRANIAL_EXAM
+from deleted, DATA_PMT_CRANIAL_EXAM
+where deleted.PATIENTS_ID = DATA_PMT_CRANIAL_EXAM.PATIENTS_ID
+
+delete DATA_PMT_DONOR_CARD
+from deleted, DATA_PMT_DONOR_CARD
+where deleted.PATIENTS_ID = DATA_PMT_DONOR_CARD.PATIENTS_ID
+
+delete DATA_PMT_ISS_RTS_TRISS_CALC
+from deleted, DATA_PMT_ISS_RTS_TRISS_CALC
+where deleted.PATIENTS_ID = DATA_PMT_ISS_RTS_TRISS_CALC.PATIENTS_ID
+
+delete DATA_PMT_OSTEOPATH_EXAM
+from deleted, DATA_PMT_OSTEOPATH_EXAM
+where deleted.PATIENTS_ID = DATA_PMT_OSTEOPATH_EXAM.PATIENTS_ID
+
+delete DATA_PMT_PAST_ILLNESSES
+from deleted, DATA_PMT_PAST_ILLNESSES
+where deleted.PATIENTS_ID = DATA_PMT_PAST_ILLNESSES.PATIENTS_ID
+
+delete DATA_PMT_PATIENTS_HISTORY
+from deleted, DATA_PMT_PATIENTS_HISTORY
+where deleted.PATIENTS_ID = DATA_PMT_PATIENTS_HISTORY.PATIENTS_ID
+
+delete DATA_PMT_ART_HORM_TREAT
+from deleted, DATA_PMT_ART_HORM_TREAT
+where deleted.PATIENTS_ID = DATA_PMT_ART_HORM_TREAT.PATIENTS_ID
+
+delete DATA_PMT_ART_INFERT_ANAM
+from deleted, DATA_PMT_ART_INFERT_ANAM
+where deleted.PATIENTS_ID = DATA_PMT_ART_INFERT_ANAM.PATIENTS_ID
+
+delete DATA_PMT_ART_KARYOTYPE
+from deleted, DATA_PMT_ART_KARYOTYPE
+where deleted.PATIENTS_ID = DATA_PMT_ART_KARYOTYPE.PATIENTS_ID
+
+delete DATA_PMT_ART_OVARIA
+from deleted, DATA_PMT_ART_OVARIA
+where deleted.PATIENTS_ID = DATA_PMT_ART_OVARIA.PATIENTS_ID
+
+delete DATA_PMT_ART_PRESCRIP
+from deleted, DATA_PMT_ART_PRESCRIP
+where deleted.PATIENTS_ID = DATA_PMT_ART_PRESCRIP.PATIENTS_ID
+
+delete DATA_PMT_ART_SPERMOGRAM
+from deleted, DATA_PMT_ART_SPERMOGRAM
+where deleted.PATIENTS_ID = DATA_PMT_ART_SPERMOGRAM.PATIENTS_ID
+
+delete DATA_PMT_ART_SPOUSE
+from deleted, DATA_PMT_ART_SPOUSE
+where deleted.PATIENTS_ID = DATA_PMT_ART_SPOUSE.PATIENTS_ID
+
+delete DATA_PMT_ART_SURGICAL_TREAT
+from deleted, DATA_PMT_ART_SURGICAL_TREAT
+where deleted.PATIENTS_ID = DATA_PMT_ART_SURGICAL_TREAT.PATIENTS_ID
+
+delete DATA_PMT_ART_SURR_MOTHER
+from deleted, DATA_PMT_ART_SURR_MOTHER
+where deleted.PATIENTS_ID = DATA_PMT_ART_SURR_MOTHER.PATIENTS_ID
+
+delete DATA_PMT_PATIENTS_SPORTS
+from deleted, DATA_PMT_PATIENTS_SPORTS
+where deleted.PATIENTS_ID = DATA_PMT_PATIENTS_SPORTS.PATIENTS_ID
+
+delete DATA_PMT_PSY_INSPECTION
+from deleted, DATA_PMT_PSY_INSPECTION
+where deleted.PATIENTS_ID = DATA_PMT_PSY_INSPECTION.PATIENTS_ID
+
+delete DATA_PMT_PSY_TESTS
+from deleted, DATA_PMT_PSY_TESTS
+where deleted.PATIENTS_ID = DATA_PMT_PSY_TESTS.PATIENTS_ID
+
+delete DATA_PMT_PULMONOLOG_ASTHMA
+from deleted, DATA_PMT_PULMONOLOG_ASTHMA
+where deleted.PATIENTS_ID = DATA_PMT_PULMONOLOG_ASTHMA.PATIENTS_ID
+
+delete DATA_PMT_PULMONOLOG_COPD
+from deleted, DATA_PMT_PULMONOLOG_COPD
+where deleted.PATIENTS_ID = DATA_PMT_PULMONOLOG_COPD.PATIENTS_ID
+
+delete DATA_PMT_PULMONOLOG_HOSP
+from deleted, DATA_PMT_PULMONOLOG_HOSP
+where deleted.PATIENTS_ID = DATA_PMT_PULMONOLOG_HOSP.PATIENTS_ID
+
+delete DATA_PMT_RELATIVES_DISEASES
+from deleted, DATA_PMT_RELATIVES_DISEASES
+where deleted.PATIENTS_ID = DATA_PMT_RELATIVES_DISEASES.PATIENTS_ID
+
+delete DATA_PMT_SPINAL_FLUID
+from deleted, DATA_PMT_SPINAL_FLUID
+where deleted.PATIENTS_ID = DATA_PMT_SPINAL_FLUID.PATIENTS_ID
+
+delete DATA_PMT_SPORT_ANAMNESIS
+from deleted, DATA_PMT_SPORT_ANAMNESIS
+where deleted.PATIENTS_ID = DATA_PMT_SPORT_ANAMNESIS.PATIENTS_ID
+
+delete DATA_PMT_SPORT_ANAMNESIS_C
+from deleted, DATA_PMT_SPORT_ANAMNESIS_C
+where deleted.PATIENTS_ID = DATA_PMT_SPORT_ANAMNESIS_C.PATIENTS_ID
+
+delete DATA_PMT_SPORT_OVERTRAINING
+from deleted, DATA_PMT_SPORT_OVERTRAINING
+where deleted.PATIENTS_ID = DATA_PMT_SPORT_OVERTRAINING.PATIENTS_ID
+
+delete DATA_PMT_SPORT_RESULTS
+from deleted, DATA_PMT_SPORT_RESULTS
+where deleted.PATIENTS_ID = DATA_PMT_SPORT_RESULTS.PATIENTS_ID
+
+delete DATA_PMT_SPORTS_START_DATE
+from deleted, DATA_PMT_SPORTS_START_DATE
+where deleted.PATIENTS_ID = DATA_PMT_SPORTS_START_DATE.PATIENTS_ID
+
+delete DATA_PMT_SPORTSMAN_RANKS
+from deleted, DATA_PMT_SPORTSMAN_RANKS
+where deleted.PATIENTS_ID = DATA_PMT_SPORTSMAN_RANKS.PATIENTS_ID
+
+delete DATA_PMT_TEST_PWC170
+from deleted, DATA_PMT_TEST_PWC170
+where deleted.PATIENTS_ID = DATA_PMT_TEST_PWC170.PATIENTS_ID
+
+delete DATA_PMT_TR_PLAN_CONCLUSION
+from deleted, DATA_PMT_TR_PLAN_CONCLUSION
+where deleted.PATIENTS_ID = DATA_PMT_TR_PLAN_CONCLUSION.PATIENTS_ID
+
+delete DATA_PMT_TRANSP_COM_PROT
+from deleted, DATA_PMT_TRANSP_COM_PROT
+where deleted.PATIENTS_ID = DATA_PMT_TRANSP_COM_PROT.PATIENTS_ID
+
+delete DATA_PMT_TRANSP_CONCLUSION
+from deleted, DATA_PMT_TRANSP_CONCLUSION
+where deleted.PATIENTS_ID = DATA_PMT_TRANSP_CONCLUSION.PATIENTS_ID
+
+delete DATA_PMT_TUB_EXAM
+from deleted, DATA_PMT_TUB_EXAM
+where deleted.PATIENTS_ID = DATA_PMT_TUB_EXAM.PATIENTS_ID
+
+delete DATA_PMT_US_ABD_AORTA
+from deleted, DATA_PMT_US_ABD_AORTA
+where deleted.PATIENTS_ID = DATA_PMT_US_ABD_AORTA.PATIENTS_ID
+
+delete DATA_PMT_US_ABD_CAV_L_NODES
+from deleted, DATA_PMT_US_ABD_CAV_L_NODES
+where deleted.PATIENTS_ID = DATA_PMT_US_ABD_CAV_L_NODES.PATIENTS_ID
+
+delete DATA_PMT_US_BILE_DUCTULES
+from deleted, DATA_PMT_US_BILE_DUCTULES
+where deleted.PATIENTS_ID = DATA_PMT_US_BILE_DUCTULES.PATIENTS_ID
+
+delete DATA_PMT_US_GALL_CHANG
+from deleted, DATA_PMT_US_GALL_CHANG
+where deleted.PATIENTS_ID = DATA_PMT_US_GALL_CHANG.PATIENTS_ID
+
+delete DATA_PMT_US_LOC_LYMPGH_NODES
+from deleted, DATA_PMT_US_LOC_LYMPGH_NODES
+where deleted.PATIENTS_ID = DATA_PMT_US_LOC_LYMPGH_NODES.PATIENTS_ID
+
+delete DATA_PMT_US_LOW_EXTREM_VEINS
+from deleted, DATA_PMT_US_LOW_EXTREM_VEINS
+where deleted.PATIENTS_ID = DATA_PMT_US_LOW_EXTREM_VEINS.PATIENTS_ID
+
+delete DATA_PMT_VISCERAL_EXAM
+from deleted, DATA_PMT_VISCERAL_EXAM
+where deleted.PATIENTS_ID = DATA_PMT_VISCERAL_EXAM.PATIENTS_ID
+
+delete DATA_POSTNATAL_EXAM
+from deleted, DATA_POSTNATAL_EXAM
+where deleted.PATIENTS_ID = DATA_POSTNATAL_EXAM.PATIENTS_ID
+
+delete DATA_PREGNANCY_COUNT
+from deleted, DATA_PREGNANCY_COUNT
+where deleted.PATIENTS_ID = DATA_PREGNANCY_COUNT.PATIENTS_ID
+
+delete DATA_PREGNANCY_PARTUS
+from deleted, DATA_PREGNANCY_PARTUS
+where deleted.PATIENTS_ID = DATA_PREGNANCY_PARTUS.PATIENTS_ID
+
+delete DATA_PRENATAL_EXAM
+from deleted, DATA_PRENATAL_EXAM
+where deleted.PATIENTS_ID = DATA_PRENATAL_EXAM.PATIENTS_ID
+
+delete DATA_PREPARATION_CHILDBIRTH
+from deleted, DATA_PREPARATION_CHILDBIRTH
+where deleted.PATIENTS_ID = DATA_PREPARATION_CHILDBIRTH.PATIENTS_ID
+
+delete DATA_PRESCR_AND_RECOMMEND
+from deleted, DATA_PRESCR_AND_RECOMMEND
+where deleted.PATIENTS_ID = DATA_PRESCR_AND_RECOMMEND.PATIENTS_ID
+
+delete DATA_PRESCRIPTIONS
+from deleted, DATA_PRESCRIPTIONS
+where deleted.PATIENTS_ID = DATA_PRESCRIPTIONS.PATIENTS_ID
+
+delete DATA_PREVIOUS_PREGNANCY
+from deleted, DATA_PREVIOUS_PREGNANCY
+where deleted.PATIENTS_ID = DATA_PREVIOUS_PREGNANCY.PATIENTS_ID
+
+delete DATA_PRIDATKI_MATKI
+from deleted, DATA_PRIDATKI_MATKI
+where deleted.PATIENTS_ID = DATA_PRIDATKI_MATKI.PATIENTS_ID
+
+delete DATA_PRINT_PARAMETERS
+from deleted, DATA_PRINT_PARAMETERS
+where deleted.PATIENTS_ID = DATA_PRINT_PARAMETERS.PATIENTS_ID
+
+delete DATA_PROCEDURES_PERFORM
+from deleted, DATA_PROCEDURES_PERFORM
+where deleted.PATIENTS_ID = DATA_PROCEDURES_PERFORM.PATIENTS_ID
+
+delete DATA_PROF_ROUTE
+from deleted, DATA_PROF_ROUTE
+where deleted.PATIENTS_ID = DATA_PROF_ROUTE.PATIENTS_ID
+
+delete DATA_PROFOSM_DISEASE
+from deleted, DATA_PROFOSM_DISEASE
+where deleted.PATIENTS_ID = DATA_PROFOSM_DISEASE.PATIENTS_ID
+
+delete DATA_PROFOSM_RES_DETAILS
+from deleted, DATA_PROFOSM_RES_DETAILS
+where deleted.PATIENTS_ID = DATA_PROFOSM_RES_DETAILS.PATIENTS_ID
+
+delete DATA_PROFOSM_RESPATDIR
+from deleted, DATA_PROFOSM_RESPATDIR
+where deleted.PATIENTS_ID = DATA_PROFOSM_RESPATDIR.PATIENTS_ID
+
+delete DATA_PROSTATE_SECRETION
+from deleted, DATA_PROSTATE_SECRETION
+where deleted.PATIENTS_ID = DATA_PROSTATE_SECRETION.PATIENTS_ID
+
+delete DATA_RADIATION_VICTIM_REC
+from deleted, DATA_RADIATION_VICTIM_REC
+where deleted.PATIENTS_ID = DATA_RADIATION_VICTIM_REC.PATIENTS_ID
+
+delete DATA_RECORDS_MED_ARCHIVE
+from deleted, DATA_RECORDS_MED_ARCHIVE
+where deleted.PATIENTS_ID = DATA_RECORDS_MED_ARCHIVE.PATIENTS_ID
+
+delete DATA_REFERR_MED_SOC_COMM
+from deleted, DATA_REFERR_MED_SOC_COMM
+where deleted.PATIENTS_ID = DATA_REFERR_MED_SOC_COMM.PATIENTS_ID
+
+delete DATA_RESEARCH_TECHNIC
+from deleted, DATA_RESEARCH_TECHNIC
+where deleted.PATIENTS_ID = DATA_RESEARCH_TECHNIC.PATIENTS_ID
+
+delete DATA_RESPIRATORY_ORGANS
+from deleted, DATA_RESPIRATORY_ORGANS
+where deleted.PATIENTS_ID = DATA_RESPIRATORY_ORGANS.PATIENTS_ID
+
+delete DATA_RODOVOI_SERTIFICAT
+from deleted, DATA_RODOVOI_SERTIFICAT
+where deleted.PATIENTS_ID = DATA_RODOVOI_SERTIFICAT.PATIENTS_ID
+
+delete DATA_SANATORIUM_SPA_CARD
+from deleted, DATA_SANATORIUM_SPA_CARD
+where deleted.PATIENTS_ID = DATA_SANATORIUM_SPA_CARD.PATIENTS_ID
+
+delete DATA_SATISFACT_LEVEL_FORM
+from deleted, DATA_SATISFACT_LEVEL_FORM
+where deleted.PATIENTS_ID = DATA_SATISFACT_LEVEL_FORM.PATIENTS_ID
+
+delete DATA_SCRAT_TEST_ALLERGENS
+from deleted, DATA_SCRAT_TEST_ALLERGENS
+where deleted.PATIENTS_ID = DATA_SCRAT_TEST_ALLERGENS.PATIENTS_ID
+
+delete DATA_SCRATCH_TEST_HEADING
+from deleted, DATA_SCRATCH_TEST_HEADING
+where deleted.PATIENTS_ID = DATA_SCRATCH_TEST_HEADING.PATIENTS_ID
+
+delete DATA_SERVICE_CALCULATION
+from deleted, DATA_SERVICE_CALCULATION
+where deleted.PATIENTS_ID = DATA_SERVICE_CALCULATION.PATIENTS_ID
+
+delete DATA_SKIN_NAILS_HAIR
+from deleted, DATA_SKIN_NAILS_HAIR
+where deleted.PATIENTS_ID = DATA_SKIN_NAILS_HAIR.PATIENTS_ID
+
+delete DATA_SPEECH_THERAP_EXAM
+from deleted, DATA_SPEECH_THERAP_EXAM
+where deleted.PATIENTS_ID = DATA_SPEECH_THERAP_EXAM.PATIENTS_ID
+
+delete DATA_SPERMOGRAM
+from deleted, DATA_SPERMOGRAM
+where deleted.PATIENTS_ID = DATA_SPERMOGRAM.PATIENTS_ID
+
+delete DATA_SPINAL_EPIDURAL_ANES
+from deleted, DATA_SPINAL_EPIDURAL_ANES
+where deleted.PATIENTS_ID = DATA_SPINAL_EPIDURAL_ANES.PATIENTS_ID
+
+delete DATA_STAGE_EPICRISIS
+from deleted, DATA_STAGE_EPICRISIS
+where deleted.PATIENTS_ID = DATA_STAGE_EPICRISIS.PATIENTS_ID
+
+delete DATA_STAT_COUPON
+from deleted, DATA_STAT_COUPON
+where deleted.PATIENTS_ID = DATA_STAT_COUPON.PATIENTS_ID
+
+delete DATA_STATUS_PRAESENS
+from deleted, DATA_STATUS_PRAESENS
+where deleted.PATIENTS_ID = DATA_STATUS_PRAESENS.PATIENTS_ID
+
+delete DATA_STUDENT_SERTIFICATES
+from deleted, DATA_STUDENT_SERTIFICATES
+where deleted.PATIENTS_ID = DATA_STUDENT_SERTIFICATES.PATIENTS_ID
+
+delete DATA_STUFF
+from deleted, DATA_STUFF
+where deleted.PATIENTS_ID = DATA_STUFF.PATIENTS_ID
+
+delete DATA_SURG_CONSULT_JOINTS
+from deleted, DATA_SURG_CONSULT_JOINTS
+where deleted.PATIENTS_ID = DATA_SURG_CONSULT_JOINTS.PATIENTS_ID
+
+delete DATA_SURG_EXAM_MAM_GLANDS
+from deleted, DATA_SURG_EXAM_MAM_GLANDS
+where deleted.PATIENTS_ID = DATA_SURG_EXAM_MAM_GLANDS.PATIENTS_ID
+
+delete DATA_SURGEON_EXAM
+from deleted, DATA_SURGEON_EXAM
+where deleted.PATIENTS_ID = DATA_SURGEON_EXAM.PATIENTS_ID
+
+delete DATA_SURGICAL_MANIPULAT
+from deleted, DATA_SURGICAL_MANIPULAT
+where deleted.PATIENTS_ID = DATA_SURGICAL_MANIPULAT.PATIENTS_ID
+
+delete DATA_SURGICAL_OPER
+from deleted, DATA_SURGICAL_OPER
+where deleted.PATIENTS_ID = DATA_SURGICAL_OPER.PATIENTS_ID
+
+delete DATA_SURGIKAL_BRIGADE
+from deleted, DATA_SURGIKAL_BRIGADE
+where deleted.PATIENTS_ID = DATA_SURGIKAL_BRIGADE.PATIENTS_ID
+
+delete DATA_TALON
+from deleted, DATA_TALON
+where deleted.PATIENTS_ID = DATA_TALON.PATIENTS_ID
+
+delete DATA_TEETH_MAP
+from deleted, DATA_TEETH_MAP
+where deleted.PATIENTS_ID = DATA_TEETH_MAP.PATIENTS_ID
+
+delete DATA_TELO_MATKI
+from deleted, DATA_TELO_MATKI
+where deleted.PATIENTS_ID = DATA_TELO_MATKI.PATIENTS_ID
+
+delete DATA_TRAFF_ACCID_NOTIFIC
+from deleted, DATA_TRAFF_ACCID_NOTIFIC
+where deleted.PATIENTS_ID = DATA_TRAFF_ACCID_NOTIFIC.PATIENTS_ID
+
+delete DATA_TRANSESOPHELECTROEX
+from deleted, DATA_TRANSESOPHELECTROEX
+where deleted.PATIENTS_ID = DATA_TRANSESOPHELECTROEX.PATIENTS_ID
+
+delete DATA_TRANSFERS
+from deleted, DATA_TRANSFERS
+where deleted.PATIENTS_ID = DATA_TRANSFERS.PATIENTS_ID
+
+delete DATA_TRANSFUSIONS
+from deleted, DATA_TRANSFUSIONS
+where deleted.PATIENTS_ID = DATA_TRANSFUSIONS.PATIENTS_ID
+
+delete DATA_TRAUMATOLOGIST_EXAM
+from deleted, DATA_TRAUMATOLOGIST_EXAM
+where deleted.PATIENTS_ID = DATA_TRAUMATOLOGIST_EXAM.PATIENTS_ID
+
+delete DATA_TREPONEMA_EXAM
+from deleted, DATA_TREPONEMA_EXAM
+where deleted.PATIENTS_ID = DATA_TREPONEMA_EXAM.PATIENTS_ID
+
+delete DATA_URG_NOTICE_FORM_058
+from deleted, DATA_URG_NOTICE_FORM_058
+where deleted.PATIENTS_ID = DATA_URG_NOTICE_FORM_058.PATIENTS_ID
+
+delete DATA_URINE_AN_PROT_EXCRET
+from deleted, DATA_URINE_AN_PROT_EXCRET
+where deleted.PATIENTS_ID = DATA_URINE_AN_PROT_EXCRET.PATIENTS_ID
+
+delete DATA_URINE_ANALYS_NECHYP
+from deleted, DATA_URINE_ANALYS_NECHYP
+where deleted.PATIENTS_ID = DATA_URINE_ANALYS_NECHYP.PATIENTS_ID
+
+delete DATA_UROGENITAL_SYSTEM
+from deleted, DATA_UROGENITAL_SYSTEM
+where deleted.PATIENTS_ID = DATA_UROGENITAL_SYSTEM.PATIENTS_ID
+
+delete DATA_UROLOGIST_EXAM
+from deleted, DATA_UROLOGIST_EXAM
+where deleted.PATIENTS_ID = DATA_UROLOGIST_EXAM.PATIENTS_ID
+
+delete DATA_UROLOGIST_SEX_LIFE
+from deleted, DATA_UROLOGIST_SEX_LIFE
+where deleted.PATIENTS_ID = DATA_UROLOGIST_SEX_LIFE.PATIENTS_ID
+
+delete DATA_US_ABDOMINAL_ORGANS
+from deleted, DATA_US_ABDOMINAL_ORGANS
+where deleted.PATIENTS_ID = DATA_US_ABDOMINAL_ORGANS.PATIENTS_ID
+
+delete DATA_US_ADDIT_EXAMS
+from deleted, DATA_US_ADDIT_EXAMS
+where deleted.PATIENTS_ID = DATA_US_ADDIT_EXAMS.PATIENTS_ID
+
+delete DATA_US_BLADDER
+from deleted, DATA_US_BLADDER
+where deleted.PATIENTS_ID = DATA_US_BLADDER.PATIENTS_ID
+
+delete DATA_US_BRACHIOCEPH_ARTER
+from deleted, DATA_US_BRACHIOCEPH_ARTER
+where deleted.PATIENTS_ID = DATA_US_BRACHIOCEPH_ARTER.PATIENTS_ID
+
+delete DATA_US_BRAIN
+from deleted, DATA_US_BRAIN
+where deleted.PATIENTS_ID = DATA_US_BRAIN.PATIENTS_ID
+
+delete DATA_US_CIRCLE_OF_WILLIS
+from deleted, DATA_US_CIRCLE_OF_WILLIS
+where deleted.PATIENTS_ID = DATA_US_CIRCLE_OF_WILLIS.PATIENTS_ID
+
+delete DATA_US_COXOFEMORAL_CHILD
+from deleted, DATA_US_COXOFEMORAL_CHILD
+where deleted.PATIENTS_ID = DATA_US_COXOFEMORAL_CHILD.PATIENTS_ID
+
+delete DATA_US_COXOFEMORAL_JOINT
+from deleted, DATA_US_COXOFEMORAL_JOINT
+where deleted.PATIENTS_ID = DATA_US_COXOFEMORAL_JOINT.PATIENTS_ID
+
+delete DATA_US_ELBOW_JOINT
+from deleted, DATA_US_ELBOW_JOINT
+where deleted.PATIENTS_ID = DATA_US_ELBOW_JOINT.PATIENTS_ID
+
+delete DATA_US_FOOT
+from deleted, DATA_US_FOOT
+where deleted.PATIENTS_ID = DATA_US_FOOT.PATIENTS_ID
+
+delete DATA_US_GALLBLADDER
+from deleted, DATA_US_GALLBLADDER
+where deleted.PATIENTS_ID = DATA_US_GALLBLADDER.PATIENTS_ID
+
+delete DATA_US_GENERAL
+from deleted, DATA_US_GENERAL
+where deleted.PATIENTS_ID = DATA_US_GENERAL.PATIENTS_ID
+
+delete DATA_US_HEART
+from deleted, DATA_US_HEART
+where deleted.PATIENTS_ID = DATA_US_HEART.PATIENTS_ID
+
+delete DATA_US_HUMERAL_JOINT
+from deleted, DATA_US_HUMERAL_JOINT
+where deleted.PATIENTS_ID = DATA_US_HUMERAL_JOINT.PATIENTS_ID
+
+delete DATA_US_IMAGE
+from deleted, DATA_US_IMAGE
+where deleted.PATIENTS_ID = DATA_US_IMAGE.PATIENTS_ID
+
+delete DATA_US_KIDNEY_VESSELS
+from deleted, DATA_US_KIDNEY_VESSELS
+where deleted.PATIENTS_ID = DATA_US_KIDNEY_VESSELS.PATIENTS_ID
+
+delete DATA_US_KIDNEYS
+from deleted, DATA_US_KIDNEYS
+where deleted.PATIENTS_ID = DATA_US_KIDNEYS.PATIENTS_ID
+
+delete DATA_US_KNEE_JOINT
+from deleted, DATA_US_KNEE_JOINT
+where deleted.PATIENTS_ID = DATA_US_KNEE_JOINT.PATIENTS_ID
+
+delete DATA_US_LIVER
+from deleted, DATA_US_LIVER
+where deleted.PATIENTS_ID = DATA_US_LIVER.PATIENTS_ID
+
+delete DATA_US_LOW_EXTREM_ARTER
+from deleted, DATA_US_LOW_EXTREM_ARTER
+where deleted.PATIENTS_ID = DATA_US_LOW_EXTREM_ARTER.PATIENTS_ID
+
+delete DATA_US_LOW_EXTREM_VEINS
+from deleted, DATA_US_LOW_EXTREM_VEINS
+where deleted.PATIENTS_ID = DATA_US_LOW_EXTREM_VEINS.PATIENTS_ID
+
+delete DATA_US_MAMMARY_GLANDS
+from deleted, DATA_US_MAMMARY_GLANDS
+where deleted.PATIENTS_ID = DATA_US_MAMMARY_GLANDS.PATIENTS_ID
+
+delete DATA_US_PANCREAS
+from deleted, DATA_US_PANCREAS
+where deleted.PATIENTS_ID = DATA_US_PANCREAS.PATIENTS_ID
+
+delete DATA_US_PELVIC_BOTTOM
+from deleted, DATA_US_PELVIC_BOTTOM
+where deleted.PATIENTS_ID = DATA_US_PELVIC_BOTTOM.PATIENTS_ID
+
+delete DATA_US_PENIS
+from deleted, DATA_US_PENIS
+where deleted.PATIENTS_ID = DATA_US_PENIS.PATIENTS_ID
+
+delete DATA_US_PERIT_CAVITY_VESS
+from deleted, DATA_US_PERIT_CAVITY_VESS
+where deleted.PATIENTS_ID = DATA_US_PERIT_CAVITY_VESS.PATIENTS_ID
+
+delete DATA_US_PREGNANT
+from deleted, DATA_US_PREGNANT
+where deleted.PATIENTS_ID = DATA_US_PREGNANT.PATIENTS_ID
+
+delete DATA_US_PREGNANT_DOPPLER
+from deleted, DATA_US_PREGNANT_DOPPLER
+where deleted.PATIENTS_ID = DATA_US_PREGNANT_DOPPLER.PATIENTS_ID
+
+delete DATA_US_PREGNANT_WOMAN
+from deleted, DATA_US_PREGNANT_WOMAN
+where deleted.PATIENTS_ID = DATA_US_PREGNANT_WOMAN.PATIENTS_ID
+
+delete DATA_US_PROSTATE
+from deleted, DATA_US_PROSTATE
+where deleted.PATIENTS_ID = DATA_US_PROSTATE.PATIENTS_ID
+
+delete DATA_US_RADIOCARPAL_JOINT
+from deleted, DATA_US_RADIOCARPAL_JOINT
+where deleted.PATIENTS_ID = DATA_US_RADIOCARPAL_JOINT.PATIENTS_ID
+
+delete DATA_US_RECTUM
+from deleted, DATA_US_RECTUM
+where deleted.PATIENTS_ID = DATA_US_RECTUM.PATIENTS_ID
+
+delete DATA_US_SCROTUM
+from deleted, DATA_US_SCROTUM
+where deleted.PATIENTS_ID = DATA_US_SCROTUM.PATIENTS_ID
+
+delete DATA_US_SMALL_PELVIS
+from deleted, DATA_US_SMALL_PELVIS
+where deleted.PATIENTS_ID = DATA_US_SMALL_PELVIS.PATIENTS_ID
+
+delete DATA_US_SPLEEN
+from deleted, DATA_US_SPLEEN
+where deleted.PATIENTS_ID = DATA_US_SPLEEN.PATIENTS_ID
+
+delete DATA_US_THYROID_GLAND
+from deleted, DATA_US_THYROID_GLAND
+where deleted.PATIENTS_ID = DATA_US_THYROID_GLAND.PATIENTS_ID
+
+delete DATA_US_UP_EXTREM_ARTER
+from deleted, DATA_US_UP_EXTREM_ARTER
+where deleted.PATIENTS_ID = DATA_US_UP_EXTREM_ARTER.PATIENTS_ID
+
+delete DATA_US_UP_EXTREM_ARTER_COM
+from deleted, DATA_US_UP_EXTREM_ARTER_COM
+where deleted.PATIENTS_ID = DATA_US_UP_EXTREM_ARTER_COM.PATIENTS_ID
+
+delete DATA_US_UP_EXTREM_VEINS
+from deleted, DATA_US_UP_EXTREM_VEINS
+where deleted.PATIENTS_ID = DATA_US_UP_EXTREM_VEINS.PATIENTS_ID
+
+delete DATA_US_UTERUS_OVARIES
+from deleted, DATA_US_UTERUS_OVARIES
+where deleted.PATIENTS_ID = DATA_US_UTERUS_OVARIES.PATIENTS_ID
+
+delete DATA_VACCINATION_GENERAL
+from deleted, DATA_VACCINATION_GENERAL
+where deleted.PATIENTS_ID = DATA_VACCINATION_GENERAL.PATIENTS_ID
+
+delete DATA_VACCINATIONS
+from deleted, DATA_VACCINATIONS
+where deleted.PATIENTS_ID = DATA_VACCINATIONS.PATIENTS_ID
+
+delete DATA_VALUABLES
+from deleted, DATA_VALUABLES
+where deleted.PATIENTS_ID = DATA_VALUABLES.PATIENTS_ID
+
+delete DATA_VERTEBROLOGY_SCALES
+from deleted, DATA_VERTEBROLOGY_SCALES
+where deleted.PATIENTS_ID = DATA_VERTEBROLOGY_SCALES.PATIENTS_ID
+
+delete DATA_VISITS_CALENDAR
+from deleted, DATA_VISITS_CALENDAR
+where deleted.PATIENTS_ID = DATA_VISITS_CALENDAR.PATIENTS_ID
+
+delete DATA_VLAG_EXAM
+from deleted, DATA_VLAG_EXAM
+where deleted.PATIENTS_ID = DATA_VLAG_EXAM.PATIENTS_ID
+
+delete DATA_W40_PMT_ART_DETI
+from deleted, DATA_W40_PMT_ART_DETI
+where deleted.PATIENTS_ID = DATA_W40_PMT_ART_DETI.PATIENTS_ID
+
+delete DATA_W40_PMT_ART_DIAG_B
+from deleted, DATA_W40_PMT_ART_DIAG_B
+where deleted.PATIENTS_ID = DATA_W40_PMT_ART_DIAG_B.PATIENTS_ID
+
+delete DATA_W40_PMT_DATA_ART_DOP
+from deleted, DATA_W40_PMT_DATA_ART_DOP
+where deleted.PATIENTS_ID = DATA_W40_PMT_DATA_ART_DOP.PATIENTS_ID
+
+delete DATA_W671_ANALIZ
+from deleted, DATA_W671_ANALIZ
+where deleted.PATIENTS_ID = DATA_W671_ANALIZ.PATIENTS_ID
+
+delete DATA_W671_ANVID
+from deleted, DATA_W671_ANVID
+where deleted.PATIENTS_ID = DATA_W671_ANVID.PATIENTS_ID
+
+delete DATA_W671_BIOPMAT
+from deleted, DATA_W671_BIOPMAT
+where deleted.PATIENTS_ID = DATA_W671_BIOPMAT.PATIENTS_ID
+
+delete DATA_W671_BIOPS
+from deleted, DATA_W671_BIOPS
+where deleted.PATIENTS_ID = DATA_W671_BIOPS.PATIENTS_ID
+
+delete DATA_W671_HOZPROCES
+from deleted, DATA_W671_HOZPROCES
+where deleted.PATIENTS_ID = DATA_W671_HOZPROCES.PATIENTS_ID
+
+delete DATA_W671_INECPRP
+from deleted, DATA_W671_INECPRP
+where deleted.PATIENTS_ID = DATA_W671_INECPRP.PATIENTS_ID
+
+delete DATA_W671_ISSLED_OVRIAL_REZ
+from deleted, DATA_W671_ISSLED_OVRIAL_REZ
+where deleted.PATIENTS_ID = DATA_W671_ISSLED_OVRIAL_REZ.PATIENTS_ID
+
+delete DATA_W671_KARIOTIP
+from deleted, DATA_W671_KARIOTIP
+where deleted.PATIENTS_ID = DATA_W671_KARIOTIP.PATIENTS_ID
+
+delete DATA_W671_KUZGSS
+from deleted, DATA_W671_KUZGSS
+where deleted.PATIENTS_ID = DATA_W671_KUZGSS.PATIENTS_ID
+
+delete DATA_W671_ONCOCITOL
+from deleted, DATA_W671_ONCOCITOL
+where deleted.PATIENTS_ID = DATA_W671_ONCOCITOL.PATIENTS_ID
+
+delete DATA_W671_PLANIRSTART
+from deleted, DATA_W671_PLANIRSTART
+where deleted.PATIENTS_ID = DATA_W671_PLANIRSTART.PATIENTS_ID
+
+delete DATA_W671_SCANANALIZ
+from deleted, DATA_W671_SCANANALIZ
+where deleted.PATIENTS_ID = DATA_W671_SCANANALIZ.PATIENTS_ID
+
+delete DATA_W671_TEST
+from deleted, DATA_W671_TEST
+where deleted.PATIENTS_ID = DATA_W671_TEST.PATIENTS_ID
+
+delete DATA_W671_VRT_HIR_VMESH
+from deleted, DATA_W671_VRT_HIR_VMESH
+where deleted.PATIENTS_ID = DATA_W671_VRT_HIR_VMESH.PATIENTS_ID
+
+delete DATA_W671_VRT_KRIO
+from deleted, DATA_W671_VRT_KRIO
+where deleted.PATIENTS_ID = DATA_W671_VRT_KRIO.PATIENTS_ID
+
+delete DATA_PATIENT_ADDIT_INFO
+from deleted, DATA_PATIENT_ADDIT_INFO
+where deleted.PATIENTS_ID = DATA_PATIENT_ADDIT_INFO.PATIENTS_ID
+
+delete DATA_PATIENT_DYNAM_INDEX
+from deleted, DATA_PATIENT_DYNAM_INDEX
+where deleted.PATIENTS_ID = DATA_PATIENT_DYNAM_INDEX.PATIENTS_ID
+
+delete DATA_PATIENT_GRACES
+from deleted, DATA_PATIENT_GRACES
+where deleted.PATIENTS_ID = DATA_PATIENT_GRACES.PATIENTS_ID
+
+delete DATA_PATIENT_PHOTO
+from deleted, DATA_PATIENT_PHOTO
+where deleted.PATIENTS_ID = DATA_PATIENT_PHOTO.PATIENTS_ID
+
+delete DATA_PATIENT_REGISTRATION
+from deleted, DATA_PATIENT_REGISTRATION
+where deleted.PATIENTS_ID = DATA_PATIENT_REGISTRATION.PATIENTS_ID
+
+delete DATA_PATIENTS_OMI_DATA
+from deleted, DATA_PATIENTS_OMI_DATA
+where deleted.PATIENTS_ID = DATA_PATIENTS_OMI_DATA.PATIENTS_ID
+
+delete DATA_PATIENTS_SECTORS
+from deleted, DATA_PATIENTS_SECTORS
+where deleted.PATIENTS_ID = DATA_PATIENTS_SECTORS.PATIENTS_ID
+
+delete DATA_PATOMORPHOLOGIC_EXAM
+from deleted, DATA_PATOMORPHOLOGIC_EXAM
+where deleted.PATIENTS_ID = DATA_PATOMORPHOLOGIC_EXAM.PATIENTS_ID
+
+delete DATA_PEDIATR_GENEALOGY
+from deleted, DATA_PEDIATR_GENEALOGY
+where deleted.PATIENTS_ID = DATA_PEDIATR_GENEALOGY.PATIENTS_ID
+
+delete DATA_PEDIATR_PATRONAGE
+from deleted, DATA_PEDIATR_PATRONAGE
+where deleted.PATIENTS_ID = DATA_PEDIATR_PATRONAGE.PATIENTS_ID
+
+delete DATA_PEDIATR_PRIM_EXAM
+from deleted, DATA_PEDIATR_PRIM_EXAM
+where deleted.PATIENTS_ID = DATA_PEDIATR_PRIM_EXAM.PATIENTS_ID
+
+delete DATA_PERFUSION_CONSUMPT
+from deleted, DATA_PERFUSION_CONSUMPT
+where deleted.PATIENTS_ID = DATA_PERFUSION_CONSUMPT.PATIENTS_ID
+
+delete DATA_PERFUSION_PROTOCOL
+from deleted, DATA_PERFUSION_PROTOCOL
+where deleted.PATIENTS_ID = DATA_PERFUSION_PROTOCOL.PATIENTS_ID
+
+delete DATA_PERSONAL_INOCUL_CALEND
+from deleted, DATA_PERSONAL_INOCUL_CALEND
+where deleted.PATIENTS_ID = DATA_PERSONAL_INOCUL_CALEND.PATIENTS_ID
+
+delete DATA_PHONE_MESSAGES
+from deleted, DATA_PHONE_MESSAGES
+where deleted.PATIENTS_ID = DATA_PHONE_MESSAGES.PATIENTS_ID
+
+delete DATA_PHYSIOTHERAPY
+from deleted, DATA_PHYSIOTHERAPY
+where deleted.PATIENTS_ID = DATA_PHYSIOTHERAPY.PATIENTS_ID
+
+delete DATA_PLANNING_GRACE_INSURE
+from deleted, DATA_PLANNING_GRACE_INSURE
+where deleted.PATIENTS_ID = DATA_PLANNING_GRACE_INSURE.PATIENTS_ID
+
+delete DATA_PLPU_2_ADMINSVED
+from deleted, DATA_PLPU_2_ADMINSVED
+where deleted.PATIENTS_ID = DATA_PLPU_2_ADMINSVED.PATIENTS_ID
+
+delete DATA_PLPU_2_BANKS
+from deleted, DATA_PLPU_2_BANKS
+where deleted.PATIENTS_ID = DATA_PLPU_2_BANKS.PATIENTS_ID
+
+delete DATA_PLPU_2_LIC
+from deleted, DATA_PLPU_2_LIC
+where deleted.PATIENTS_ID = DATA_PLPU_2_LIC.PATIENTS_ID
+
+delete DATA_PLPU_2_PEOPLE
+from deleted, DATA_PLPU_2_PEOPLE
+where deleted.PATIENTS_ID = DATA_PLPU_2_PEOPLE.PATIENTS_ID
+
+delete DATA_PLPU_2_PEOPLE_AGES
+from deleted, DATA_PLPU_2_PEOPLE_AGES
+where deleted.PATIENTS_ID = DATA_PLPU_2_PEOPLE_AGES.PATIENTS_ID
+
+delete DATA_PLPU_2_TERRITORY
+from deleted, DATA_PLPU_2_TERRITORY
+where deleted.PATIENTS_ID = DATA_PLPU_2_TERRITORY.PATIENTS_ID
+
+delete DATA_PLPU_3_FOOD
+from deleted, DATA_PLPU_3_FOOD
+where deleted.PATIENTS_ID = DATA_PLPU_3_FOOD.PATIENTS_ID
+
+delete DATA_PLPU_3_MEDTECH
+from deleted, DATA_PLPU_3_MEDTECH
+where deleted.PATIENTS_ID = DATA_PLPU_3_MEDTECH.PATIENTS_ID
+
+delete DATA_PLPU_3_NATURE_FACTYFBV
+from deleted, DATA_PLPU_3_NATURE_FACTYFBV
+where deleted.PATIENTS_ID = DATA_PLPU_3_NATURE_FACTYFBV.PATIENTS_ID
+
+delete DATA_PLPU_3_OBJ_PLF
+from deleted, DATA_PLPU_3_OBJ_PLF
+where deleted.PATIENTS_ID = DATA_PLPU_3_OBJ_PLF.PATIENTS_ID
+
+delete DATA_PLPU_3_OBJECTSYFB
+from deleted, DATA_PLPU_3_OBJECTSYFB
+where deleted.PATIENTS_ID = DATA_PLPU_3_OBJECTSYFB.PATIENTS_ID
+
+delete DATA_PLPU_3_SPECIALITY
+from deleted, DATA_PLPU_3_SPECIALITY
+where deleted.PATIENTS_ID = DATA_PLPU_3_SPECIALITY.PATIENTS_ID
+
+delete DATA_PLPU_3_USLOVIA
+from deleted, DATA_PLPU_3_USLOVIA
+where deleted.PATIENTS_ID = DATA_PLPU_3_USLOVIA.PATIENTS_ID
+
+delete DATA_PLPU_4_SQUARES
+from deleted, DATA_PLPU_4_SQUARES
+where deleted.PATIENTS_ID = DATA_PLPU_4_SQUARES.PATIENTS_ID
+
+delete DATA_PLPU_5_ORGSTRUCT
+from deleted, DATA_PLPU_5_ORGSTRUCT
+where deleted.PATIENTS_ID = DATA_PLPU_5_ORGSTRUCT.PATIENTS_ID
+
+delete DATA_PLPU_5_PERSONAL
+from deleted, DATA_PLPU_5_PERSONAL
+where deleted.PATIENTS_ID = DATA_PLPU_5_PERSONAL.PATIENTS_ID
+
+delete DATA_PMT_ABNORM_JOINT_MOBIL
+from deleted, DATA_PMT_ABNORM_JOINT_MOBIL
+where deleted.PATIENTS_ID = DATA_PMT_ABNORM_JOINT_MOBIL.PATIENTS_ID
+
+delete DATA_PMT_ANTECED_HISTORY
+from deleted, DATA_PMT_ANTECED_HISTORY
+where deleted.PATIENTS_ID = DATA_PMT_ANTECED_HISTORY.PATIENTS_ID
+
+delete DATA_PMT_ANTIBIOT
+from deleted, DATA_PMT_ANTIBIOT
+where deleted.PATIENTS_ID = DATA_PMT_ANTIBIOT.PATIENTS_ID
+
+delete DATA_PMT_APACHE_CALC
+from deleted, DATA_PMT_APACHE_CALC
+where deleted.PATIENTS_ID = DATA_PMT_APACHE_CALC.PATIENTS_ID
+
+delete DATA_PMT_ART_BIOPSIA_ENDOM
+from deleted, DATA_PMT_ART_BIOPSIA_ENDOM
+where deleted.PATIENTS_ID = DATA_PMT_ART_BIOPSIA_ENDOM.PATIENTS_ID
+
+delete DATA_NEWBORN
+from deleted, DATA_NEWBORN
+where deleted.PATIENTS_ID = DATA_NEWBORN.PATIENTS_ID
+
+delete DATA_NEWBORN_FIRST_EXAM
+from deleted, DATA_NEWBORN_FIRST_EXAM
+where deleted.PATIENTS_ID = DATA_NEWBORN_FIRST_EXAM.PATIENTS_ID
+
+delete DATA_NUMBER_KART_PATIENTS
+from deleted, DATA_NUMBER_KART_PATIENTS
+where deleted.PATIENTS_ID = DATA_NUMBER_KART_PATIENTS.PATIENTS_ID
+
+delete DATA_OBJECTIONS_TO_DONATE
+from deleted, DATA_OBJECTIONS_TO_DONATE
+where deleted.PATIENTS_ID = DATA_OBJECTIONS_TO_DONATE.PATIENTS_ID
+
+delete DATA_OBZVON_LAB
+from deleted, DATA_OBZVON_LAB
+where deleted.PATIENTS_ID = DATA_OBZVON_LAB.PATIENTS_ID
+
+delete DATA_ONCO_LOCALISATION_PAT
+from deleted, DATA_ONCO_LOCALISATION_PAT
+where deleted.PATIENTS_ID = DATA_ONCO_LOCALISATION_PAT.PATIENTS_ID
+
+delete DATA_OPER_COMPLICATIONS
+from deleted, DATA_OPER_COMPLICATIONS
+where deleted.PATIENTS_ID = DATA_OPER_COMPLICATIONS.PATIENTS_ID
+
+delete DATA_OPER_PAT_CONSUL_PROT
+from deleted, DATA_OPER_PAT_CONSUL_PROT
+where deleted.PATIENTS_ID = DATA_OPER_PAT_CONSUL_PROT.PATIENTS_ID
+
+delete DATA_OPERAT_WAITING_LIST
+from deleted, DATA_OPERAT_WAITING_LIST
+where deleted.PATIENTS_ID = DATA_OPERAT_WAITING_LIST.PATIENTS_ID
+
+delete DATA_OPERATION_DISCHARGE
+from deleted, DATA_OPERATION_DISCHARGE
+where deleted.PATIENTS_ID = DATA_OPERATION_DISCHARGE.PATIENTS_ID
+
+delete DATA_OPERATIONS_F_066U_03
+from deleted, DATA_OPERATIONS_F_066U_03
+where deleted.PATIENTS_ID = DATA_OPERATIONS_F_066U_03.PATIENTS_ID
+
+delete DATA_OPHTAL_PSYCHOPHYS_EX
+from deleted, DATA_OPHTAL_PSYCHOPHYS_EX
+where deleted.PATIENTS_ID = DATA_OPHTAL_PSYCHOPHYS_EX.PATIENTS_ID
+
+delete DATA_OPHTALMOL_REFRACTOM
+from deleted, DATA_OPHTALMOL_REFRACTOM
+where deleted.PATIENTS_ID = DATA_OPHTALMOL_REFRACTOM.PATIENTS_ID
+
+delete DATA_OPHTHALMOLOG_GLASSES
+from deleted, DATA_OPHTHALMOLOG_GLASSES
+where deleted.PATIENTS_ID = DATA_OPHTHALMOLOG_GLASSES.PATIENTS_ID
+
+delete DATA_OPHTHALMOLOG_SURGERY
+from deleted, DATA_OPHTHALMOLOG_SURGERY
+where deleted.PATIENTS_ID = DATA_OPHTHALMOLOG_SURGERY.PATIENTS_ID
+
+delete DATA_OPHTHALMOLOGIST_DIAG
+from deleted, DATA_OPHTHALMOLOGIST_DIAG
+where deleted.PATIENTS_ID = DATA_OPHTHALMOLOGIST_DIAG.PATIENTS_ID
+
+delete DATA_OPHTHALMOLOGIST_EXAM
+from deleted, DATA_OPHTHALMOLOGIST_EXAM
+where deleted.PATIENTS_ID = DATA_OPHTHALMOLOGIST_EXAM.PATIENTS_ID
+
+delete DATA_OTOLARYNGOLOG_STATUS
+from deleted, DATA_OTOLARYNGOLOG_STATUS
+where deleted.PATIENTS_ID = DATA_OTOLARYNGOLOG_STATUS.PATIENTS_ID
+
+delete DATA_OTOLARYNGOLOGY
+from deleted, DATA_OTOLARYNGOLOGY
+where deleted.PATIENTS_ID = DATA_OTOLARYNGOLOGY.PATIENTS_ID
+
+delete DATA_PAIN_SCALE
+from deleted, DATA_PAIN_SCALE
+where deleted.PATIENTS_ID = DATA_PAIN_SCALE.PATIENTS_ID
+
+delete DATA_PARTUS_PROTOCOL
+from deleted, DATA_PARTUS_PROTOCOL
+where deleted.PATIENTS_ID = DATA_PARTUS_PROTOCOL.PATIENTS_ID
+
+delete DATA_PAT_DOCUMENTS
+from deleted, DATA_PAT_DOCUMENTS
+where deleted.PATIENTS_ID = DATA_PAT_DOCUMENTS.PATIENTS_ID
+
+delete DATA_PAT_TEMPERAT_SHEET
+from deleted, DATA_PAT_TEMPERAT_SHEET
+where deleted.PATIENTS_ID = DATA_PAT_TEMPERAT_SHEET.PATIENTS_ID
+
+delete DATA_PAT_TRANSF_F_066U_02
+from deleted, DATA_PAT_TRANSF_F_066U_02
+where deleted.PATIENTS_ID = DATA_PAT_TRANSF_F_066U_02.PATIENTS_ID
+
+delete DATA_PATCATEGORY
+from deleted, DATA_PATCATEGORY
+where deleted.PATIENTS_ID = DATA_PATCATEGORY.PATIENTS_ID
+
+delete DATA_PATDIREC
+from deleted, DATA_PATDIREC
+where deleted.PATIENTS_ID = DATA_PATDIREC.PATIENTS_ID
+
+delete DATA_DIETARY_COOKERY
+from deleted, DATA_DIETARY_COOKERY
+where deleted.PATIENTS_ID = DATA_DIETARY_COOKERY.PATIENTS_ID
+
+delete DATA_DIGESTIVE_APPARATUS
+from deleted, DATA_DIGESTIVE_APPARATUS
+where deleted.PATIENTS_ID = DATA_DIGESTIVE_APPARATUS.PATIENTS_ID
+
+delete DATA_DIREC_EXT_ORG
+from deleted, DATA_DIREC_EXT_ORG
+where deleted.PATIENTS_ID = DATA_DIREC_EXT_ORG.PATIENTS_ID
+
+delete DATA_DISABILITY
+from deleted, DATA_DISABILITY
+where deleted.PATIENTS_ID = DATA_DISABILITY.PATIENTS_ID
+
+delete DATA_DISABILITY_CERTIFIC
+from deleted, DATA_DISABILITY_CERTIFIC
+where deleted.PATIENTS_ID = DATA_DISABILITY_CERTIFIC.PATIENTS_ID
+
+delete DATA_DISP_030_6U_PAT_ST
+from deleted, DATA_DISP_030_6U_PAT_ST
+where deleted.PATIENTS_ID = DATA_DISP_030_6U_PAT_ST.PATIENTS_ID
+
+delete DATA_DISPENS_CARD_F_030_6
+from deleted, DATA_DISPENS_CARD_F_030_6
+where deleted.PATIENTS_ID = DATA_DISPENS_CARD_F_030_6.PATIENTS_ID
+
+delete DATA_DISPENS_OBS_MEASURES
+from deleted, DATA_DISPENS_OBS_MEASURES
+where deleted.PATIENTS_ID = DATA_DISPENS_OBS_MEASURES.PATIENTS_ID
+
+delete DATA_DISPENS_SURVEY_F12
+from deleted, DATA_DISPENS_SURVEY_F12
+where deleted.PATIENTS_ID = DATA_DISPENS_SURVEY_F12.PATIENTS_ID
+
+delete DATA_DISPENSARY_CARD
+from deleted, DATA_DISPENSARY_CARD
+where deleted.PATIENTS_ID = DATA_DISPENSARY_CARD.PATIENTS_ID
+
+delete DATA_DOCTOR_IN_CHARGE
+from deleted, DATA_DOCTOR_IN_CHARGE
+where deleted.PATIENTS_ID = DATA_DOCTOR_IN_CHARGE.PATIENTS_ID
+
+delete DATA_DOCTOR_REFERENCES
+from deleted, DATA_DOCTOR_REFERENCES
+where deleted.PATIENTS_ID = DATA_DOCTOR_REFERENCES.PATIENTS_ID
+
+delete DATA_DONATION_CONTRAINDIC
+from deleted, DATA_DONATION_CONTRAINDIC
+where deleted.PATIENTS_ID = DATA_DONATION_CONTRAINDIC.PATIENTS_ID
+
+delete DATA_DONOR_CARD
+from deleted, DATA_DONOR_CARD
+where deleted.PATIENTS_ID = DATA_DONOR_CARD.PATIENTS_ID
+
+delete DATA_DRUNK_STATUS
+from deleted, DATA_DRUNK_STATUS
+where deleted.PATIENTS_ID = DATA_DRUNK_STATUS.PATIENTS_ID
+
+delete DATA_EMERG_TEAM_ACTIONS
+from deleted, DATA_EMERG_TEAM_ACTIONS
+where deleted.PATIENTS_ID = DATA_EMERG_TEAM_ACTIONS.PATIENTS_ID
+
+delete DATA_EMR_COMPLAINT_DESCR
+from deleted, DATA_EMR_COMPLAINT_DESCR
+where deleted.PATIENTS_ID = DATA_EMR_COMPLAINT_DESCR.PATIENTS_ID
+
+delete DATA_ENDOCRIN_GROW_RATE
+from deleted, DATA_ENDOCRIN_GROW_RATE
+where deleted.PATIENTS_ID = DATA_ENDOCRIN_GROW_RATE.PATIENTS_ID
+
+delete DATA_ENDOCRINOLOG_STATUS
+from deleted, DATA_ENDOCRINOLOG_STATUS
+where deleted.PATIENTS_ID = DATA_ENDOCRINOLOG_STATUS.PATIENTS_ID
+
+delete DATA_ENDOSC_EX_COLONOSCOP
+from deleted, DATA_ENDOSC_EX_COLONOSCOP
+where deleted.PATIENTS_ID = DATA_ENDOSC_EX_COLONOSCOP.PATIENTS_ID
+
+delete DATA_ENDOSC_EXAM_FEGDS
+from deleted, DATA_ENDOSC_EXAM_FEGDS
+where deleted.PATIENTS_ID = DATA_ENDOSC_EXAM_FEGDS.PATIENTS_ID
+
+delete DATA_ENDOSCOPIC_EX_BIOPSY
+from deleted, DATA_ENDOSCOPIC_EX_BIOPSY
+where deleted.PATIENTS_ID = DATA_ENDOSCOPIC_EX_BIOPSY.PATIENTS_ID
+
+delete DATA_ENDOTRACHEAL_ANESTH
+from deleted, DATA_ENDOTRACHEAL_ANESTH
+where deleted.PATIENTS_ID = DATA_ENDOTRACHEAL_ANESTH.PATIENTS_ID
+
+delete DATA_EPICRISIS_ONCO_TRTMNT
+from deleted, DATA_EPICRISIS_ONCO_TRTMNT
+where deleted.PATIENTS_ID = DATA_EPICRISIS_ONCO_TRTMNT.PATIENTS_ID
+
+delete DATA_EPICRISIS_ONCOLOGY
+from deleted, DATA_EPICRISIS_ONCOLOGY
+where deleted.PATIENTS_ID = DATA_EPICRISIS_ONCOLOGY.PATIENTS_ID
+
+delete DATA_EST_CERT_ADR
+from deleted, DATA_EST_CERT_ADR
+where deleted.PATIENTS_ID = DATA_EST_CERT_ADR.PATIENTS_ID
+
+delete DATA_EST_CERT_ARRIVALS
+from deleted, DATA_EST_CERT_ARRIVALS
+where deleted.PATIENTS_ID = DATA_EST_CERT_ARRIVALS.PATIENTS_ID
+
+delete DATA_EST_CERT_CLASS_DATA
+from deleted, DATA_EST_CERT_CLASS_DATA
+where deleted.PATIENTS_ID = DATA_EST_CERT_CLASS_DATA.PATIENTS_ID
+
+delete DATA_EST_CERT_EQUIPM_IS
+from deleted, DATA_EST_CERT_EQUIPM_IS
+where deleted.PATIENTS_ID = DATA_EST_CERT_EQUIPM_IS.PATIENTS_ID
+
+delete DATA_EST_CERT_EQUIPMENT
+from deleted, DATA_EST_CERT_EQUIPMENT
+where deleted.PATIENTS_ID = DATA_EST_CERT_EQUIPMENT.PATIENTS_ID
+
+delete DATA_EST_CERT_LAND_LOTS
+from deleted, DATA_EST_CERT_LAND_LOTS
+where deleted.PATIENTS_ID = DATA_EST_CERT_LAND_LOTS.PATIENTS_ID
+
+delete DATA_EST_CERT_MOUNT_PROTECT
+from deleted, DATA_EST_CERT_MOUNT_PROTECT
+where deleted.PATIENTS_ID = DATA_EST_CERT_MOUNT_PROTECT.PATIENTS_ID
+
+delete DATA_EST_CERT_REG_DATA
+from deleted, DATA_EST_CERT_REG_DATA
+where deleted.PATIENTS_ID = DATA_EST_CERT_REG_DATA.PATIENTS_ID
+
+delete DATA_EST_CERT_RES_FUNC_PER
+from deleted, DATA_EST_CERT_RES_FUNC_PER
+where deleted.PATIENTS_ID = DATA_EST_CERT_RES_FUNC_PER.PATIENTS_ID
+
+delete DATA_EST_CERT_RESORT_STATUS
+from deleted, DATA_EST_CERT_RESORT_STATUS
+where deleted.PATIENTS_ID = DATA_EST_CERT_RESORT_STATUS.PATIENTS_ID
+
+delete DATA_EST_CERT_RESORT_TYPE
+from deleted, DATA_EST_CERT_RESORT_TYPE
+where deleted.PATIENTS_ID = DATA_EST_CERT_RESORT_TYPE.PATIENTS_ID
+
+delete DATA_EST_CERTIFIC_GENERAL
+from deleted, DATA_EST_CERTIFIC_GENERAL
+where deleted.PATIENTS_ID = DATA_EST_CERTIFIC_GENERAL.PATIENTS_ID
+
+delete DATA_EXAM_EXT_ORG
+from deleted, DATA_EXAM_EXT_ORG
+where deleted.PATIENTS_ID = DATA_EXAM_EXT_ORG.PATIENTS_ID
+
+delete DATA_EXAM_PROPHILAC_ONKO
+from deleted, DATA_EXAM_PROPHILAC_ONKO
+where deleted.PATIENTS_ID = DATA_EXAM_PROPHILAC_ONKO.PATIENTS_ID
+
+delete DATA_EXT_EXAMS
+from deleted, DATA_EXT_EXAMS
+where deleted.PATIENTS_ID = DATA_EXT_EXAMS.PATIENTS_ID
+
+delete DATA_F_052U_FLUOROGR_CARD
+from deleted, DATA_F_052U_FLUOROGR_CARD
+where deleted.PATIENTS_ID = DATA_F_052U_FLUOROGR_CARD.PATIENTS_ID
+
+delete DATA_F039_DENTIST
+from deleted, DATA_F039_DENTIST
+where deleted.PATIENTS_ID = DATA_F039_DENTIST.PATIENTS_ID
+
+delete DATA_F039_ORTHODONTIST
+from deleted, DATA_F039_ORTHODONTIST
+where deleted.PATIENTS_ID = DATA_F039_ORTHODONTIST.PATIENTS_ID
+
+delete DATA_F039_ORTHOPEDIST
+from deleted, DATA_F039_ORTHOPEDIST
+where deleted.PATIENTS_ID = DATA_F039_ORTHOPEDIST.PATIENTS_ID
+
+delete DATA_F039_ORTHOPEDIST_NEW
+from deleted, DATA_F039_ORTHOPEDIST_NEW
+where deleted.PATIENTS_ID = DATA_F039_ORTHOPEDIST_NEW.PATIENTS_ID
+
+delete DATA_FOR_LEGAL_REPRESENT
+from deleted, DATA_FOR_LEGAL_REPRESENT
+where deleted.PATIENTS_ID = DATA_FOR_LEGAL_REPRESENT.PATIENTS_ID
+
+delete DATA_FORM_027_1U
+from deleted, DATA_FORM_027_1U
+where deleted.PATIENTS_ID = DATA_FORM_027_1U.PATIENTS_ID
+
+delete DATA_FORM_027_2U
+from deleted, DATA_FORM_027_2U
+where deleted.PATIENTS_ID = DATA_FORM_027_2U.PATIENTS_ID
+
+delete DATA_FORM_042U
+from deleted, DATA_FORM_042U
+where deleted.PATIENTS_ID = DATA_FORM_042U.PATIENTS_ID
+
+delete DATA_FORM_086U
+from deleted, DATA_FORM_086U
+where deleted.PATIENTS_ID = DATA_FORM_086U.PATIENTS_ID
+
+delete DATA_FORM_088U_06
+from deleted, DATA_FORM_088U_06
+where deleted.PATIENTS_ID = DATA_FORM_088U_06.PATIENTS_ID
+
+delete DATA_FORM_089_U_TUB
+from deleted, DATA_FORM_089_U_TUB
+where deleted.PATIENTS_ID = DATA_FORM_089_U_TUB.PATIENTS_ID
+
+delete DATA_FORM_089_U_TUB_DIAG
+from deleted, DATA_FORM_089_U_TUB_DIAG
+where deleted.PATIENTS_ID = DATA_FORM_089_U_TUB_DIAG.PATIENTS_ID
+
+delete DATA_FORM_089U_KV
+from deleted, DATA_FORM_089U_KV
+where deleted.PATIENTS_ID = DATA_FORM_089U_KV.PATIENTS_ID
+
+delete DATA_FORM_089U_KV_RESULT
+from deleted, DATA_FORM_089U_KV_RESULT
+where deleted.PATIENTS_ID = DATA_FORM_089U_KV_RESULT.PATIENTS_ID
+
+delete DATA_FORM_090U
+from deleted, DATA_FORM_090U
+where deleted.PATIENTS_ID = DATA_FORM_090U.PATIENTS_ID
+
+delete DATA_FORM_O30_6TD
+from deleted, DATA_FORM_O30_6TD
+where deleted.PATIENTS_ID = DATA_FORM_O30_6TD.PATIENTS_ID
+
+delete DATA_FUN_DIAG_VEM_TREDMIL
+from deleted, DATA_FUN_DIAG_VEM_TREDMIL
+where deleted.PATIENTS_ID = DATA_FUN_DIAG_VEM_TREDMIL.PATIENTS_ID
+
+delete DATA_FUNC_DIAG_AP
+from deleted, DATA_FUNC_DIAG_AP
+where deleted.PATIENTS_ID = DATA_FUNC_DIAG_AP.PATIENTS_ID
+
+delete DATA_FUNC_DIAG_CM_ECG
+from deleted, DATA_FUNC_DIAG_CM_ECG
+where deleted.PATIENTS_ID = DATA_FUNC_DIAG_CM_ECG.PATIENTS_ID
+
+delete DATA_FUNC_DIAG_ECG
+from deleted, DATA_FUNC_DIAG_ECG
+where deleted.PATIENTS_ID = DATA_FUNC_DIAG_ECG.PATIENTS_ID
+
+delete DATA_FUNC_DIAG_EEG
+from deleted, DATA_FUNC_DIAG_EEG
+where deleted.PATIENTS_ID = DATA_FUNC_DIAG_EEG.PATIENTS_ID
+
+delete DATA_FUNC_DIAG_RESPIRAT
+from deleted, DATA_FUNC_DIAG_RESPIRAT
+where deleted.PATIENTS_ID = DATA_FUNC_DIAG_RESPIRAT.PATIENTS_ID
+
+delete DATA_FUNC_DIAG_RHEOGRAPHY
+from deleted, DATA_FUNC_DIAG_RHEOGRAPHY
+where deleted.PATIENTS_ID = DATA_FUNC_DIAG_RHEOGRAPHY.PATIENTS_ID
+
+delete DATA_FUNC_DIAG_SCALES
+from deleted, DATA_FUNC_DIAG_SCALES
+where deleted.PATIENTS_ID = DATA_FUNC_DIAG_SCALES.PATIENTS_ID
+
+delete DATA_FUNCTION_TESTS
+from deleted, DATA_FUNCTION_TESTS
+where deleted.PATIENTS_ID = DATA_FUNCTION_TESTS.PATIENTS_ID
+
+delete DATA_GENERAL_EXAM
+from deleted, DATA_GENERAL_EXAM
+where deleted.PATIENTS_ID = DATA_GENERAL_EXAM.PATIENTS_ID
+
+delete DATA_GENERAL_EXAM_FORM
+from deleted, DATA_GENERAL_EXAM_FORM
+where deleted.PATIENTS_ID = DATA_GENERAL_EXAM_FORM.PATIENTS_ID
+
+delete DATA_GETTING_ANTIRAB_DRUG
+from deleted, DATA_GETTING_ANTIRAB_DRUG
+where deleted.PATIENTS_ID = DATA_GETTING_ANTIRAB_DRUG.PATIENTS_ID
+
+delete DATA_GINEK_OCENKA_RISKA
+from deleted, DATA_GINEK_OCENKA_RISKA
+where deleted.PATIENTS_ID = DATA_GINEK_OCENKA_RISKA.PATIENTS_ID
+
+delete DATA_GLOBAL_BLOOD_ANALYS
+from deleted, DATA_GLOBAL_BLOOD_ANALYS
+where deleted.PATIENTS_ID = DATA_GLOBAL_BLOOD_ANALYS.PATIENTS_ID
+
+delete DATA_GLOBAL_URINE_ANALYS
+from deleted, DATA_GLOBAL_URINE_ANALYS
+where deleted.PATIENTS_ID = DATA_GLOBAL_URINE_ANALYS.PATIENTS_ID
+
+delete DATA_GLUCOSURIA_PROFILE
+from deleted, DATA_GLUCOSURIA_PROFILE
+where deleted.PATIENTS_ID = DATA_GLUCOSURIA_PROFILE.PATIENTS_ID
+
+delete DATA_GRACE_FOR_COUPON
+from deleted, DATA_GRACE_FOR_COUPON
+where deleted.PATIENTS_ID = DATA_GRACE_FOR_COUPON.PATIENTS_ID
+
+delete DATA_GRACE_PRESCRIPTION
+from deleted, DATA_GRACE_PRESCRIPTION
+where deleted.PATIENTS_ID = DATA_GRACE_PRESCRIPTION.PATIENTS_ID
+
+delete DATA_GYNAECOL_STATUS
+from deleted, DATA_GYNAECOL_STATUS
+where deleted.PATIENTS_ID = DATA_GYNAECOL_STATUS.PATIENTS_ID
+
+delete DATA_GYNAECOLOG_PROCED
+from deleted, DATA_GYNAECOLOG_PROCED
+where deleted.PATIENTS_ID = DATA_GYNAECOLOG_PROCED.PATIENTS_ID
+
+delete DATA_GYNAECOLOGICAL_EXAM
+from deleted, DATA_GYNAECOLOGICAL_EXAM
+where deleted.PATIENTS_ID = DATA_GYNAECOLOGICAL_EXAM.PATIENTS_ID
+
+delete DATA_HAEMODYNAMICS
+from deleted, DATA_HAEMODYNAMICS
+where deleted.PATIENTS_ID = DATA_HAEMODYNAMICS.PATIENTS_ID
+
+delete DATA_HARRIS_SCALE
+from deleted, DATA_HARRIS_SCALE
+where deleted.PATIENTS_ID = DATA_HARRIS_SCALE.PATIENTS_ID
+
+delete DATA_HEART_US_AVD_CHD
+from deleted, DATA_HEART_US_AVD_CHD
+where deleted.PATIENTS_ID = DATA_HEART_US_AVD_CHD.PATIENTS_ID
+
+delete DATA_HEART_US_IHD
+from deleted, DATA_HEART_US_IHD
+where deleted.PATIENTS_ID = DATA_HEART_US_IHD.PATIENTS_ID
+
+delete DATA_HEART_US_SERIOUS_CHD
+from deleted, DATA_HEART_US_SERIOUS_CHD
+where deleted.PATIENTS_ID = DATA_HEART_US_SERIOUS_CHD.PATIENTS_ID
+
+delete DATA_HELMINTH_EXAM
+from deleted, DATA_HELMINTH_EXAM
+where deleted.PATIENTS_ID = DATA_HELMINTH_EXAM.PATIENTS_ID
+
+delete DATA_HISTOLOGIC_EXAM
+from deleted, DATA_HISTOLOGIC_EXAM
+where deleted.PATIENTS_ID = DATA_HISTOLOGIC_EXAM.PATIENTS_ID
+
+delete DATA_HIV_SYPHILIS_HEPATIT
+from deleted, DATA_HIV_SYPHILIS_HEPATIT
+where deleted.PATIENTS_ID = DATA_HIV_SYPHILIS_HEPATIT.PATIENTS_ID
+
+delete DATA_HL7
+from deleted, DATA_HL7
+where deleted.PATIENTS_ID = DATA_HL7.PATIENTS_ID
+
+delete DATA_HOSP_DOCT_PRESCR
+from deleted, DATA_HOSP_DOCT_PRESCR
+where deleted.PATIENTS_ID = DATA_HOSP_DOCT_PRESCR.PATIENTS_ID
+
+delete DATA_HOSPITAL_DIARY
+from deleted, DATA_HOSPITAL_DIARY
+where deleted.PATIENTS_ID = DATA_HOSPITAL_DIARY.PATIENTS_ID
+
+delete DATA_HOSPITALIZ_ADM_ROOM
+from deleted, DATA_HOSPITALIZ_ADM_ROOM
+where deleted.PATIENTS_ID = DATA_HOSPITALIZ_ADM_ROOM.PATIENTS_ID
+
+delete DATA_HTECH_MED_BOARD_PROT
+from deleted, DATA_HTECH_MED_BOARD_PROT
+where deleted.PATIENTS_ID = DATA_HTECH_MED_BOARD_PROT.PATIENTS_ID
+
+delete DATA_IKDC_SCALE
+from deleted, DATA_IKDC_SCALE
+where deleted.PATIENTS_ID = DATA_IKDC_SCALE.PATIENTS_ID
+
+delete DATA_IMMUNOGRAM
+from deleted, DATA_IMMUNOGRAM
+where deleted.PATIENTS_ID = DATA_IMMUNOGRAM.PATIENTS_ID
+
+delete DATA_IMPORT_IMAGES_UZI
+from deleted, DATA_IMPORT_IMAGES_UZI
+where deleted.PATIENTS_ID = DATA_IMPORT_IMAGES_UZI.PATIENTS_ID
+
+delete DATA_INOCUL_EXECUTION
+from deleted, DATA_INOCUL_EXECUTION
+where deleted.PATIENTS_ID = DATA_INOCUL_EXECUTION.PATIENTS_ID
+
+delete DATA_INOCULATION_PLAN
+from deleted, DATA_INOCULATION_PLAN
+where deleted.PATIENTS_ID = DATA_INOCULATION_PLAN.PATIENTS_ID
+
+delete DATA_INS_POLICIES_OMI
+from deleted, DATA_INS_POLICIES_OMI
+where deleted.PATIENTS_ID = DATA_INS_POLICIES_OMI.PATIENTS_ID
+
+delete DATA_INSTRUMENTAL_DIAGNOS
+from deleted, DATA_INSTRUMENTAL_DIAGNOS
+where deleted.PATIENTS_ID = DATA_INSTRUMENTAL_DIAGNOS.PATIENTS_ID
+
+delete DATA_INSTRUMENTS
+from deleted, DATA_INSTRUMENTS
+where deleted.PATIENTS_ID = DATA_INSTRUMENTS.PATIENTS_ID
+
+delete DATA_INTRAVENOUS_ANESTHESIA
+from deleted, DATA_INTRAVENOUS_ANESTHESIA
+where deleted.PATIENTS_ID = DATA_INTRAVENOUS_ANESTHESIA.PATIENTS_ID
+
+delete DATA_LEISHMANIA_EXAM
+from deleted, DATA_LEISHMANIA_EXAM
+where deleted.PATIENTS_ID = DATA_LEISHMANIA_EXAM.PATIENTS_ID
+
+delete DATA_LFK_PROCEDURE_RESULTS
+from deleted, DATA_LFK_PROCEDURE_RESULTS
+where deleted.PATIENTS_ID = DATA_LFK_PROCEDURE_RESULTS.PATIENTS_ID
+
+delete DATA_LIFE_ANAMNESIS
+from deleted, DATA_LIFE_ANAMNESIS
+where deleted.PATIENTS_ID = DATA_LIFE_ANAMNESIS.PATIENTS_ID
+
+delete DATA_LOCAL_ANESTHESIA
+from deleted, DATA_LOCAL_ANESTHESIA
+where deleted.PATIENTS_ID = DATA_LOCAL_ANESTHESIA.PATIENTS_ID
+
+delete DATA_LOCOMOTORY_EXAMINATION
+from deleted, DATA_LOCOMOTORY_EXAMINATION
+where deleted.PATIENTS_ID = DATA_LOCOMOTORY_EXAMINATION.PATIENTS_ID
+
+delete DATA_MAMMOLOG_EXAM
+from deleted, DATA_MAMMOLOG_EXAM
+where deleted.PATIENTS_ID = DATA_MAMMOLOG_EXAM.PATIENTS_ID
+
+delete DATA_MANT_SCHICK_TEST
+from deleted, DATA_MANT_SCHICK_TEST
+where deleted.PATIENTS_ID = DATA_MANT_SCHICK_TEST.PATIENTS_ID
+
+delete DATA_MANT_SCHICK_TESTS
+from deleted, DATA_MANT_SCHICK_TESTS
+where deleted.PATIENTS_ID = DATA_MANT_SCHICK_TESTS.PATIENTS_ID
+
+delete DATA_MANUAL_THERAPY
+from deleted, DATA_MANUAL_THERAPY
+where deleted.PATIENTS_ID = DATA_MANUAL_THERAPY.PATIENTS_ID
+
+delete DATA_MARR_PUNCTATE_ANALYS
+from deleted, DATA_MARR_PUNCTATE_ANALYS
+where deleted.PATIENTS_ID = DATA_MARR_PUNCTATE_ANALYS.PATIENTS_ID
+
+delete DATA_MEDEXAM_DIAGNOSES
+from deleted, DATA_MEDEXAM_DIAGNOSES
+where deleted.PATIENTS_ID = DATA_MEDEXAM_DIAGNOSES.PATIENTS_ID
+
+delete DATA_MEDEXAM_FACTORS
+from deleted, DATA_MEDEXAM_FACTORS
+where deleted.PATIENTS_ID = DATA_MEDEXAM_FACTORS.PATIENTS_ID
+
+delete DATA_MEDEXAM_MEROPRIATIA
+from deleted, DATA_MEDEXAM_MEROPRIATIA
+where deleted.PATIENTS_ID = DATA_MEDEXAM_MEROPRIATIA.PATIENTS_ID
+
+delete DATA_MEDICAL_CARD_MOVEMENT
+from deleted, DATA_MEDICAL_CARD_MOVEMENT
+where deleted.PATIENTS_ID = DATA_MEDICAL_CARD_MOVEMENT.PATIENTS_ID
+
+delete DATA_MEDICAL_CHECK_UP
+from deleted, DATA_MEDICAL_CHECK_UP
+where deleted.PATIENTS_ID = DATA_MEDICAL_CHECK_UP.PATIENTS_ID
+
+delete DATA_MEDICAL_EXAMINATIONS
+from deleted, DATA_MEDICAL_EXAMINATIONS
+where deleted.PATIENTS_ID = DATA_MEDICAL_EXAMINATIONS.PATIENTS_ID
+
+delete DATA_MEDICAMENT_BY_EFFECT
+from deleted, DATA_MEDICAMENT_BY_EFFECT
+where deleted.PATIENTS_ID = DATA_MEDICAMENT_BY_EFFECT.PATIENTS_ID
+
+delete DATA_MOTCONSU_BILLDET
+from deleted, DATA_MOTCONSU_BILLDET
+where deleted.PATIENTS_ID = DATA_MOTCONSU_BILLDET.PATIENTS_ID
+
+delete DATA_MR_EXAM
+from deleted, DATA_MR_EXAM
+where deleted.PATIENTS_ID = DATA_MR_EXAM.PATIENTS_ID
+
+delete DATA_MR_EXAM_IMAGE
+from deleted, DATA_MR_EXAM_IMAGE
+where deleted.PATIENTS_ID = DATA_MR_EXAM_IMAGE.PATIENTS_ID
+
+delete DATA_MYCOSIS_AGENTS_IDENT
+from deleted, DATA_MYCOSIS_AGENTS_IDENT
+where deleted.PATIENTS_ID = DATA_MYCOSIS_AGENTS_IDENT.PATIENTS_ID
+
+delete DATA_NEER_CRITERIA_SCALE
+from deleted, DATA_NEER_CRITERIA_SCALE
+where deleted.PATIENTS_ID = DATA_NEER_CRITERIA_SCALE.PATIENTS_ID
+
+delete DATA_NEURO_DETAIL_EXAM
+from deleted, DATA_NEURO_DETAIL_EXAM
+where deleted.PATIENTS_ID = DATA_NEURO_DETAIL_EXAM.PATIENTS_ID
+
+delete DATA_NEURO_DIAGN_NBORN
+from deleted, DATA_NEURO_DIAGN_NBORN
+where deleted.PATIENTS_ID = DATA_NEURO_DIAGN_NBORN.PATIENTS_ID
+
+delete DATA_NEURO_SCALES
+from deleted, DATA_NEURO_SCALES
+where deleted.PATIENTS_ID = DATA_NEURO_SCALES.PATIENTS_ID
+
+delete DATA_NEUROLOGIC_STATUS
+from deleted, DATA_NEUROLOGIC_STATUS
+where deleted.PATIENTS_ID = DATA_NEUROLOGIC_STATUS.PATIENTS_ID
+
+delete DATA_NEUROSURGEON_EXAM
+from deleted, DATA_NEUROSURGEON_EXAM
+where deleted.PATIENTS_ID = DATA_NEUROSURGEON_EXAM.PATIENTS_ID
+
+delete DATA_ART_TRANSFER
+from deleted, DATA_ART_TRANSFER
+where deleted.PATIENTS_ID = DATA_ART_TRANSFER.PATIENTS_ID
+
+delete DATA_ART_TRANSFER_PROTOCOL
+from deleted, DATA_ART_TRANSFER_PROTOCOL
+where deleted.PATIENTS_ID = DATA_ART_TRANSFER_PROTOCOL.PATIENTS_ID
+
+delete DATA_ARTERIAL_INVOLVEMENT
+from deleted, DATA_ARTERIAL_INVOLVEMENT
+where deleted.PATIENTS_ID = DATA_ARTERIAL_INVOLVEMENT.PATIENTS_ID
+
+delete DATA_ARTERY_CORONOGRAPHY
+from deleted, DATA_ARTERY_CORONOGRAPHY
+where deleted.PATIENTS_ID = DATA_ARTERY_CORONOGRAPHY.PATIENTS_ID
+
+delete DATA_ATTACHM_MED_CENTER
+from deleted, DATA_ATTACHM_MED_CENTER
+where deleted.PATIENTS_ID = DATA_ATTACHM_MED_CENTER.PATIENTS_ID
+
+delete DATA_AUTODONOR_RECORD
+from deleted, DATA_AUTODONOR_RECORD
+where deleted.PATIENTS_ID = DATA_AUTODONOR_RECORD.PATIENTS_ID
+
+delete DATA_AUTOP_CLIN_DIAG_ERR
+from deleted, DATA_AUTOP_CLIN_DIAG_ERR
+where deleted.PATIENTS_ID = DATA_AUTOP_CLIN_DIAG_ERR.PATIENTS_ID
+
+delete DATA_AUTOP_DEATH_CAUSE
+from deleted, DATA_AUTOP_DEATH_CAUSE
+where deleted.PATIENTS_ID = DATA_AUTOP_DEATH_CAUSE.PATIENTS_ID
+
+delete DATA_AUTOP_DIAG_DIVERG
+from deleted, DATA_AUTOP_DIAG_DIVERG
+where deleted.PATIENTS_ID = DATA_AUTOP_DIAG_DIVERG.PATIENTS_ID
+
+delete DATA_AUTOP_POSTMORT_EX_PR
+from deleted, DATA_AUTOP_POSTMORT_EX_PR
+where deleted.PATIENTS_ID = DATA_AUTOP_POSTMORT_EX_PR.PATIENTS_ID
+
+delete DATA_AUTOPSY_ABD_CAVITY
+from deleted, DATA_AUTOPSY_ABD_CAVITY
+where deleted.PATIENTS_ID = DATA_AUTOPSY_ABD_CAVITY.PATIENTS_ID
+
+delete DATA_AUTOPSY_CIRC_ORGANS
+from deleted, DATA_AUTOPSY_CIRC_ORGANS
+where deleted.PATIENTS_ID = DATA_AUTOPSY_CIRC_ORGANS.PATIENTS_ID
+
+delete DATA_AUTOPSY_DIGEST_APP
+from deleted, DATA_AUTOPSY_DIGEST_APP
+where deleted.PATIENTS_ID = DATA_AUTOPSY_DIGEST_APP.PATIENTS_ID
+
+delete DATA_AUTOPSY_EXT_EXAM
+from deleted, DATA_AUTOPSY_EXT_EXAM
+where deleted.PATIENTS_ID = DATA_AUTOPSY_EXT_EXAM.PATIENTS_ID
+
+delete DATA_AUTOPSY_HEAD_CAVITY
+from deleted, DATA_AUTOPSY_HEAD_CAVITY
+where deleted.PATIENTS_ID = DATA_AUTOPSY_HEAD_CAVITY.PATIENTS_ID
+
+delete DATA_AUTOPSY_HEMATOSIS
+from deleted, DATA_AUTOPSY_HEMATOSIS
+where deleted.PATIENTS_ID = DATA_AUTOPSY_HEMATOSIS.PATIENTS_ID
+
+delete DATA_AUTOPSY_INCRETION
+from deleted, DATA_AUTOPSY_INCRETION
+where deleted.PATIENTS_ID = DATA_AUTOPSY_INCRETION.PATIENTS_ID
+
+delete DATA_AUTOPSY_RESP_ORGANS
+from deleted, DATA_AUTOPSY_RESP_ORGANS
+where deleted.PATIENTS_ID = DATA_AUTOPSY_RESP_ORGANS.PATIENTS_ID
+
+delete DATA_AUTOPSY_THOR_CAVITY
+from deleted, DATA_AUTOPSY_THOR_CAVITY
+where deleted.PATIENTS_ID = DATA_AUTOPSY_THOR_CAVITY.PATIENTS_ID
+
+delete DATA_AUTOPSY_UROGEN_SYST
+from deleted, DATA_AUTOPSY_UROGEN_SYST
+where deleted.PATIENTS_ID = DATA_AUTOPSY_UROGEN_SYST.PATIENTS_ID
+
+delete DATA_BALLARD
+from deleted, DATA_BALLARD
+where deleted.PATIENTS_ID = DATA_BALLARD.PATIENTS_ID
+
+delete DATA_BIOCH_BLOOD_ANALYSIS
+from deleted, DATA_BIOCH_BLOOD_ANALYSIS
+where deleted.PATIENTS_ID = DATA_BIOCH_BLOOD_ANALYSIS.PATIENTS_ID
+
+delete DATA_BIOCHEM_URINE_ANALYS
+from deleted, DATA_BIOCHEM_URINE_ANALYS
+where deleted.PATIENTS_ID = DATA_BIOCHEM_URINE_ANALYS.PATIENTS_ID
+
+delete DATA_BIOLOGY_RESEARCH_DRUNK
+from deleted, DATA_BIOLOGY_RESEARCH_DRUNK
+where deleted.PATIENTS_ID = DATA_BIOLOGY_RESEARCH_DRUNK.PATIENTS_ID
+
+delete DATA_BIOPSY
+from deleted, DATA_BIOPSY
+where deleted.PATIENTS_ID = DATA_BIOPSY.PATIENTS_ID
+
+delete DATA_BL_ANALYS_PROTHR_IND
+from deleted, DATA_BL_ANALYS_PROTHR_IND
+where deleted.PATIENTS_ID = DATA_BL_ANALYS_PROTHR_IND.PATIENTS_ID
+
+delete DATA_BL_AUTOCOMP_PR_PROT
+from deleted, DATA_BL_AUTOCOMP_PR_PROT
+where deleted.PATIENTS_ID = DATA_BL_AUTOCOMP_PR_PROT.PATIENTS_ID
+
+delete DATA_BL_GAS_ACID_BASE_ST
+from deleted, DATA_BL_GAS_ACID_BASE_ST
+where deleted.PATIENTS_ID = DATA_BL_GAS_ACID_BASE_ST.PATIENTS_ID
+
+delete DATA_BL_SERUM_EX_HORMONES
+from deleted, DATA_BL_SERUM_EX_HORMONES
+where deleted.PATIENTS_ID = DATA_BL_SERUM_EX_HORMONES.PATIENTS_ID
+
+delete DATA_BLOCK_ANESTHESIA
+from deleted, DATA_BLOCK_ANESTHESIA
+where deleted.PATIENTS_ID = DATA_BLOCK_ANESTHESIA.PATIENTS_ID
+
+delete DATA_BLOOD_AN_GLUCOSE
+from deleted, DATA_BLOOD_AN_GLUCOSE
+where deleted.PATIENTS_ID = DATA_BLOOD_AN_GLUCOSE.PATIENTS_ID
+
+delete DATA_BLOOD_AN_INFECT_AB
+from deleted, DATA_BLOOD_AN_INFECT_AB
+where deleted.PATIENTS_ID = DATA_BLOOD_AN_INFECT_AB.PATIENTS_ID
+
+delete DATA_BLOOD_ANALYS_COAGUL
+from deleted, DATA_BLOOD_ANALYS_COAGUL
+where deleted.PATIENTS_ID = DATA_BLOOD_ANALYS_COAGUL.PATIENTS_ID
+
+delete DATA_BLOOD_CLOTTING_TIME
+from deleted, DATA_BLOOD_CLOTTING_TIME
+where deleted.PATIENTS_ID = DATA_BLOOD_CLOTTING_TIME.PATIENTS_ID
+
+delete DATA_BLOOD_GROUP_RHESUS
+from deleted, DATA_BLOOD_GROUP_RHESUS
+where deleted.PATIENTS_ID = DATA_BLOOD_GROUP_RHESUS.PATIENTS_ID
+
+delete DATA_BLOOD_SERUM_ALL_EXAM
+from deleted, DATA_BLOOD_SERUM_ALL_EXAM
+where deleted.PATIENTS_ID = DATA_BLOOD_SERUM_ALL_EXAM.PATIENTS_ID
+
+delete DATA_BRONCHOSCOPY
+from deleted, DATA_BRONCHOSCOPY
+where deleted.PATIENTS_ID = DATA_BRONCHOSCOPY.PATIENTS_ID
+
+delete DATA_CALL
+from deleted, DATA_CALL
+where deleted.PATIENTS_ID = DATA_CALL.PATIENTS_ID
+
+delete DATA_CARDIOL_OPERATION
+from deleted, DATA_CARDIOL_OPERATION
+where deleted.PATIENTS_ID = DATA_CARDIOL_OPERATION.PATIENTS_ID
+
+delete DATA_CARDIOPLEGIA_PERFUS
+from deleted, DATA_CARDIOPLEGIA_PERFUS
+where deleted.PATIENTS_ID = DATA_CARDIOPLEGIA_PERFUS.PATIENTS_ID
+
+delete DATA_CARDIOVASC_SYSTEM
+from deleted, DATA_CARDIOVASC_SYSTEM
+where deleted.PATIENTS_ID = DATA_CARDIOVASC_SYSTEM.PATIENTS_ID
+
+delete DATA_CARE_EFFICENCY_CARD
+from deleted, DATA_CARE_EFFICENCY_CARD
+where deleted.PATIENTS_ID = DATA_CARE_EFFICENCY_CARD.PATIENTS_ID
+
+delete DATA_CASE_RECORD
+from deleted, DATA_CASE_RECORD
+where deleted.PATIENTS_ID = DATA_CASE_RECORD.PATIENTS_ID
+
+delete DATA_CENTRAL_VIEN_CATHETER
+from deleted, DATA_CENTRAL_VIEN_CATHETER
+where deleted.PATIENTS_ID = DATA_CENTRAL_VIEN_CATHETER.PATIENTS_ID
+
+delete DATA_CHERBOB_RADIAT_VICT
+from deleted, DATA_CHERBOB_RADIAT_VICT
+where deleted.PATIENTS_ID = DATA_CHERBOB_RADIAT_VICT.PATIENTS_ID
+
+delete DATA_CHILD_ANAMNESIS
+from deleted, DATA_CHILD_ANAMNESIS
+where deleted.PATIENTS_ID = DATA_CHILD_ANAMNESIS.PATIENTS_ID
+
+delete DATA_CHL_TRACH_CULT_TEST
+from deleted, DATA_CHL_TRACH_CULT_TEST
+where deleted.PATIENTS_ID = DATA_CHL_TRACH_CULT_TEST.PATIENTS_ID
+
+delete DATA_CHL_TRACH_DIR_IMMUNO
+from deleted, DATA_CHL_TRACH_DIR_IMMUNO
+where deleted.PATIENTS_ID = DATA_CHL_TRACH_DIR_IMMUNO.PATIENTS_ID
+
+delete DATA_CLAIMS_COMPLAINTS
+from deleted, DATA_CLAIMS_COMPLAINTS
+where deleted.PATIENTS_ID = DATA_CLAIMS_COMPLAINTS.PATIENTS_ID
+
+delete DATA_CLINICAL_EXAM
+from deleted, DATA_CLINICAL_EXAM
+where deleted.PATIENTS_ID = DATA_CLINICAL_EXAM.PATIENTS_ID
+
+delete DATA_COLPOSCOPY
+from deleted, DATA_COLPOSCOPY
+where deleted.PATIENTS_ID = DATA_COLPOSCOPY.PATIENTS_ID
+
+delete DATA_COMBINED_ANESTHESIA
+from deleted, DATA_COMBINED_ANESTHESIA
+where deleted.PATIENTS_ID = DATA_COMBINED_ANESTHESIA.PATIENTS_ID
+
+delete DATA_COMPLICAT_F_066U_03
+from deleted, DATA_COMPLICAT_F_066U_03
+where deleted.PATIENTS_ID = DATA_COMPLICAT_F_066U_03.PATIENTS_ID
+
+delete DATA_CONCEPTS
+from deleted, DATA_CONCEPTS
+where deleted.PATIENTS_ID = DATA_CONCEPTS.PATIENTS_ID
+
+delete DATA_CORONOGRAPHY_PROT
+from deleted, DATA_CORONOGRAPHY_PROT
+where deleted.PATIENTS_ID = DATA_CORONOGRAPHY_PROT.PATIENTS_ID
+
+delete DATA_COSMETOLOGIST
+from deleted, DATA_COSMETOLOGIST
+where deleted.PATIENTS_ID = DATA_COSMETOLOGIST.PATIENTS_ID
+
+delete DATA_COUNCIL_DECISION
+from deleted, DATA_COUNCIL_DECISION
+where deleted.PATIENTS_ID = DATA_COUNCIL_DECISION.PATIENTS_ID
+
+delete DATA_COUNCIL_PARTICIPANTS
+from deleted, DATA_COUNCIL_PARTICIPANTS
+where deleted.PATIENTS_ID = DATA_COUNCIL_PARTICIPANTS.PATIENTS_ID
+
+delete DATA_CT_IMAGE
+from deleted, DATA_CT_IMAGE
+where deleted.PATIENTS_ID = DATA_CT_IMAGE.PATIENTS_ID
+
+delete DATA_CT_SCAN
+from deleted, DATA_CT_SCAN
+where deleted.PATIENTS_ID = DATA_CT_SCAN.PATIENTS_ID
+
+delete DATA_CURR_DISABIL_CERTIF
+from deleted, DATA_CURR_DISABIL_CERTIF
+where deleted.PATIENTS_ID = DATA_CURR_DISABIL_CERTIF.PATIENTS_ID
+
+delete DATA_CYCLE_RESULT
+from deleted, DATA_CYCLE_RESULT
+where deleted.PATIENTS_ID = DATA_CYCLE_RESULT.PATIENTS_ID
+
+delete DATA_CYSTOSCOPY
+from deleted, DATA_CYSTOSCOPY
+where deleted.PATIENTS_ID = DATA_CYSTOSCOPY.PATIENTS_ID
+
+delete DATA_DEATH_CERTIFICATE
+from deleted, DATA_DEATH_CERTIFICATE
+where deleted.PATIENTS_ID = DATA_DEATH_CERTIFICATE.PATIENTS_ID
+
+delete DATA_DENTAL_FORM
+from deleted, DATA_DENTAL_FORM
+where deleted.PATIENTS_ID = DATA_DENTAL_FORM.PATIENTS_ID
+
+delete DATA_DENTAL_OPERATIONS
+from deleted, DATA_DENTAL_OPERATIONS
+where deleted.PATIENTS_ID = DATA_DENTAL_OPERATIONS.PATIENTS_ID
+
+delete DATA_DENTIST_EXAMINATION
+from deleted, DATA_DENTIST_EXAMINATION
+where deleted.PATIENTS_ID = DATA_DENTIST_EXAMINATION.PATIENTS_ID
+
+delete DATA_DIAGNOSIS
+from deleted, DATA_DIAGNOSIS
+where deleted.PATIENTS_ID = DATA_DIAGNOSIS.PATIENTS_ID
+
+delete DATA_ART_SUPEROVUL_INDUCT
+from deleted, DATA_ART_SUPEROVUL_INDUCT
+where deleted.PATIENTS_ID = DATA_ART_SUPEROVUL_INDUCT.PATIENTS_ID
+
+delete DATA_ART_SPERM_DONOR_SURV
+from deleted, DATA_ART_SPERM_DONOR_SURV
+where deleted.PATIENTS_ID = DATA_ART_SPERM_DONOR_SURV.PATIENTS_ID
+
+delete DATA_ART_SUM_OF_CULTIVATION
+from deleted, DATA_ART_SUM_OF_CULTIVATION
+where deleted.PATIENTS_ID = DATA_ART_SUM_OF_CULTIVATION.PATIENTS_ID
+
+delete DATA_ART_PUNCTION
+from deleted, DATA_ART_PUNCTION
+where deleted.PATIENTS_ID = DATA_ART_PUNCTION.PATIENTS_ID
+
+delete DATA_ART_PUNCTION_PROTOCOL
+from deleted, DATA_ART_PUNCTION_PROTOCOL
+where deleted.PATIENTS_ID = DATA_ART_PUNCTION_PROTOCOL.PATIENTS_ID
+
+delete DATA_ART_INSEMIN_PROTOCOL
+from deleted, DATA_ART_INSEMIN_PROTOCOL
+where deleted.PATIENTS_ID = DATA_ART_INSEMIN_PROTOCOL.PATIENTS_ID
+
+delete DATA_ART_PHENOTYPE
+from deleted, DATA_ART_PHENOTYPE
+where deleted.PATIENTS_ID = DATA_ART_PHENOTYPE.PATIENTS_ID
+
+delete DATA_ART_PLAN_THERAPY
+from deleted, DATA_ART_PLAN_THERAPY
+where deleted.PATIENTS_ID = DATA_ART_PLAN_THERAPY.PATIENTS_ID
+
+delete DATA_ART_DONOR_SPERM
+from deleted, DATA_ART_DONOR_SPERM
+where deleted.PATIENTS_ID = DATA_ART_DONOR_SPERM.PATIENTS_ID
+
+delete ANTECED
+from deleted, ANTECED
+where deleted.PATIENTS_ID = ANTECED.PATIENTS_ID
+
+delete DATA_ART_ECTOPIC_PREGN
+from deleted, DATA_ART_ECTOPIC_PREGN
+where deleted.PATIENTS_ID = DATA_ART_ECTOPIC_PREGN.PATIENTS_ID
+
+delete DATA_ART_EF_IN_ANAMNESIS
+from deleted, DATA_ART_EF_IN_ANAMNESIS
+where deleted.PATIENTS_ID = DATA_ART_EF_IN_ANAMNESIS.PATIENTS_ID
+
+delete DATA_ART_GSG_V_OSMOTRE
+from deleted, DATA_ART_GSG_V_OSMOTRE
+where deleted.PATIENTS_ID = DATA_ART_GSG_V_OSMOTRE.PATIENTS_ID
+
+delete DATA_ART_GYN_EXAM_INFECT
+from deleted, DATA_ART_GYN_EXAM_INFECT
+where deleted.PATIENTS_ID = DATA_ART_GYN_EXAM_INFECT.PATIENTS_ID
+
+delete DATA_ART_HYSTEROSALPING
+from deleted, DATA_ART_HYSTEROSALPING
+where deleted.PATIENTS_ID = DATA_ART_HYSTEROSALPING.PATIENTS_ID
+
+delete DATA_ART_HYSTEROSCOPY
+from deleted, DATA_ART_HYSTEROSCOPY
+where deleted.PATIENTS_ID = DATA_ART_HYSTEROSCOPY.PATIENTS_ID
+
+delete DATA_ART_INFERTILITY_HIST
+from deleted, DATA_ART_INFERTILITY_HIST
+where deleted.PATIENTS_ID = DATA_ART_INFERTILITY_HIST.PATIENTS_ID
+
+delete DATA_ART_DONOR_FORM
+from deleted, DATA_ART_DONOR_FORM
+where deleted.PATIENTS_ID = DATA_ART_DONOR_FORM.PATIENTS_ID
+
+delete DATA_ART_DONOR_OOCYTE
+from deleted, DATA_ART_DONOR_OOCYTE
+where deleted.PATIENTS_ID = DATA_ART_DONOR_OOCYTE.PATIENTS_ID
+
+delete DATA_ART_CRYOCONS_STAGES
+from deleted, DATA_ART_CRYOCONS_STAGES
+where deleted.PATIENTS_ID = DATA_ART_CRYOCONS_STAGES.PATIENTS_ID
+
+delete DATA_ART_CRYOSPERM
+from deleted, DATA_ART_CRYOSPERM
+where deleted.PATIENTS_ID = DATA_ART_CRYOSPERM.PATIENTS_ID
+
+delete DATA_ART_CRYOSPERM_STAGES
+from deleted, DATA_ART_CRYOSPERM_STAGES
+where deleted.PATIENTS_ID = DATA_ART_CRYOSPERM_STAGES.PATIENTS_ID
+
+delete DATA_ART_CULTIVATION
+from deleted, DATA_ART_CULTIVATION
+where deleted.PATIENTS_ID = DATA_ART_CULTIVATION.PATIENTS_ID
+
+delete DATA_ART_CULTIVATION_PROT
+from deleted, DATA_ART_CULTIVATION_PROT
+where deleted.PATIENTS_ID = DATA_ART_CULTIVATION_PROT.PATIENTS_ID
+
+delete DATA_ANAESTH_PRELIM_EXAM
+from deleted, DATA_ANAESTH_PRELIM_EXAM
+where deleted.PATIENTS_ID = DATA_ANAESTH_PRELIM_EXAM.PATIENTS_ID
+
+delete DATA_ANAESTHESIA_FORM
+from deleted, DATA_ANAESTHESIA_FORM
+where deleted.PATIENTS_ID = DATA_ANAESTHESIA_FORM.PATIENTS_ID
+
+delete DATA_ANAESTHESIA_INDICAT
+from deleted, DATA_ANAESTHESIA_INDICAT
+where deleted.PATIENTS_ID = DATA_ANAESTHESIA_INDICAT.PATIENTS_ID
+
+delete DATA_ANAESTHESIA_PROTOCOL
+from deleted, DATA_ANAESTHESIA_PROTOCOL
+where deleted.PATIENTS_ID = DATA_ANAESTHESIA_PROTOCOL.PATIENTS_ID
+
+delete DATA_ANAESTHETIC_FORM
+from deleted, DATA_ANAESTHETIC_FORM
+where deleted.PATIENTS_ID = DATA_ANAESTHETIC_FORM.PATIENTS_ID
+
+delete DATA_ANAESTHETIST_EXAM
+from deleted, DATA_ANAESTHETIST_EXAM
+where deleted.PATIENTS_ID = DATA_ANAESTHETIST_EXAM.PATIENTS_ID
+
+delete DATA_ANESTH_PROT_ANNEX1
+from deleted, DATA_ANESTH_PROT_ANNEX1
+where deleted.PATIENTS_ID = DATA_ANESTH_PROT_ANNEX1.PATIENTS_ID
+
+delete DATA_ANESTHESIA
+from deleted, DATA_ANESTHESIA
+where deleted.PATIENTS_ID = DATA_ANESTHESIA.PATIENTS_ID
+
+delete DATA_ANESTHESIA_PROTOCOL
+from deleted, DATA_ANESTHESIA_PROTOCOL
+where deleted.PATIENTS_ID = DATA_ANESTHESIA_PROTOCOL.PATIENTS_ID
+
+delete DATA_ANGIOGRAPHY_ACCESS
+from deleted, DATA_ANGIOGRAPHY_ACCESS
+where deleted.PATIENTS_ID = DATA_ANGIOGRAPHY_ACCESS.PATIENTS_ID
+
+delete DATA_ANTI_BACT_A_BODIES
+from deleted, DATA_ANTI_BACT_A_BODIES
+where deleted.PATIENTS_ID = DATA_ANTI_BACT_A_BODIES.PATIENTS_ID
+
+delete DATA_ANTIRAB_PATIENT_REC
+from deleted, DATA_ANTIRAB_PATIENT_REC
+where deleted.PATIENTS_ID = DATA_ANTIRAB_PATIENT_REC.PATIENTS_ID
+
+delete DATA_APPENDECTOMY
+from deleted, DATA_APPENDECTOMY
+where deleted.PATIENTS_ID = DATA_APPENDECTOMY.PATIENTS_ID
+
+delete DATA_ART_ABORT_IN_ANAMN
+from deleted, DATA_ART_ABORT_IN_ANAMN
+where deleted.PATIENTS_ID = DATA_ART_ABORT_IN_ANAMN.PATIENTS_ID
+
+delete DATA_ART_BIRTH_IN_ANAMN
+from deleted, DATA_ART_BIRTH_IN_ANAMN
+where deleted.PATIENTS_ID = DATA_ART_BIRTH_IN_ANAMN.PATIENTS_ID
+
+delete CP_PLAN
+from deleted, CP_PLAN
+where deleted.PATIENTS_ID = CP_PLAN.PATIENTS_ID
+
+delete DATA_030_1U_02_DRUG_HELP
+from deleted, DATA_030_1U_02_DRUG_HELP
+where deleted.PATIENTS_ID = DATA_030_1U_02_DRUG_HELP.PATIENTS_ID
+
+delete DATA_030_1U02_COMPULS_TR
+from deleted, DATA_030_1U02_COMPULS_TR
+where deleted.PATIENTS_ID = DATA_030_1U02_COMPULS_TR.PATIENTS_ID
+
+delete DATA_030_1U02_DIAG_TO_EMR
+from deleted, DATA_030_1U02_DIAG_TO_EMR
+where deleted.PATIENTS_ID = DATA_030_1U02_DIAG_TO_EMR.PATIENTS_ID
+
+delete DATA_030_1U02_HOSPIT_DATA
+from deleted, DATA_030_1U02_HOSPIT_DATA
+where deleted.PATIENTS_ID = DATA_030_1U02_HOSPIT_DATA.PATIENTS_ID
+
+delete DATA_030_1U02_MENT_TR_REC
+from deleted, DATA_030_1U02_MENT_TR_REC
+where deleted.PATIENTS_ID = DATA_030_1U02_MENT_TR_REC.PATIENTS_ID
+
+delete DATA_030_1U02_PSY_AG_INT
+from deleted, DATA_030_1U02_PSY_AG_INT
+where deleted.PATIENTS_ID = DATA_030_1U02_PSY_AG_INT.PATIENTS_ID
+
+delete DATA_030_1U02_PSY_DISAB
+from deleted, DATA_030_1U02_PSY_DISAB
+where deleted.PATIENTS_ID = DATA_030_1U02_PSY_DISAB.PATIENTS_ID
+
+delete DATA_030_1U02_PSYCH_AGENT
+from deleted, DATA_030_1U02_PSYCH_AGENT
+where deleted.PATIENTS_ID = DATA_030_1U02_PSYCH_AGENT.PATIENTS_ID
+
+delete DATA_030_1U02_SOCDANG_ACT
+from deleted, DATA_030_1U02_SOCDANG_ACT
+where deleted.PATIENTS_ID = DATA_030_1U02_SOCDANG_ACT.PATIENTS_ID
+
+delete DATA_030_1U02_STATE_DYNAM
+from deleted, DATA_030_1U02_STATE_DYNAM
+where deleted.PATIENTS_ID = DATA_030_1U02_STATE_DYNAM.PATIENTS_ID
+
+delete DATA_030_1U02_SUIC_ATTEMP
+from deleted, DATA_030_1U02_SUIC_ATTEMP
+where deleted.PATIENTS_ID = DATA_030_1U02_SUIC_ATTEMP.PATIENTS_ID
+
+delete DATA_030_1U02_SURV_DYNAM
+from deleted, DATA_030_1U02_SURV_DYNAM
+where deleted.PATIENTS_ID = DATA_030_1U02_SURV_DYNAM.PATIENTS_ID
+
+delete DATA_315U
+from deleted, DATA_315U
+where deleted.PATIENTS_ID = DATA_315U.PATIENTS_ID
+
+delete DATA_ABILITY_TO_WORK_ANAM
+from deleted, DATA_ABILITY_TO_WORK_ANAM
+where deleted.PATIENTS_ID = DATA_ABILITY_TO_WORK_ANAM.PATIENTS_ID
+
+delete DATA_ACTIONS
+from deleted, DATA_ACTIONS
+where deleted.PATIENTS_ID = DATA_ACTIONS.PATIENTS_ID
+
+delete DATA_ADDITIONAL_FOOD
+from deleted, DATA_ADDITIONAL_FOOD
+where deleted.PATIENTS_ID = DATA_ADDITIONAL_FOOD.PATIENTS_ID
+
+delete DATA_ADDR_WORKPL_CHANGE
+from deleted, DATA_ADDR_WORKPL_CHANGE
+where deleted.PATIENTS_ID = DATA_ADDR_WORKPL_CHANGE.PATIENTS_ID
+
+update CALLS
+set CALLS.PATIENTS_ID = NULL
+from deleted, CALLS
+where deleted.PATIENTS_ID = CALLS.PATIENTS_ID
+  and CALLS.PATIENTS_ID is not null 
+
+update DM_RESERVE
+set DM_RESERVE.PATIENTS_ID = NULL
+from deleted, DM_RESERVE
+where deleted.PATIENTS_ID = DM_RESERVE.PATIENTS_ID
+  and DM_RESERVE.PATIENTS_ID is not null 
+
+update IMPDATA
+set IMPDATA.PATIENTS_ID = NULL
+from deleted, IMPDATA
+where deleted.PATIENTS_ID = IMPDATA.PATIENTS_ID
+  and IMPDATA.PATIENTS_ID is not null 
+
+update LAB_WLDATA
+set LAB_WLDATA.PATIENTS_ID = NULL
+from deleted, LAB_WLDATA
+where deleted.PATIENTS_ID = LAB_WLDATA.PATIENTS_ID
+  and LAB_WLDATA.PATIENTS_ID is not null 
+
+update SMS_MESSAGES
+set SMS_MESSAGES.PATIENTS_ID = NULL
+from deleted, SMS_MESSAGES
+where deleted.PATIENTS_ID = SMS_MESSAGES.PATIENTS_ID
+  and SMS_MESSAGES.PATIENTS_ID is not null 
+
+update SPR_REVIEWS_PATIENT
+set SPR_REVIEWS_PATIENT.PATIENTS_ID = NULL
+from deleted, SPR_REVIEWS_PATIENT
+where deleted.PATIENTS_ID = SPR_REVIEWS_PATIENT.PATIENTS_ID
+  and SPR_REVIEWS_PATIENT.PATIENTS_ID is not null 
+
+Declare @EXTERNAL_USER_ID int
+select @EXTERNAL_USER_ID = USER_ID From KRN_SYS_SESSIONS with (nolock)
+where SESSION_ID = @@SPID
+insert KRN_SYS_DELETE_TRACE(TABLE_NAME, REC_ID, KRN_GUID, EXTERNAL_USER_ID, KRN_CREATE_DATABASE_ID)
+select 'PATIENTS', PATIENTS_ID, KRN_GUID, @EXTERNAL_USER_ID, KRN_CREATE_DATABASE_ID
+from deleted
+
+insert into KRN_SYS_TRACE(TABLE_NAME,REC_ID,ACTION, KRN_GUID, EXTERNAL_USER_ID)
+select 'PATIENTS', PATIENTS_ID, 'D', KRN_GUID, 
+  (select top 1 USER_ID from KRN_SYS_SESSIONS with (nolock) where SESSION_ID = @@SPID)
+from deleted
+
+return
+
+usererror:
+  raiserror (100000, 16, 1, @ERRMSG)
+  rollback transaction
+  return
+
+error:
+  raiserror (@ERRNO, 16, 1, @ERRPARENT, @ERRCHILD)
+  rollback transaction
+end
+go
+
+CREATE trigger [dbo].[tIU_PATIENTS_SYS_ID] on [dbo].[PATIENTS] for INSERT, UPDATE as
+begin
+--#40158
+declare  @NUMROWS int
+	set @NUMROWS = @@ROWCOUNT
+	if @NUMROWS = 0 or dbo.TriggersEnabled() = 0
+	  return
+
+	if UPDATE(SERIQ_DOKUMENTA) or UPDATE(PASPORT_N)
+	begin
+		update p
+		set SYS_ID = case when isnull(p.SERIQ_DOKUMENTA , '') = '' then isnull(p.PASPORT_N,'') else isnull(p.SERIQ_DOKUMENTA,'') + isnull(p.PASPORT_N,'') end
+		from  inserted i  
+        inner join PATIENTS p  with (nolock) on i.PATIENTS_ID = p.PATIENTS_ID
+	end
+
+
+end
+go
+
+
+
+CREATE trigger [dbo].[tIU_PATIENTS_SYS_PHONE] on [dbo].[PATIENTS] for INSERT, UPDATE as
+begin
+	/*	обходим лишние срабатывания данного тригера */
+	if TRIGGER_NESTLEVEL(OBJECT_ID('tU_PATIENTS')) > 0 or TRIGGER_NESTLEVEL(OBJECT_ID('tI_PATIENTS')) > 0 
+		return
+
+	if UPDATE(MOBIL_TELEFON)
+	begin
+		update PATIENTS 
+		   set SYS_PHONE = case when substring(T3.SYS_PHONE_VALUE, 1, 1) ='8' 
+								then '7' + substring(T3.SYS_PHONE_VALUE, 2, len(T3.SYS_PHONE_VALUE) - 1) 
+								else T3.SYS_PHONE_VALUE 
+							end
+		 from PATIENTS P 
+			  join (select T.PATIENTS_ID, 
+						   case when T.MOBIL_TELEFON is null then null else dbo.TrimNumericCode(T.MOBIL_TELEFON) end as SYS_PHONE_VALUE
+					  from inserted T) T3 on T3.PATIENTS_ID = P.PATIENTS_ID;
+
+	end
+end
+go
+
+create trigger [dbo].[tIU_PATIENTS_SYS_POLIS] on [dbo].[PATIENTS] for INSERT, UPDATE as
+begin
+--#40158
+declare  @NUMROWS int
+	set @NUMROWS = @@ROWCOUNT
+	if @NUMROWS = 0 or dbo.TriggersEnabled() = 0
+	  return
+
+	if UPDATE(SERIQ_POMS) or UPDATE(NOMER_POMS)
+	begin
+		update p
+		set SYS_POLIS = case when isnull(p.SERIQ_POMS , '') = '' then isnull(p.NOMER_POMS,'') else isnull(p.SERIQ_POMS,'') + isnull(p.NOMER_POMS,'') end
+		from  inserted i  
+        inner join PATIENTS p  with (nolock) on i.PATIENTS_ID = p.PATIENTS_ID
+	end
+end
+go
+
+CREATE trigger tI_PATIENTS on PATIENTS for INSERT as
+begin
+declare  @NUMROWS int,
+         @NULLCNT int,
+         @VALIDCNT int,
+         @ERRNO   int,
+         @ERRMSG  varchar(255),
+         @ERRCHILD  varchar(255),
+         @ERRPARENT  varchar(255)
+set @NUMROWS = @@ROWCOUNT
+if @NUMROWS = 0 or dbo.TriggersEnabled() = 0
+  return
+select @NULLCNT = 0
+--------- Begin of user section -----------
+
+update P
+    set P.FULL_NAME = RTrim(LTrim(RTrim(i.NOM)) + ' ' + LTrim(RTrim(i.PRENOM)) + ' ' + LTrim(RTrim(isnull(i.PATRONYME, '')))) 
+  from inserted i
+  inner join dbo.PATIENTS P 
+     on P.PATIENTS_ID = i.PATIENTS_ID
+
+---------- End of user section ------------
+select @VALIDCNT = count(*) from inserted I
+  left join ADR_GOROD Z with (nolock)
+    on Z.ADR_GOROD_ID = I.OBLAST_GOROD
+  where (I.OBLAST_GOROD is null) or Z.ADR_GOROD_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'ADR_GOROD'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join ADR_GOROD Z with (nolock)
+    on Z.ADR_GOROD_ID = I.PLACE_OF_BIRTH_CITY
+  where (I.PLACE_OF_BIRTH_CITY is null) or Z.ADR_GOROD_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'ADR_GOROD'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join ADR_GOROD Z with (nolock)
+    on Z.ADR_GOROD_ID = I.REG_SETTLEMENT
+  where (I.REG_SETTLEMENT is null) or Z.ADR_GOROD_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'ADR_GOROD'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join ADR_OBLAST Z with (nolock)
+    on Z.ADR_OBLAST_ID = I.KOD_TERRITORII
+  where (I.KOD_TERRITORII is null) or Z.ADR_OBLAST_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'ADR_OBLAST'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join ADR_OBLAST Z with (nolock)
+    on Z.ADR_OBLAST_ID = I.PLACE_OF_BIRTH_OBLAST
+  where (I.PLACE_OF_BIRTH_OBLAST is null) or Z.ADR_OBLAST_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'ADR_OBLAST'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join ADR_OBLAST Z with (nolock)
+    on Z.ADR_OBLAST_ID = I.REG_TERRITORY
+  where (I.REG_TERRITORY is null) or Z.ADR_OBLAST_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'ADR_OBLAST'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join ADR_REGION Z with (nolock)
+    on Z.ADR_REGION_ID = I.PLACE_OF_BIRTH_REGION
+  where (I.PLACE_OF_BIRTH_REGION is null) or Z.ADR_REGION_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'ADR_REGION'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join ADR_REGION Z with (nolock)
+    on Z.ADR_REGION_ID = I.RAJON_ROSSII
+  where (I.RAJON_ROSSII is null) or Z.ADR_REGION_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'ADR_REGION'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join ADR_REGION Z with (nolock)
+    on Z.ADR_REGION_ID = I.REG_RUSSIA_REGION
+  where (I.REG_RUSSIA_REGION is null) or Z.ADR_REGION_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'ADR_REGION'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join ADR_STREET Z with (nolock)
+    on Z.ADR_STREET_ID = I.REG_STREET
+  where (I.REG_STREET is null) or Z.ADR_STREET_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'ADR_STREET'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join ADR_STREET Z with (nolock)
+    on Z.ADR_STREET_ID = I.ULICA_MOSKVA
+  where (I.ULICA_MOSKVA is null) or Z.ADR_STREET_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'ADR_STREET'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join ED_AGENCIES Z with (nolock)
+    on Z.ED_AGENCIES_ID = I.ED_AGENCIES_ID
+  where (I.ED_AGENCIES_ID is null) or Z.ED_AGENCIES_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'ED_AGENCIES'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join FM_ORG Z with (nolock)
+    on Z.FM_ORG_ID = I.FILIAL
+  where (I.FILIAL is null) or Z.FM_ORG_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'FM_ORG'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join FM_ORG Z with (nolock)
+    on Z.FM_ORG_ID = I.FILIAL_DLYA_SPRAVKI
+  where (I.FILIAL_DLYA_SPRAVKI is null) or Z.FM_ORG_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'FM_ORG'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join FM_ORG Z with (nolock)
+    on Z.FM_ORG_ID = I.FILIAL_OFORMLENIYA
+  where (I.FILIAL_OFORMLENIYA is null) or Z.FM_ORG_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'FM_ORG'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join FM_ORG Z with (nolock)
+    on Z.FM_ORG_ID = I.FM_ORG_ID
+  where (I.FM_ORG_ID is null) or Z.FM_ORG_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'FM_ORG'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join FM_ORG Z with (nolock)
+    on Z.FM_ORG_ID = I.LPU_CLINK_PATIENTS
+  where (I.LPU_CLINK_PATIENTS is null) or Z.FM_ORG_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'FM_ORG'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join FM_ORG Z with (nolock)
+    on Z.FM_ORG_ID = I.PASPORT_LPU_FM_ORG_ID
+  where (I.PASPORT_LPU_FM_ORG_ID is null) or Z.FM_ORG_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'FM_ORG'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.KRN_CREATE_USER_ID
+  where (I.KRN_CREATE_USER_ID is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.KRN_MODIFY_USER_ID
+  where (I.KRN_MODIFY_USER_ID is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.KTO_IZMENIL_GRUPPU
+  where (I.KTO_IZMENIL_GRUPPU is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.MEDECINS_CREATE_ID
+  where (I.MEDECINS_CREATE_ID is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  inner join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.MEDECINS_ID
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.MEDECINS_MODIFY_ID
+  where (I.MEDECINS_MODIFY_ID is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.SPORTIVNYY_VRACH
+  where (I.SPORTIVNYY_VRACH is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.TERAPEVT
+  where (I.TERAPEVT is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join OMI_COUNTRY Z with (nolock)
+    on Z.OMS_COUNTRY_ID = I.PLACE_OF_BIRTH_COUNTRY
+  where (I.PLACE_OF_BIRTH_COUNTRY is null) or Z.OMS_COUNTRY_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'OMI_COUNTRY'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join OMI_COUNTRY Z with (nolock)
+    on Z.OMS_COUNTRY_ID = I.REG_COUNTRY
+  where (I.REG_COUNTRY is null) or Z.OMS_COUNTRY_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'OMI_COUNTRY'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join OMI_COUNTRY Z with (nolock)
+    on Z.OMS_COUNTRY_ID = I.STRANA1
+  where (I.STRANA1 is null) or Z.OMS_COUNTRY_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'OMI_COUNTRY'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join OMI_DOCTYPE Z with (nolock)
+    on Z.OMS_DOCTYPE_ID = I.VID_DOCUMENTA
+  where (I.VID_DOCUMENTA is null) or Z.OMS_DOCTYPE_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'OMI_DOCTYPE'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join OMI_PRIVIL_CAT Z with (nolock)
+    on Z.OMS_KAT_LGOT_ID = I.KATEGORIQ_L_GOT
+  where (I.KATEGORIQ_L_GOT is null) or Z.OMS_KAT_LGOT_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'OMI_PRIVIL_CAT'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join OMI_SOC_STATUS Z with (nolock)
+    on Z.OMS_SOCSTATUS_ID = I.SOCIAL_N_J_STATUS1
+  where (I.SOCIAL_N_J_STATUS1 is null) or Z.OMS_SOCSTATUS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'OMI_SOC_STATUS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join OMI_STREETS_MOSCOW Z with (nolock)
+    on Z.OMS_STREET_MOSCOW_ID = I.ULICA_MOSKVA1
+  where (I.ULICA_MOSKVA1 is null) or Z.OMS_STREET_MOSCOW_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'OMI_STREETS_MOSCOW'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join OMS_APT_KAT Z with (nolock)
+    on Z.OMS_APT_KAT_ID = I.APTEHNAQ_KATEGORIQ
+  where (I.APTEHNAQ_KATEGORIQ is null) or Z.OMS_APT_KAT_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'OMS_APT_KAT'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join OMS_KATEGORIA Z with (nolock)
+    on Z.OMS_KATEGORIA_ID = I.KATEGORIQ
+  where (I.KATEGORIQ is null) or Z.OMS_KATEGORIA_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'OMS_KATEGORIA'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join PATIENTS Z with (nolock)
+    on Z.PATIENTS_ID = I.RODITEL_
+  where (I.RODITEL_ is null) or Z.PATIENTS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join PATIENTS Z with (nolock)
+    on Z.PATIENTS_ID = I.SUPRUG
+  where (I.SUPRUG is null) or Z.PATIENTS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join PL_PATGR Z with (nolock)
+    on Z.PL_PATGR_ID = I.PL_PATGR_ID
+  where (I.PL_PATGR_ID is null) or Z.PL_PATGR_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'PL_PATGR'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join PL_SUBJ Z with (nolock)
+    on Z.PL_SUBJ_ID = I.PL_SUBJ_ID
+  where (I.PL_SUBJ_ID is null) or Z.PL_SUBJ_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'PL_SUBJ'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join RM_DATABASES Z with (nolock)
+    on Z.RM_DATABASES_ID = I.KRN_CREATE_DATABASE_ID
+  where (I.KRN_CREATE_DATABASE_ID is null) or Z.RM_DATABASES_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'RM_DATABASES'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join RM_DATABASES Z with (nolock)
+    on Z.RM_DATABASES_ID = I.KRN_MODIFY_DATABASE_ID
+  where (I.KRN_MODIFY_DATABASE_ID is null) or Z.RM_DATABASES_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'RM_DATABASES'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join SPR_PARTNERS Z with (nolock)
+    on Z.SPR_PARTNERS_ID = I.ORGANIZACIYA_PARTNER
+  where (I.ORGANIZACIYA_PARTNER is null) or Z.SPR_PARTNERS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'PATIENTS', @ERRPARENT = 'SPR_PARTNERS'
+  goto error
+end
+
+Declare
+  @DBKERNEL_USER_ID int,
+  @DBKERNEL_HOST_DATABASE_ID int,
+  @DBKERNEL_SERVER_DATE DateTime
+
+update t set KRN_GUID = convert(varchar(36), dbo.pmt_guid())
+from PATIENTS t, inserted i
+where t.PATIENTS_ID = i.PATIENTS_ID
+  and IsNull(i.KRN_GUID, '') = ''
+
+set @DBKERNEL_USER_ID = (select USER_ID From KRN_SYS_SESSIONS with (nolock) where SESSION_ID = @@SPID)
+set @DBKERNEL_HOST_DATABASE_ID = (select top 1 RM_DATABASES_ID from RM_DATABASES where IS_LOCAL = 1)
+set @DBKERNEL_SERVER_DATE = GetDate()
+set @DBKERNEL_SERVER_DATE = DateAdd(ms, -DatePart(ms, @DBKERNEL_SERVER_DATE), @DBKERNEL_SERVER_DATE)
+
+update t set
+  KRN_CREATE_DATE = @DBKERNEL_SERVER_DATE,
+  KRN_CREATE_USER_ID = @DBKERNEL_USER_ID,
+  KRN_CREATE_DATABASE_ID = @DBKERNEL_HOST_DATABASE_ID
+from PATIENTS t, inserted i
+where t.PATIENTS_ID = i.PATIENTS_ID
+
+return
+
+usererror:
+  raiserror (100000, 16, 1, @ERRMSG)
+  rollback transaction
+  return
+
+error:
+  raiserror (@ERRNO, 16, 1, @ERRCHILD, @ERRPARENT)
+  rollback transaction
+end
+go
+
+CREATE trigger tI_PATIENTS_AMOCRM on PATIENTS for INSERT as
+    begin
+declare @AMOCREATOR int = (select top 1  i.MEDECINS_CREATE_ID from inserted i)
+if @AMOCREATOR!=2726
+    begin
+        declare
+            @LIST_ID int = ((ISNULL((select MAX(id) from AMOCRMPATSENDLIST),0))+1),
+            @PL_ID int ,
+            @AMOPLID int,
+            @DATECONS date
+--         set @PL_ID= (select i.PLANNING_ID from inserted i )
+        select @PL_ID=i.PATIENTS_ID from inserted i
+        set @AMOPLID = (select top 1 pat from AMOCRMPATSENDLIST where pat=@PL_ID)
+--         set @DATECONS = cast((select from inserted i wh))
+        if @PL_ID IS NOT NULL and @AMOPLID IS NULL
+            begin
+                insert into AMOCRMPATSENDLIST values (@LIST_ID, @PL_ID)
+            end
+    end
+return
+end
+go
+
+CREATE trigger tU_PATIENTS on PATIENTS for UPDATE as
+begin
+declare  @ERRNO   int,
+         @NUMROWS int,
+         @ERRMSG  varchar(255)
+set @NUMROWS = @@ROWCOUNT
+if @NUMROWS = 0 or dbo.TriggersEnabled() = 0
+  return
+--------- Begin of user section -----------
+
+/* BEGIN TRACING FOR SIGEMS */
+if  not Update(SIGEMS_IPP) and Exists(select PRM_VALUE 
+                                        from fm_params with(nolock) 
+                                        where PRM_NAME = 'SIGEMS_CHECK_PAT' 
+                                          and PRM_VALUE = '1')
+begin
+  declare 
+    @CNT int,
+    @SIGEMS_EVENTS_ID int
+    
+  select @CNT = count(*) from inserted
+  exec up_get_id 'SIGEMS_EVENTS', @CNT, @SIGEMS_EVENTS_ID output
+  insert into SIGEMS_EVENTS (SIGEMS_EVENTS_ID, REC_ID, REC_TYPE, ACTION_TYPE, EXT_CODE, CREATION_DATE)
+    select
+        row_number() over (order by (select null)) + @SIGEMS_EVENTS_ID - 1,
+        PATIENTS_ID,
+        'P',
+        'U',
+        N_OMON,
+        dbo.fnGetDateLocal()
+      from inserted  
+end    
+/* END TRACING FOR SIGEMS */
+
+-- Изменение названия организации, если она была создана на основе пациента
+update o
+    set o.LABEL = i.NOM + RTrim(IsNull(' ' + i.PRENOM, '')) + RTrim(IsNull(' ' + i.PATRONYME, '')) + IsNull(' (' + o.CODE + ')', ''),
+        o.SHORT_LABEL = case
+                          when IsNull(RTrim(o.SHORT_LABEL), '') > ''
+                            then  RTrim(i.NOM + ' ' +
+                                        case
+                                          when NullIf(RTrim(i.PRENOM),'') is not null then Upper(Left(i.PRENOM,1)) + '.'
+                                          else ''
+                                        end +
+                                        case
+                                          when NullIf(RTrim(i.PATRONYME),'') is not null then Upper(Left(i.PATRONYME,1)) + '.'
+                                          else ''
+                                        end)
+                        end,
+        o.RECIEVER = case
+                       when Upper(Replace(o.RECIEVER, ' ', '')) = Upper(Replace(d.NOM + d.PRENOM + d.PATRONYME, ' ', '')) then i.NOM + ' ' + i.PRENOM + ' ' + i.PATRONYME
+                       else o.RECIEVER
+                     end
+  from inserted i
+  inner join FM_ORG o
+     on o.PATIENTS_ID = i.PATIENTS_ID
+  inner join deleted d
+     on d.PATIENTS_ID = i.PATIENTS_ID
+
+if update(NOM) or update(PRENOM) or update(PATRONYME)
+begin
+  update P
+      set P.FULL_NAME = RTrim(LTrim(RTrim(i.NOM)) + ' ' + LTrim(RTrim(i.PRENOM)) + ' ' + + LTrim(RTrim(isnull(i.PATRONYME, '')))) 
+    from inserted i
+    inner join dbo.PATIENTS P 
+       on P.PATIENTS_ID = i.PATIENTS_ID
+end
+
+---------- End of user section ------------
+if TRIGGER_NESTLEVEL(OBJECT_ID('tU_PATIENTS')) > 1
+  return
+
+Declare
+  @DBKERNEL_USER_ID int,
+  @DBKERNEL_HOST_DATABASE_ID int,
+  @DBKERNEL_SERVER_DATE DateTime
+
+set @DBKERNEL_USER_ID = (select USER_ID From KRN_SYS_SESSIONS with (nolock) where SESSION_ID = @@SPID)
+set @DBKERNEL_HOST_DATABASE_ID = (select top 1 RM_DATABASES_ID from RM_DATABASES where IS_LOCAL = 1)
+set @DBKERNEL_SERVER_DATE = GetDate()
+set @DBKERNEL_SERVER_DATE = DateAdd(ms, -DatePart(ms, @DBKERNEL_SERVER_DATE), @DBKERNEL_SERVER_DATE)
+
+update t set
+  KRN_CREATE_DATE = coalesce(d.KRN_CREATE_DATE, i.KRN_CREATE_DATE),
+  KRN_CREATE_USER_ID = coalesce(d.KRN_CREATE_USER_ID, i.KRN_CREATE_USER_ID),
+  KRN_CREATE_DATABASE_ID = coalesce(d.KRN_CREATE_DATABASE_ID, i.KRN_CREATE_DATABASE_ID),
+  KRN_GUID = coalesce(d.KRN_GUID, i.KRN_GUID),
+  KRN_MODIFY_DATE = @DBKERNEL_SERVER_DATE,
+  KRN_MODIFY_USER_ID = @DBKERNEL_USER_ID,
+  KRN_MODIFY_DATABASE_ID = @DBKERNEL_HOST_DATABASE_ID
+from PATIENTS t, inserted i, deleted d
+where t.PATIENTS_ID = i.PATIENTS_ID
+  and i.PATIENTS_ID = d.PATIENTS_ID
+
+insert into KRN_SYS_TRACE(TABLE_NAME, REC_ID, ACTION, KRN_GUID, EXTERNAL_USER_ID)
+select 'PATIENTS', PATIENTS_ID, 'U', KRN_GUID,
+  (select top 1 USER_ID from KRN_SYS_SESSIONS with (nolock) where SESSION_ID = @@SPID)
+from deleted
+
+return
+
+usererror:
+  raiserror (100000, 16, 1, @ERRMSG)
+  rollback transaction
+  return
+
+error:
+  raiserror (@ERRNO, 16, 1, @ERRMSG)
+  rollback transaction
+end
+go
+
+CREATE trigger tU_PATIENTS_AMOCRM on PATIENTS for UPDATE as
+begin
+declare @AMOCREATOR int = (select top 1  i.MEDECINS_CREATE_ID from inserted i)
+if @AMOCREATOR!=2726
+    begin
+        declare
+            @LIST_ID int = ((ISNULL((select MAX(id) from AMOCRMPATSENDLIST),0))+1),
+            @PL_ID int ,
+            @AMOPLID int,
+            @DATECONS date
+--         set @PL_ID= (select i.PLANNING_ID from inserted i )
+        select @PL_ID=i.PATIENTS_ID from inserted i
+        set @AMOPLID = (select top 1 pat from AMOCRMPATSENDLIST where pat=@PL_ID)
+--         set @DATECONS = cast((select from inserted i wh))
+        if @PL_ID IS NOT NULL and @AMOPLID IS NULL
+            begin
+                insert into AMOCRMPATSENDLIST values (@LIST_ID, @PL_ID)
+            end
+    end
+return
+end
+go
+
+deny alter, insert, select, update on PATIENTS to ClaudeAgentRole
+go
+
+grant control, references, select, view change tracking, view definition on PATIENTS to MEDBOT
+go
+
+deny alter, delete, insert, take ownership, update on PATIENTS to MEDBOT
+go
+
+grant control, references, select, view change tracking, view definition on PATIENTS to NALOG
+go
+
+deny alter, delete, insert, take ownership, update on PATIENTS to NALOG
+go
+
+grant alter, control, references, select, view change tracking, view definition on PATIENTS to [NNPLUS\EGISZ]
+go
+
+deny delete, insert, take ownership, update on PATIENTS to [NNPLUS\EGISZ]
+go
+
+grant control, references, select, view change tracking, view definition on PATIENTS to [NNPLUS\Satori_mob]
+go
+
+deny alter, delete, insert, take ownership, update on PATIENTS to [NNPLUS\Satori_mob]
+go
+
+deny alter, control, delete, insert, references, select, take ownership, update, view change tracking, view definition on PATIENTS to PIX
+go
+
+grant control, select, view change tracking, view definition on PATIENTS to PIXBOT
+go
+
+deny alter, delete, insert, references, take ownership, update on PATIENTS to PIXBOT
+go
+
+grant control, insert, references, select, update, view change tracking, view definition on PATIENTS to SITE
+go
+
+deny alter, delete, take ownership on PATIENTS to SITE
+go
+
+deny alter, control, delete, insert, references, select, take ownership, update, view change tracking, view definition on PATIENTS to cryocyte
+go
+
+deny alter, control, delete, insert, references, select, take ownership, update, view change tracking, view definition on PATIENTS to dbuser
+go
+
+grant alter, control, references, select, update, view change tracking, view definition on PATIENTS to egisz
+go
+
+deny delete, insert, take ownership on PATIENTS to egisz
+go
+
+grant control, select, view change tracking, view definition on PATIENTS to igs
+go
+
+deny alter, delete, insert, references, take ownership, update on PATIENTS to igs
+go
+
+grant alter, delete, insert, select, update on PATIENTS to [public]
+go
+
+

@@ -1,0 +1,33 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Приёмы · Symphony Study{% endblock %}
+
+{% block body %}
+    <div class="page-heading">
+        <div><p class="eyebrow">MOTCONSU</p><h1>Приёмы</h1></div>
+        <a class="button button-primary" href="{{ path('app_consultation_new') }}">Новый приём</a>
+    </div>
+    <section class="panel">
+        {% if consultations is empty %}
+            <div class="empty-state"><h3>Приёмов пока нет</h3></div>
+        {% else %}
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Дата</th><th>Пациент</th><th>Модель</th><th>Статус</th><th>Заключение</th><th></th></tr></thead>
+                    <tbody>
+                    {% for consultation in consultations %}
+                        <tr>
+                            <td>{{ consultation.consultationDate|date('d.m.Y H:i') }}</td>
+                            <td><a href="{{ path('app_patient_show', {id: consultation.patient.id}) }}">{{ consultation.patient.fullName }}</a></td>
+                            <td>{{ consultation.careModel.name }}</td>
+                            <td><span class="badge badge-{{ consultation.status.value }}">{{ consultation.status.label }}</span></td>
+                            <td>{{ consultation.conclusion ? 'есть' : '—' }}</td>
+                            <td><a href="{{ path('app_consultation_show', {id: consultation.id}) }}">Открыть</a></td>
+                        </tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% endif %}
+    </section>
+{% endblock %}

@@ -1,0 +1,54 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ patient.fullName }} · Symphony Study{% endblock %}
+
+{% block body %}
+    <div class="page-heading">
+        <div>
+            <p class="eyebrow">Карта {{ patient.medicalRecordNumber }}</p>
+            <h1>{{ patient.fullName }}</h1>
+            <p>{{ patient.sex.label }} · {{ patient.birthDate|date('d.m.Y') }}{% if patient.archived %} · архив{% endif %}</p>
+        </div>
+        <div class="button-row">
+            <a class="button button-primary" href="{{ path('app_consultation_new_for_patient', {patient: patient.id}) }}">Новый приём</a>
+            <a class="button" href="{{ path('app_patient_edit', {id: patient.id}) }}">Редактировать</a>
+        </div>
+    </div>
+
+    <div class="detail-grid">
+        <section class="panel">
+            <h2>Контакты</h2>
+            <dl class="details">
+                <dt>Телефон</dt><dd>{{ patient.phone ?: '—' }}</dd>
+                <dt>E-mail</dt><dd>{{ patient.email ?: '—' }}</dd>
+                <dt>Создано</dt><dd>{{ patient.createdAt|date('d.m.Y H:i') }}</dd>
+                <dt>Изменено</dt><dd>{{ patient.updatedAt|date('d.m.Y H:i') }}</dd>
+            </dl>
+        </section>
+
+        <section class="panel">
+            <div class="section-heading"><h2>Приёмы</h2><span>{{ patient.consultations|length }}</span></div>
+            {% if patient.consultations is empty %}
+                <p class="muted">У пациента ещё нет приёмов.</p>
+            {% else %}
+                <div class="record-list">
+                    {% for consultation in patient.consultations %}
+                        <a class="record-card" href="{{ path('app_consultation_show', {id: consultation.id}) }}">
+                            <span><strong>{{ consultation.consultationDate|date('d.m.Y H:i') }}</strong><small>{{ consultation.careModel.name }}</small></span>
+                            <span class="badge badge-{{ consultation.status.value }}">{{ consultation.status.label }}</span>
+                        </a>
+                    {% endfor %}
+                </div>
+            {% endif %}
+        </section>
+    </div>
+
+    <section class="danger-zone">
+        <h2>Удаление</h2>
+        <p>Пациента с приёмами удалить нельзя. Для медицинских данных предпочтительно архивирование.</p>
+        <form method="post" action="{{ path('app_patient_delete', {id: patient.id}) }}" onsubmit="return confirm('Удалить пациента?')">
+            <input type="hidden" name="_token" value="{{ csrf_token('delete-patient-' ~ patient.id) }}">
+            <button class="button button-danger" type="submit">Удалить пациента</button>
+        </form>
+    </section>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ title }} · Symphony Study{% endblock %}
+
+{% block body %}
+    <div class="page-heading">
+        <div><p class="eyebrow">MODEL_TEMPLATES</p><h1>{{ title }}</h1><p>{{ template.careModel.name }}</p></div>
+    </div>
+    <section class="panel form-panel">
+        {{ form_start(form) }}
+            <div class="form-grid">
+                {{ form_row(form.sourceTemplateId) }}
+                {{ form_row(form.language) }}
+            </div>
+            {{ form_row(form.formula) }}
+            <div class="form-actions">
+                <button class="button button-primary" type="submit">Сохранить</button>
+                <a class="button button-ghost" href="{{ path('app_care_model_index') }}">Отмена</a>
+            </div>
+        {{ form_end(form) }}
+    </section>
+{% endblock %}

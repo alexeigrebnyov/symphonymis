@@ -1,0 +1,56 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Обзор · Symphony Study{% endblock %}
+
+{% block body %}
+    <section class="hero">
+        <div>
+            <p class="eyebrow">Первый вертикальный срез</p>
+            <h1>Медицинская система, которую можно разбирать по слоям</h1>
+            <p>Пациенты, приёмы, заключения и настраиваемые модели документов уже связаны через Doctrine ORM.</p>
+        </div>
+        <div class="hero-actions">
+            <a class="button button-primary" href="{{ path('app_patient_new') }}">Добавить пациента</a>
+            <a class="button" href="{{ path('app_consultation_new') }}">Создать приём</a>
+        </div>
+    </section>
+
+    <section class="stats-grid">
+        <article class="stat-card"><strong>{{ patient_count }}</strong><span>пациентов</span></article>
+        <article class="stat-card"><strong>{{ consultation_count }}</strong><span>приёмов</span></article>
+        <article class="stat-card"><strong>{{ model_count }}</strong><span>моделей приёма</span></article>
+    </section>
+
+    <section class="panel">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">MOTCONSU</p>
+                <h2>Последние приёмы</h2>
+            </div>
+            <a href="{{ path('app_consultation_index') }}">Все приёмы →</a>
+        </div>
+        {% if recent_consultations is empty %}
+            <div class="empty-state">
+                <h3>Пока нет приёмов</h3>
+                <p>Сначала добавьте пациента и хотя бы одну модель приёма.</p>
+            </div>
+        {% else %}
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Дата</th><th>Пациент</th><th>Модель</th><th>Статус</th><th></th></tr></thead>
+                    <tbody>
+                    {% for consultation in recent_consultations %}
+                        <tr>
+                            <td>{{ consultation.consultationDate|date('d.m.Y H:i') }}</td>
+                            <td>{{ consultation.patient.fullName }}</td>
+                            <td>{{ consultation.careModel.name }}</td>
+                            <td><span class="badge badge-{{ consultation.status.value }}">{{ consultation.status.label }}</span></td>
+                            <td><a href="{{ path('app_consultation_show', {id: consultation.id}) }}">Открыть</a></td>
+                        </tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% endif %}
+    </section>
+{% endblock %}

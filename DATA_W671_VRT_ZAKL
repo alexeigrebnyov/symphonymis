@@ -1,0 +1,431 @@
+create table DATA_W671_VRT_ZAKL
+(
+    DATA_W671_VRT_ZAKL_ID     int      not null
+        constraint PK_DATA_W671_VRT_ZAKL
+            primary key
+                with (fillfactor = 80),
+    PATIENTS_ID               int      not null,
+    DATE_CONSULTATION         datetime not null,
+    MOTCONSU_ID               int      not null,
+    DIAGNOZ_OSNOVNOY          int,
+    OTSUTSTVIE_POLOVOGO_PARTN bit,
+    TRUBNO_PERITONEAL_NOE_97_ bit,
+    IMMUNOLOGICHESKOE         bit,
+    OBUSLOVLENNOE_ENDOMETRIOZ bit,
+    ENDOKRINNOE_97_0_         bit,
+    MUZHSKOY_FAKTOR_46_       bit,
+    IDIOPATICHESKOE_97_9_     bit,
+    DIAGNOZ_SOPUTSTVUYUSCHIY  text,
+    PLAN_DOOBSLEDOVANIYA_PRED text,
+    POVTORNAYA_KONSUL_TACIYA_ text,
+    REKOMENDOVAN_METOD_LECHEN int,
+    SPERMY_MUZHA              bit,
+    SPERMY_DONORA             bit,
+    DONORSKIH_OOCITOV         bit,
+    DONORSKIH_EMBRIONOV       bit,
+    PGD                       bit,
+    SURROGATNAYA_MAMA         bit,
+    EKO                       bit,
+    IKSI                      bit,
+    VMI                       bit,
+    SO_EST_ZACHATIE           bit,
+    BIOPSII_YAICHKA           bit,
+    KRN_CREATE_DATE           datetime,
+    KRN_CREATE_USER_ID        int,
+    KRN_MODIFY_DATE           datetime,
+    KRN_MODIFY_USER_ID        int,
+    KRN_CREATE_DATABASE_ID    int,
+    KRN_MODIFY_DATABASE_ID    int,
+    KRN_GUID                  varchar(36),
+    NA_MOMENT_OSMOTRA_PROTIVO bit,
+    NA_MOMENT_OSMOTRA_PROTIV1 bit,
+    DONOROM_OOCITOV_BYT_NE_MO bit,
+    SURROGATNOY_MAMOY_BYT_NE_ bit,
+    SOGLASIE_NA_DO            bit,
+    PROTIVOPOKAZANIY_GINEKOLO bit,
+    PERENOS_V_ESTESTVENNOM_CI bit,
+    PERENOS_STIMULIROVANNOM_C bit,
+    ISTORIYA_NASTOYASCHEGO_ZA text,
+    EMK_GEN_OTCA              int,
+    FIO_GEN_OTCA              varchar(199),
+    OTSUTSTVIEM_OVULYACII_N97 bit,
+    MATOCHNOGO_PROISHOZHDENIY bit,
+    MUZHSKOY_FAKTOR_N97_4_    bit,
+    DRUGIE_FORMY_N97_8_       bit,
+    DATA_MEDSESTRY            datetime,
+    DIAGNOZ_OSNOVNOY_GIN      int,
+    BRYUSHNAYA_O00_0_         bit,
+    VNEMATOCHNAYA_O00_9_      bit,
+    MNOGOPLODNAYA_O30_0_      bit,
+    ODNOPLODNAYA              bit,
+    UGROZA_PRERYVANIYA        bit,
+    ENDOMETRIOZ_N80_9_        bit,
+    VLAGALISCHA_N80_4_        bit,
+    MATKI_N80_0_              bit,
+    YAICHNIKA_N80_1_          bit,
+    KANDIDOZ_B37_9            bit,
+    MIOMA_M8895_0_            bit,
+    MATKI_D25_9_              bit,
+    PRI_BEREMENNOSTI_ILI_RODA bit,
+    POLIOMIOZIT_M33_2_        bit,
+    POLIP_Y_                  bit,
+    MATKI_N84_0_              bit,
+    SHEYKI_MATKI_N84_1_       bit,
+    ENDOMETRIYA_N84_0_        bit,
+    KISTA                     bit,
+    DERMOIDNAYA_D27_          bit,
+    ZHELTOGO_TELA_N83_1_      bit,
+    SEROZNAYA_N83_2_          bit,
+    FOLLIKULYARNAYA_N83_0_    bit,
+    HLAMIDIOZ_A74_9_          bit,
+    VAGINIT_N76_0_            bit,
+    AMENOREYA_BDU_N91_2_      bit,
+    PERVICHNAYA_N91_0_        bit,
+    VTORICHNAYA_N91_1_        bit,
+    SINDROM_POLIKISTOZA_YAICH bit,
+    OBSCHIY_MEDICINSKIY_OSMOT bit,
+    NARUSHENIE_MENOPAUZY_I_DR bit,
+    MENOPAUZA_I_KLIMAKC_N95_1 bit,
+    DIAGNOZ_                  text,
+    EKSPERT                   text,
+    SOGLASIE_NA_PGT           int,
+    OSTRYY_CISTIT_N30_0_      bit,
+    HRONICHESKIY_CISTIT_N30_2 bit,
+    URETRIT_N34_1_            bit,
+    GIPERPLAZIYA_PREDSTATEL_N bit,
+    BESPLODIE_N46_            bit,
+    OSTRYY_PROSTATIT_N41_0_   bit,
+    HRONICHESKIY_PROSTATIT_N4 bit,
+    ORHOEPIDIDIMIT_N45_9_     bit,
+    KAMNI_POCHKI_N20_0_       bit,
+    KAMNI_MOCHETOCHNIKA_N20_1 bit,
+    DIAGNOZ_UROLOG            text,
+    DIAGNOZ_UROLOG_DOP        text,
+    OBSLEDOVANIE_ZOO_         bit,
+    GIPOTIREOZ_PERVICHNYY_SUB bit,
+    AUTOIMMUNNYY_TIREOIDIT_E0 bit,
+    EKZOGENNO_KONSTITUCIONAL_ bit,
+    GESTACIONNYY_SAHARNYY_DIA bit,
+    SAHARNYY_DIABET_2_TIPA_E1 bit,
+    TIREOTOKSIKOZ_SREDNEY_STE bit,
+    NTG_R74_                  bit,
+    TRANZITORNYY_GIPOTIREOZ_B bit,
+    POSTMENOPAUZAL_NYY_OSTEOP bit,
+    VDKN_E27_4_               bit,
+    DIAGNOZ_ENDOKRINOLOG      text,
+    STRATEGICHESKIE_ANALIZY   int,
+    STRATEGICHESKIE_ANALIZY_N text,
+    DIAGNOZ_OSNOVNOY_LN       varchar(99),
+    SUT_ZVONKA                text,
+    OTKAZ_OT_INSULINA         int,
+    OTKAZ_OT_INSULINA_RASPECH bit,
+    TEKUSCHEE_OBSLEDOVANIE_SO bit,
+    OBSLEDOVANIE_V_PERIOD_BYS bit,
+    OBSLEDOVANIE_S_CEL_YU_OCE bit,
+    ZHELEZODEFICITNAYA_ANEMIY bit,
+    OSTRYY_NAZOFARINGIT_NASMO bit,
+    OSTRYY_FARINGIT_NEUTOCHNE bit,
+    OSTRYY_TONZILLIT_NEUTOCHN bit,
+    OSTRAYA_INFEKCIYA_VERHNIH bit,
+    GIPERTROFIYA_MINDALIN     bit,
+    HRONICHESKIY_TONZILLIT    bit,
+    ATOPICHESKIY_DERMATIT_NEU bit,
+    NARUSHENIE_OSANKI_SKOLIOZ bit,
+    PLOSKOSTOPIE_M21_4        bit,
+    DEFORMACIYA_GRUDNOY_KLETK bit,
+    BOLEZN_SHLYATTERA_M92_5   bit,
+    BOLEZN_SHINCA_M93_8       bit,
+    EKZOSTOZNAYA_BOLEZN_D16_0 bit,
+    DISPLAZIYA_TBS_Q65_5_Q65_ bit,
+    POVREZHDENIE_MENISKA_M23_ bit,
+    DVUSTORONNIY_OSTRYY_GNOYN bit,
+    VAZOMOTORNYY_RINIT_J30_0_ bit,
+    OSTRYY_DIFFUZNYY_NARUZHNY bit,
+    DVUSTORONNIY_OSTRYY_KATAR bit,
+    DVUSTORONNIY_OSTRYY_GNOY1 bit,
+    DVUSTORONNIY_OSTRYY_EKSSU bit,
+    OBRABOTANO                bit,
+    OBRABOTALA_MEDSESTRA      int,
+    EKO_IKSI                  bit,
+    DIAGNOZ_TRAVMATOLOG_ORTOP text,
+    VAKCINACIYA               bit,
+    VYZHIDATEL_NAYA_TAKTIKA   bit,
+    BOL_NICHNYY_LIST          int,
+    F_N97_0_OTSUTSTVIEM_OVULY bit,
+    F_N97_1_TRUBNO_PERITONEAL bit,
+    F_N97_2_MATOCHNOGO_PROISH bit,
+    F_N97_4_MUZHSKOY_FAKTOR_D bit,
+    F_N97_8_DRUGIE_FORMY_DOP  bit,
+    VAKCINACIYA1              bit,
+    DIAGNOZY_BEREMENNOST_     int,
+    MNOGOPLODNAYA_1           int,
+    MNOGOPLODNAYA_2           int,
+    KOLICHESTVO_PLODOV        int,
+    BEREMENNOST_              numeric(20, 6),
+    TROMBOPROFILAKTIKA        text,
+    EKSTRENNAYA               bit,
+    PLANOVAYA                 bit
+)
+go
+
+create unique index idxMotconsu_ID
+    on DATA_W671_VRT_ZAKL (MOTCONSU_ID)
+    with (fillfactor = 80)
+go
+
+create index idxPatients_ID_Date_Cons
+    on DATA_W671_VRT_ZAKL (PATIENTS_ID, DATE_CONSULTATION)
+    with (fillfactor = 80)
+go
+
+create index idxSYS_AUTOGENERATED_KRN_CREATE_DATABASE_ID
+    on DATA_W671_VRT_ZAKL (KRN_CREATE_DATABASE_ID)
+    with (fillfactor = 80)
+go
+
+create unique index idxSYS_AUTOGENERATED_KRN_GUID
+    on DATA_W671_VRT_ZAKL (KRN_GUID)
+    with (fillfactor = 80)
+go
+
+CREATE trigger tD_DATA_W671_VRT_ZAKL on DATA_W671_VRT_ZAKL for DELETE as
+begin
+declare  @ERRNO   int,
+         @NUMROWS int,
+         @ERRMSG  varchar(255),
+         @ERRCHILD  varchar(255),
+         @ERRPARENT  varchar(255)
+set @NUMROWS = @@ROWCOUNT
+if @NUMROWS = 0 or dbo.TriggersEnabled() = 0
+  return
+Declare @EXTERNAL_USER_ID int
+select @EXTERNAL_USER_ID = USER_ID From KRN_SYS_SESSIONS with (nolock)
+where SESSION_ID = @@SPID
+insert KRN_SYS_DELETE_TRACE(TABLE_NAME, REC_ID, KRN_GUID, EXTERNAL_USER_ID, KRN_CREATE_DATABASE_ID)
+select 'DATA_W671_VRT_ZAKL', DATA_W671_VRT_ZAKL_ID, KRN_GUID, @EXTERNAL_USER_ID, KRN_CREATE_DATABASE_ID
+from deleted
+
+insert into KRN_SYS_TRACE(TABLE_NAME,REC_ID,ACTION, KRN_GUID, EXTERNAL_USER_ID)
+select 'DATA_W671_VRT_ZAKL', DATA_W671_VRT_ZAKL_ID, 'D', KRN_GUID, 
+  (select top 1 USER_ID from KRN_SYS_SESSIONS with (nolock) where SESSION_ID = @@SPID)
+from deleted
+
+return
+
+usererror:
+  raiserror (100000, 16, 1, @ERRMSG)
+  rollback transaction
+  return
+
+error:
+  raiserror (@ERRNO, 16, 1, @ERRPARENT, @ERRCHILD)
+  rollback transaction
+end
+go
+
+CREATE trigger tI_DATA_W671_VRT_ZAKL on DATA_W671_VRT_ZAKL for INSERT as
+begin
+declare  @NUMROWS int,
+         @NULLCNT int,
+         @VALIDCNT int,
+         @ERRNO   int,
+         @ERRMSG  varchar(255),
+         @ERRCHILD  varchar(255),
+         @ERRPARENT  varchar(255)
+set @NUMROWS = @@ROWCOUNT
+if @NUMROWS = 0 or dbo.TriggersEnabled() = 0
+  return
+select @NULLCNT = 0
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.OBRABOTALA_MEDSESTRA
+  where (I.OBRABOTALA_MEDSESTRA is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'DATA_W671_VRT_ZAKL', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  inner join MOTCONSU Z with (nolock)
+    on Z.MOTCONSU_ID = I.MOTCONSU_ID
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'DATA_W671_VRT_ZAKL', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join PATIENTS Z with (nolock)
+    on Z.PATIENTS_ID = I.EMK_GEN_OTCA
+  where (I.EMK_GEN_OTCA is null) or Z.PATIENTS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'DATA_W671_VRT_ZAKL', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  inner join PATIENTS Z with (nolock)
+    on Z.PATIENTS_ID = I.PATIENTS_ID
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'DATA_W671_VRT_ZAKL', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join RM_DATABASES Z with (nolock)
+    on Z.RM_DATABASES_ID = I.KRN_CREATE_DATABASE_ID
+  where (I.KRN_CREATE_DATABASE_ID is null) or Z.RM_DATABASES_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'DATA_W671_VRT_ZAKL', @ERRPARENT = 'RM_DATABASES'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join RM_DATABASES Z with (nolock)
+    on Z.RM_DATABASES_ID = I.KRN_MODIFY_DATABASE_ID
+  where (I.KRN_MODIFY_DATABASE_ID is null) or Z.RM_DATABASES_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'DATA_W671_VRT_ZAKL', @ERRPARENT = 'RM_DATABASES'
+  goto error
+end
+
+Declare
+  @DBKERNEL_USER_ID int,
+  @DBKERNEL_HOST_DATABASE_ID int,
+  @DBKERNEL_SERVER_DATE DateTime
+
+update t set KRN_GUID = convert(varchar(36), dbo.pmt_guid())
+from DATA_W671_VRT_ZAKL t, inserted i
+where t.DATA_W671_VRT_ZAKL_ID = i.DATA_W671_VRT_ZAKL_ID
+  and IsNull(i.KRN_GUID, '') = ''
+
+set @DBKERNEL_USER_ID = (select USER_ID From KRN_SYS_SESSIONS with (nolock) where SESSION_ID = @@SPID)
+set @DBKERNEL_HOST_DATABASE_ID = (select top 1 RM_DATABASES_ID from RM_DATABASES where IS_LOCAL = 1)
+set @DBKERNEL_SERVER_DATE = GetDate()
+set @DBKERNEL_SERVER_DATE = DateAdd(ms, -DatePart(ms, @DBKERNEL_SERVER_DATE), @DBKERNEL_SERVER_DATE)
+
+update t set
+  KRN_CREATE_DATE = @DBKERNEL_SERVER_DATE,
+  KRN_CREATE_USER_ID = @DBKERNEL_USER_ID,
+  KRN_CREATE_DATABASE_ID = @DBKERNEL_HOST_DATABASE_ID
+from DATA_W671_VRT_ZAKL t, inserted i
+where t.DATA_W671_VRT_ZAKL_ID = i.DATA_W671_VRT_ZAKL_ID
+
+return
+
+usererror:
+  raiserror (100000, 16, 1, @ERRMSG)
+  rollback transaction
+  return
+
+error:
+  raiserror (@ERRNO, 16, 1, @ERRCHILD, @ERRPARENT)
+  rollback transaction
+end
+go
+
+CREATE trigger tU_DATA_W671_VRT_ZAKL on DATA_W671_VRT_ZAKL for UPDATE as
+begin
+declare  @ERRNO   int,
+         @NUMROWS int,
+         @ERRMSG  varchar(255)
+set @NUMROWS = @@ROWCOUNT
+if @NUMROWS = 0 or dbo.TriggersEnabled() = 0
+  return
+if TRIGGER_NESTLEVEL(OBJECT_ID('tU_DATA_W671_VRT_ZAKL')) > 1
+  return
+
+Declare
+  @DBKERNEL_USER_ID int,
+  @DBKERNEL_HOST_DATABASE_ID int,
+  @DBKERNEL_SERVER_DATE DateTime
+
+set @DBKERNEL_USER_ID = (select USER_ID From KRN_SYS_SESSIONS with (nolock) where SESSION_ID = @@SPID)
+set @DBKERNEL_HOST_DATABASE_ID = (select top 1 RM_DATABASES_ID from RM_DATABASES where IS_LOCAL = 1)
+set @DBKERNEL_SERVER_DATE = GetDate()
+set @DBKERNEL_SERVER_DATE = DateAdd(ms, -DatePart(ms, @DBKERNEL_SERVER_DATE), @DBKERNEL_SERVER_DATE)
+
+update t set
+  KRN_CREATE_DATE = coalesce(d.KRN_CREATE_DATE, i.KRN_CREATE_DATE),
+  KRN_CREATE_USER_ID = coalesce(d.KRN_CREATE_USER_ID, i.KRN_CREATE_USER_ID),
+  KRN_CREATE_DATABASE_ID = coalesce(d.KRN_CREATE_DATABASE_ID, i.KRN_CREATE_DATABASE_ID),
+  KRN_GUID = coalesce(d.KRN_GUID, i.KRN_GUID),
+  KRN_MODIFY_DATE = @DBKERNEL_SERVER_DATE,
+  KRN_MODIFY_USER_ID = @DBKERNEL_USER_ID,
+  KRN_MODIFY_DATABASE_ID = @DBKERNEL_HOST_DATABASE_ID
+from DATA_W671_VRT_ZAKL t, inserted i, deleted d
+where t.DATA_W671_VRT_ZAKL_ID = i.DATA_W671_VRT_ZAKL_ID
+  and i.DATA_W671_VRT_ZAKL_ID = d.DATA_W671_VRT_ZAKL_ID
+
+insert into KRN_SYS_TRACE(TABLE_NAME, REC_ID, ACTION, KRN_GUID, EXTERNAL_USER_ID)
+select 'DATA_W671_VRT_ZAKL', DATA_W671_VRT_ZAKL_ID, 'U', KRN_GUID,
+  (select top 1 USER_ID from KRN_SYS_SESSIONS with (nolock) where SESSION_ID = @@SPID)
+from deleted
+
+return
+
+usererror:
+  raiserror (100000, 16, 1, @ERRMSG)
+  rollback transaction
+  return
+
+error:
+  raiserror (@ERRNO, 16, 1, @ERRMSG)
+  rollback transaction
+end
+go
+
+deny alter, control, delete, insert, references, select, take ownership, update, view change tracking, view definition on DATA_W671_VRT_ZAKL to MEDBOT
+go
+
+grant control, references, select, view change tracking, view definition on DATA_W671_VRT_ZAKL to NALOG
+go
+
+deny alter, delete, insert, take ownership, update on DATA_W671_VRT_ZAKL to NALOG
+go
+
+grant alter, control, references, select, view change tracking, view definition on DATA_W671_VRT_ZAKL to [NNPLUS\EGISZ]
+go
+
+deny delete, insert, take ownership, update on DATA_W671_VRT_ZAKL to [NNPLUS\EGISZ]
+go
+
+deny alter, control, delete, insert, references, select, take ownership, update, view change tracking, view definition on DATA_W671_VRT_ZAKL to [NNPLUS\Satori_mob]
+go
+
+deny alter, control, delete, insert, references, select, take ownership, update, view change tracking, view definition on DATA_W671_VRT_ZAKL to PIX
+go
+
+deny alter, control, delete, insert, references, select, take ownership, update, view change tracking, view definition on DATA_W671_VRT_ZAKL to PIXBOT
+go
+
+deny alter, control, delete, insert, references, select, take ownership, update, view change tracking, view definition on DATA_W671_VRT_ZAKL to SITE
+go
+
+deny alter, control, delete, insert, references, select, take ownership, update, view change tracking, view definition on DATA_W671_VRT_ZAKL to cryocyte
+go
+
+deny alter, control, delete, insert, references, select, take ownership, update, view change tracking, view definition on DATA_W671_VRT_ZAKL to dbuser
+go
+
+grant alter, control, references, select, view change tracking, view definition on DATA_W671_VRT_ZAKL to egisz
+go
+
+deny delete, insert, take ownership, update on DATA_W671_VRT_ZAKL to egisz
+go
+
+grant control, select, view change tracking, view definition on DATA_W671_VRT_ZAKL to igs
+go
+
+deny alter, delete, insert, references, take ownership, update on DATA_W671_VRT_ZAKL to igs
+go
+
+grant alter, delete, insert, select, update on DATA_W671_VRT_ZAKL to [public]
+go
+
+

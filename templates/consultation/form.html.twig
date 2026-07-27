@@ -1,0 +1,24 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ title }} · Symphony Study{% endblock %}
+
+{% block body %}
+    <div class="page-heading"><div><p class="eyebrow">MOTCONSU</p><h1>{{ title }}</h1></div></div>
+    <section class="panel form-panel">
+        {{ form_start(form) }}
+            <div class="form-grid">
+                {{ form_row(form.patient) }}
+                {{ form_row(form.careModel) }}
+                {{ form_row(form.consultationDate) }}
+                {{ form_row(form.status) }}
+            </div>
+            {{ form_row(form.reason) }}
+            {{ form_row(form.history) }}
+            {{ form_row(form.examination) }}
+            <div class="form-actions">
+                <button class="button button-primary" type="submit">Сохранить</button>
+                <a class="button button-ghost" href="{{ consultation.id ? path('app_consultation_show', {id: consultation.id}) : path('app_consultation_index') }}">Отмена</a>
+            </div>
+        {{ form_end(form) }}
+    </section>
+{% endblock %}

@@ -1,0 +1,3912 @@
+create table MOTCONSU
+(
+    MOTCONSU_ID               int not null
+        constraint PK_MOTCONSU
+            primary key
+                with (fillfactor = 80),
+    PATIENTS_ID               int,
+    EV_DATE_CLOSE             datetime,
+    MODIFY_DATE_TIME          datetime,
+    MEDECINS_MODIFY_ID        int,
+    PLANNING_ID               int,
+    FM_BILL_ID                int,
+    DATA_TRANSFERS_ID         int,
+    HO_RESERV_ID              int,
+    REC_STATUS                varchar,
+    MODELS_ID                 int,
+    DATE_CONSULTATION         datetime,
+    FM_DEP_ID                 int,
+    CREATE_DATE_TIME          datetime,
+    MEDECINS_CREATE_ID        int,
+    REC_NAME                  varchar(100),
+    EV_NAME                   varchar(100),
+    EV_GOSP                   bit,
+    MOTCONSU_EV_ID            int,
+    EV_CLOSE                  bit,
+    MOTIF_DE_CONSULTATION     text,
+    MOTCONSU_EVENT_TYPES_ID   int,
+    APPROVED_DATE_TIME        datetime,
+    MEDECINS_APPROVED_ID      int,
+    MEDDEP_ID                 int,
+    PUBLISHED                 bit,
+    CHANGED                   bit,
+    CANCEL_DATE_TIME          datetime,
+    MEDECINS_CANCEL_ID        int,
+    MEROPRIQTIE               int,
+    MESTO_PRIEMA              bit,
+    VID_PRIEMA                int,
+    LEHAHIJ_VRAH              int,
+    DATA_NAZNAHENIQ           datetime,
+    SLUHAJ_OBRAHENIQ_ZAKONHEN bit,
+    GOSPITALIZIROVAN          bit,
+    ZAPIS_ZAKR_VAYHAQ_SOB_TIE bit,
+    POVTORN_J_PRIEM           bit,
+    ISTORIQ_ZABOLEVANIQ       text,
+    OBHIJ_OSMOTR              text,
+    SANACIQ                   varchar(99),
+    OBHIJ_ANAMNEZ             text,
+    EPIDANAMNEZ               text,
+    RASHIRENN_J_ST_PRAESENS   bit,
+    BOL_NIHN_J_LIST           bit,
+    SPRAVKA_UCHASCHEGOSYA     bit,
+    MSEK                      bit,
+    DISPANSERN_J_UHET         bit,
+    SPRAVKA_NA_SAN            bit,
+    SPRAVKA_NA_AMBULATORNO_KU bit,
+    SANATORNO_KURORTNAQ_SPRAV bit,
+    FORMA_089_U_KV            bit,
+    F_ORMA_090_U              bit,
+    FORMA_058                 bit,
+    FORMA_030_1_U_02          bit,
+    ENDOSKOPIQ_METOD          bit,
+    BIOPSIQ_FEGDS             bit,
+    BIOPSIQ_ZNDOSKOPIQ        bit,
+    BIOPSIQ_BRONHOSKOPIQ      bit,
+    BIOPSIQ_GINEKOLOG         bit,
+    BIOPSIQ_IRURG             bit,
+    LICO_PODVERGNUVHEESQ_RADI bit,
+    SOVMESTN_J_OSMOTR         bit,
+    KONSILIUM                 bit,
+    FORMA_045_U               bit,
+    DATA_ZAKR_TIQ_SLUHAQ_OBRA datetime,
+    STANDART                  int,
+    LPU                       int,
+    DATA                      datetime,
+    OBLAST_ISSLEDOVANIQ       varchar(99),
+    VOZNIKLI_OSLOZHNENIYA     bit,
+    F_EKST                    text,
+    EKSPERTNYY_ANAMNEZ_O_TRUD bit,
+    FORMA_086_U               bit,
+    POLYA_DLYA_SKRIPTA        numeric(20, 6),
+    VRT_EMBRIOLOG             int,
+    ALLERGO_STATUS            text,
+    COMPLETED_DATE            datetime,
+    PRINT_SETUP               varchar(99),
+    MOTCONSU_HOSP_REFUSE      bit,
+    PATIENT_ALERTES           text,
+    MEDECINS_ID               int,
+    NUM_MEDECINTR             int,
+    KRN_CREATE_DATE           datetime,
+    KRN_CREATE_USER_ID        int,
+    KRN_MODIFY_DATE           datetime,
+    KRN_MODIFY_USER_ID        int,
+    KRN_CREATE_DATABASE_ID    int,
+    KRN_MODIFY_DATABASE_ID    int,
+    KRN_GUID                  varchar(36),
+    CONS_DURATION             int,
+    CONS_STATUS               varchar,
+    PROTOCOL_STATUS           int,
+    FORMA_030_6TD             bit,
+    FORM_315U                 bit,
+    NOMER_AMBULATORNOY_KARTY_ int,
+    GIDROSONOGRAFIYA          bit,
+    BIOPSIYA_ENDOMETRIYA      bit,
+    VRT_NAZVANIE_SHABLONA     varchar(99),
+    VRT_ZAKRYT_SLUCHAY        bit,
+    OTKAZ_OT_BOL_NICHNOGO     bit,
+    POVOD_OBRASCHENIYA        text,
+    KRIOSPERMA_PEREDANA_V_KAZ bit,
+    VYDAN_LN                  numeric(20, 6),
+    TIPOVAYA_ROL_SOTRUDNIKA   varchar(5),
+    SOZDAL                    int,
+    NORMA                     int,
+    PRIMECHANIE               text,
+    SOZDANA_LN_IZ_ZAPISI      numeric(20, 6),
+    VID_OTSROCHKI             int,
+    SKRIPT_PRILOZHENIE_VICH   bit,
+    PROTOKOL_VK               bit,
+    SKRIPT_LN                 numeric(20, 6),
+    VYDAN_BOL_NICHNYY         varchar(19),
+    NAPRAVLENIYA_NA_GOSPITALI text,
+    RECEPT                    bit,
+    DOOBSLEDOVANIE            bit,
+    SKRIPT_LN_1               bit,
+    NORMA_                    numeric(20, 6),
+    PROCEDURY_ODNOGO_DNYA     bit,
+    SOZDANA_VK_IZ_ZAPISI      numeric(20, 6),
+    RISKI_PO_BEREMENNOSTI     bit,
+    DEN_CIKLA                 numeric(20, 6),
+    VRACH_NAPRAVIVSHIY        int,
+    DATA_KONTROLYA            datetime,
+    NAPRAVLENIE_V_MRT_I_MSKT  bit,
+    ANALIZ_NE_VYPOLNEN        bit,
+    VOZVRAT_ANALIZ_NE_VYPOLNE bit,
+    NAPRAVLYAETSYA_NA_OPERACI bit,
+    NAPRAVLENIE_NA_SPERMOGRAM bit,
+    CIKL_ZAKRYT               varchar(4),
+    POL_MUZHSKOY_             bit,
+    OPLATA                    numeric(20, 6),
+    SHTRIHKOD                 varchar(99),
+    POVTORNYY_SIFILIS_IFA     bit,
+    KONTRAGENT_ID             int,
+    OTDELENIE_AVANS           int,
+    VID_AVANSA                int,
+    SKRIPT_GISTOLOGIYA        bit,
+    BYL_AVANS                 bit,
+    K_SPECIALISTU_KN          bit,
+    SPECIALISTY_KN            int,
+    K_SPECIALISTU_KN_2        bit,
+    SPECIALISTY_KN_2          int,
+    UZI_TRUZI                 bit,
+    UZI_MOSHONKI              bit,
+    UZI_POCHEK                bit,
+    UZI_MOCHEVOGO_PUZYRYA     bit,
+    SMS_PERVICHNI_PRIEM       bit,
+    SMS_PO_LABORATORII        bit,
+    FOMS                      bit,
+    FOMS_SKRIPT               bit,
+    AVANSOVYY_PLATEZH         int,
+    EKO_IKSI_VSE_VKLYUCHENO   bit,
+    DOGOVOR_NA_AVANS_SOZDAN   bit,
+    DOGOVOR_NA_AVANS_POVTORNO bit,
+    VOZVRAT_KOMFORTNYY_PLATEZ varchar(99),
+    VIDY_RASSROCHEK_PO_PLASTI int,
+    VYBOR_OTDELENIYA_PO_RASSR int,
+    SKRIPT_STACIONAR_FOMS     bit,
+    POLE_DLYA_SKRIPTA_1       numeric(20, 6),
+    VID_OPERACII              varchar(99),
+    ZAPIS_BEREMENNOY_V_RASPIS bit,
+    ZAPIS_V_RASPISANIE_GENETI bit,
+    VOZVRAT_PO_EKO_IZ_PREDSTA numeric(20, 6),
+    ROLIKI_PO_GSD_OTPRAVLENY_ bit,
+    PROCEDURA                 int,
+    ZAPIS_V_RASPISANIE_POSLE_ bit,
+    SKRIPT_GENETICH_ISSLED    bit,
+    KARIOTIP_WHATSAPP_OTPRAVL bit,
+    VOZVRAT_PO_USLUGAM_KATEGO int,
+    ZAPIS_K_GINEKOLOGU_POSLE_ bit,
+    GODOVOE_OBSLUZHIVANIE     varchar(49),
+    GODOVOE_OBSLUZHIVANIE_VYB int,
+    VOZVRAT_PO_USLUGAM        bit,
+    MEDOSMOTR_1_MESYAC        bit,
+    MEDOSMOTR_3_6_MESYACEV    bit,
+    MEDOSMOTR_12_MESYACEV     bit,
+    MEDOSMOTR_SADIK           bit,
+    MEDOSMOTR_SHKOLA          bit,
+    OTPARAVLEN_V_7GB          bit,
+    FIL_TR_MEDSESTRA          bit,
+    ANALIZ_OTPRAVLEN_PEDIA_RU bit,
+    FIL_TR_PROCEDURNAYA_MEDSE bit,
+    FIL_TR_PROCEDURNAYA_MEDS1 bit,
+    ZAPISAN_K_ASSISTENTU_POLE bit,
+    ZAPISAN_K_ASSISTENTU_NIZK bit,
+    MS_PEDIATRIYA_POKAZAT_ANA bit,
+    MS_GINEKOLOGII_POSLE_BIOH bit,
+    NAPRAVLENIE_MRT_BARSMED   bit,
+    PRINTED                   bit,
+    KROV_SKRINING_ZAPISAN_K_M bit,
+    KARIOTIP_RAZUMED_OTPRAVLE bit,
+    FIL_TR_PEDIATRIYA         bit,
+    VTOROY_LABORANT           int,
+    NE_UCHITYVAT_             bit,
+    SOOBSCHENIE_POSLE_OPERACI bit,
+    SAPOD                     bit,
+    SCHETCHIK057              numeric(20, 6),
+    OTPARAVLEN_V_7GB_PDF      bit,
+    AV_TRIM_1                 int,
+    AV_TRIM_2                 int,
+    FV_TRIM_3                 int,
+    KOMLPEKS_PREDYDUSCHIY     numeric(20, 6),
+    NACHALO_KOMPLEKSA         numeric(20, 6),
+    POSLEDNYAYA_ZAPIS_KOMPLEK numeric(20, 6),
+    FOMS_IGSZ                 bit,
+    MotconsuIdGUID            unknown
+)
+go
+
+create index idxSYS_AUTOGENERATED_KRN_CREATE_DATABASE_ID
+    on MOTCONSU (KRN_CREATE_DATABASE_ID)
+go
+
+create index idxCREATE_DATE_TIME
+    on MOTCONSU (CREATE_DATE_TIME)
+    with (fillfactor = 80)
+go
+
+create index idxDATA_TRANSFERS
+    on MOTCONSU (DATA_TRANSFERS_ID)
+go
+
+create index idxDateCons
+    on MOTCONSU (DATE_CONSULTATION)
+    with (fillfactor = 80)
+go
+
+create index idxDEP_ID
+    on MOTCONSU (FM_DEP_ID)
+    with (fillfactor = 80)
+go
+
+create index idxFM_BILL_ID
+    on MOTCONSU (FM_BILL_ID)
+go
+
+create index idxMEDDEP
+    on MOTCONSU (MEDDEP_ID)
+    with (fillfactor = 80)
+go
+
+create index idxMEDECINS_CANCEL_ID
+    on MOTCONSU (MEDECINS_CANCEL_ID)
+go
+
+create index idxMEDECINS_CREATE
+    on MOTCONSU (MEDECINS_CREATE_ID)
+    with (fillfactor = 80)
+go
+
+create index idxMEDECINS_ID
+    on MOTCONSU (MEDECINS_ID)
+    with (fillfactor = 80)
+go
+
+create index idxMotconsu_Ev_ID
+    on MOTCONSU (MOTCONSU_EV_ID)
+    with (fillfactor = 80)
+go
+
+create index idxPatients_ID
+    on MOTCONSU (PATIENTS_ID, REC_STATUS)
+    with (fillfactor = 80)
+go
+
+create index idxPLANNING_ID
+    on MOTCONSU (PLANNING_ID)
+    with (fillfactor = 80)
+go
+
+create index IdxPlanningID
+    on MOTCONSU (PLANNING_ID)
+    with (fillfactor = 80)
+go
+
+create unique index idxSYS_AUTOGENERATED_KRN_GUID
+    on MOTCONSU (KRN_GUID)
+    with (fillfactor = 80)
+go
+
+create index idxApprovedDateTime
+    on MOTCONSU (APPROVED_DATE_TIME)
+go
+
+create index idxMODELS_ID
+    on MOTCONSU (MODELS_ID) include (MOTCONSU_ID, PATIENTS_ID, DATE_CONSULTATION, KRN_CREATE_DATE, KRN_CREATE_USER_ID)
+go
+
+create index idxMOTCONSU_MODELS_ID
+    on MOTCONSU (MODELS_ID) include (MOTCONSU_ID, PATIENTS_ID, DATE_CONSULTATION)
+go
+
+create index idxPATIENTS_ID_FM_DEP_ID
+    on MOTCONSU (PATIENTS_ID, FM_DEP_ID) include (MOTCONSU_ID, DATA_TRANSFERS_ID, MODELS_ID, DATE_CONSULTATION,
+                                                  MEDECINS_ID, EKO_IKSI_VSE_VKLYUCHENO, PROCEDURA)
+    with (fillfactor = 80)
+go
+
+create index idxPATIENTS_ID_MOTCONSU_ID_EV_NAME
+    on MOTCONSU (PATIENTS_ID, MOTCONSU_ID, EV_NAME)
+    with (fillfactor = 80)
+go
+
+create index idxSOZDANA_LN_IZ_ZAPISI_DATE_CONSULTATION
+    on MOTCONSU (SOZDANA_LN_IZ_ZAPISI, DATE_CONSULTATION)
+go
+
+create index idxMODELS_ID_INC_MOTCONSU_ID
+    on MOTCONSU (MODELS_ID) include (MOTCONSU_ID, PATIENTS_ID, DATE_CONSULTATION, FM_DEP_ID)
+go
+
+CREATE trigger tD_MOTCONSU on MOTCONSU for DELETE as
+begin
+declare  @ERRNO   int,
+         @NUMROWS int,
+         @ERRMSG  varchar(255),
+         @ERRCHILD  varchar(255),
+         @ERRPARENT  varchar(255)
+set @NUMROWS = @@ROWCOUNT
+if @NUMROWS = 0 or dbo.TriggersEnabled() = 0
+  return
+if exists(
+  select 1 from deleted D
+    inner join FM_BILL Z with (nolock)
+      on Z.FM_BILL_ID = D.FM_BILL_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'FM_BILL', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+--------- Begin of user section -----------
+
+if exists(select d.PLANNING_ID from deleted d join PLANNING p on p.PLANNING_ID = d.PLANNING_ID 
+          where ISNULL(p.PATIENT_ARRIVEE, 0) = 1) 
+begin 
+  update p1 set p1.PATIENT_ARRIVEE = 0
+  from PLANNING p1 join deleted d on p1.PLANNING_ID = d.PLANNING_ID
+end
+
+---------- End of user section ------------
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_SUM_OF_CULTIVATION Z with (nolock)
+      on Z.SSYLKA_NA_ZAPIS_PUNKCII_V = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_SUM_OF_CULTIVATION', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_DISPENS_SURVEY_F12 Z with (nolock)
+      on Z.SSYLKA_NA_ZAPIS_IZ_KOTORO = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_DISPENS_SURVEY_F12', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join CP_PLAN Z with (nolock)
+      on Z.ACTIVATE_MOTCONSU_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'CP_PLAN', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join CP_PLAN Z with (nolock)
+      on Z.MOTCONSU_EV_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'CP_PLAN', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_CULTIVATION_PROT Z with (nolock)
+      on Z.SSYLKA_NA_CIKL = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_CULTIVATION_PROT', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_CULTIVATION_PROT Z with (nolock)
+      on Z.SSYLKA_NA_ZAPIS_PUNKCII_V = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_CULTIVATION_PROT', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_ART_CULTIVATION_PROT Z with (nolock)
+      on Z.ZAPIS_EMK_BT = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_ART_CULTIVATION_PROT', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_INOCUL_EXECUTION Z with (nolock)
+      on Z.SURVEY_MOTCONSU_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_INOCUL_EXECUTION', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_OBJECTIONS_TO_DONATE Z with (nolock)
+      on Z.OSMOTR_PERED_OTVODOM = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_OBJECTIONS_TO_DONATE', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_PERSONAL_INOCUL_CALEND Z with (nolock)
+      on Z.SURVEY_MOTCONSU_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_PERSONAL_INOCUL_CALEND', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_PREGNANCY_COUNT Z with (nolock)
+      on Z.MOTCONSU_POSTANOVKI = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_PREGNANCY_COUNT', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_PROVED_VRT_MOT Z with (nolock)
+      on Z.SSYLKA_NA_SOBYTIE = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_PROVED_VRT_MOT', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_W693_PROVEDENNIE_VRT Z with (nolock)
+      on Z.SSYLKA_NA_SOBYTIE = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_W693_PROVEDENNIE_VRT', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_HOSPITALIZ_ADM_ROOM Z with (nolock)
+      on Z.SSYLKA_NA_LIST_OZHIDANIYA = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_HOSPITALIZ_ADM_ROOM', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DATA_HOSPITALIZ_ADM_ROOM Z with (nolock)
+      on Z.WAITING_FOR_HOSP = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DATA_HOSPITALIZ_ADM_ROOM', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DIR_ANSW Z with (nolock)
+      on Z.MOTCONSU_CANCEL_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DIR_ANSW', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DIR_ANSW Z with (nolock)
+      on Z.MOTCONSU_CREATE_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DIR_ANSW', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join DM_DOC Z with (nolock)
+      on Z.MOTCONSU_EV_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'DM_DOC', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join FM_BILL Z with (nolock)
+      on Z.MOTCONSU_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'FM_BILL', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join FM_BILL Z with (nolock)
+      on Z.MOTCONSU_MAIN_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'FM_BILL', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join HO_RESERV Z with (nolock)
+      on Z.MOTCONSU_CLOSE_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'HO_RESERV', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join HO_RESERV Z with (nolock)
+      on Z.MOTCONSU_CREATE_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'HO_RESERV', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join HO_RESERV Z with (nolock)
+      on Z.MOTCONSU_EV_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'HO_RESERV', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join HO_RESERV Z with (nolock)
+      on Z.MOTCONSU_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'HO_RESERV', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join IMAGES Z with (nolock)
+      on Z.MOTCONSU_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'IMAGES', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join LETTERS Z with (nolock)
+      on Z.MOTCONSU_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'LETTERS', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join FM_BILL Z with (nolock)
+      on Z.MOTCONSU_DIR_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'FM_BILL', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join MOTCONSU_XML_HISTORY Z with (nolock)
+      on Z.MOTCONSU_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'MOTCONSU_XML_HISTORY', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join PATDIREC Z with (nolock)
+      on Z.MOTCONSU_APPROVE_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'PATDIREC', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join PATDIREC Z with (nolock)
+      on Z.MOTCONSU_CANCEL_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'PATDIREC', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join PR_PRESCRIPTIONS Z with (nolock)
+      on Z.MOTCONSU_APPROVE_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'PR_PRESCRIPTIONS', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join PR_PRESCRIPTIONS Z with (nolock)
+      on Z.MOTCONSU_CANCEL_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'PR_PRESCRIPTIONS', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join PR_PRESCRIPTIONS Z with (nolock)
+      on Z.MOTCONSU_CREATE_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'PR_PRESCRIPTIONS', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join PR_PRESCRIPTIONS_PLAN Z with (nolock)
+      on Z.MOTCONSU_CANCEL_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'PR_PRESCRIPTIONS_PLAN', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+if exists(
+  select 1 from deleted D
+    inner join PR_PRESCRIPTIONS_PLAN Z with (nolock)
+      on Z.MOTCONSU_COMPLETE_ID = D.MOTCONSU_ID)
+begin
+  select @ERRNO  = 51002, @ERRCHILD = 'PR_PRESCRIPTIONS_PLAN', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+delete SURGICAL_PROCEDURE
+from deleted, SURGICAL_PROCEDURE
+where deleted.MOTCONSU_ID = SURGICAL_PROCEDURE.MOTCONSU_ID
+
+delete PATDIREC
+from deleted, PATDIREC
+where deleted.MOTCONSU_ID = PATDIREC.MOTCONSU_ID
+
+delete PMT_DATA_PMT_ACUPUNCT_EXAM
+from deleted, PMT_DATA_PMT_ACUPUNCT_EXAM
+where deleted.MOTCONSU_ID = PMT_DATA_PMT_ACUPUNCT_EXAM.MOTCONSU_ID
+
+delete PMT_DATA387
+from deleted, PMT_DATA387
+where deleted.MOTCONSU_ID = PMT_DATA387.MOTCONSU_ID
+
+delete DIR_SERV_ARRANGE
+from deleted, DIR_SERV_ARRANGE
+where deleted.MOTCONSU_ID = DIR_SERV_ARRANGE.MOTCONSU_ARRANGE_ID
+
+delete OPHTHALMOLOGIST_EXAM2
+from deleted, OPHTHALMOLOGIST_EXAM2
+where deleted.MOTCONSU_ID = OPHTHALMOLOGIST_EXAM2.MOTCONSU_ID
+
+delete EVLINK
+from deleted, EVLINK
+where deleted.MOTCONSU_ID = EVLINK.MOTCONSU_EV_ID
+
+delete EVLINK
+from deleted, EVLINK
+where deleted.MOTCONSU_ID = EVLINK.MOTCONSU_ID
+
+delete MOTCONSU_FLDR_RECORDS
+from deleted, MOTCONSU_FLDR_RECORDS
+where deleted.MOTCONSU_ID = MOTCONSU_FLDR_RECORDS.MOTCONSU_LINK_ID
+
+delete MOTCONSU_FLDRS
+from deleted, MOTCONSU_FLDRS
+where deleted.MOTCONSU_ID = MOTCONSU_FLDRS.MOTCONSU_MAIN_ID
+
+delete MOTCONSU_KARTS
+from deleted, MOTCONSU_KARTS
+where deleted.MOTCONSU_ID = MOTCONSU_KARTS.MOTCONSU_ID
+
+delete MOTCONSU_XML
+from deleted, MOTCONSU_XML
+where deleted.MOTCONSU_ID = MOTCONSU_XML.MOTCONSU_ID
+
+delete DATA_HTECH_MED_BOARD_PROT
+from deleted, DATA_HTECH_MED_BOARD_PROT
+where deleted.MOTCONSU_ID = DATA_HTECH_MED_BOARD_PROT.MOTCONSU_ID
+
+delete DATA_IKDC_SCALE
+from deleted, DATA_IKDC_SCALE
+where deleted.MOTCONSU_ID = DATA_IKDC_SCALE.MOTCONSU_ID
+
+delete DATA_IMMUNOGRAM
+from deleted, DATA_IMMUNOGRAM
+where deleted.MOTCONSU_ID = DATA_IMMUNOGRAM.MOTCONSU_ID
+
+delete DATA_IMPORT_IMAGES_UZI
+from deleted, DATA_IMPORT_IMAGES_UZI
+where deleted.MOTCONSU_ID = DATA_IMPORT_IMAGES_UZI.MOTCONSU_ID
+
+delete DATA_W693_PSIHOLOG
+from deleted, DATA_W693_PSIHOLOG
+where deleted.MOTCONSU_ID = DATA_W693_PSIHOLOG.MOTCONSU_ID
+
+delete DATA_W693_PUNKCIYA_MZ
+from deleted, DATA_W693_PUNKCIYA_MZ
+where deleted.MOTCONSU_ID = DATA_W693_PUNKCIYA_MZ.MOTCONSU_ID
+
+delete DATA_W693_RASSECHENIYE_UZD
+from deleted, DATA_W693_RASSECHENIYE_UZD
+where deleted.MOTCONSU_ID = DATA_W693_RASSECHENIYE_UZD.MOTCONSU_ID
+
+delete DATA_W693_RASSROCHKA_INV
+from deleted, DATA_W693_RASSROCHKA_INV
+where deleted.MOTCONSU_ID = DATA_W693_RASSROCHKA_INV.MOTCONSU_ID
+
+delete DATA_W693_RASSROCHKA_PAY
+from deleted, DATA_W693_RASSROCHKA_PAY
+where deleted.MOTCONSU_ID = DATA_W693_RASSROCHKA_PAY.MOTCONSU_ID
+
+delete DATA_W693_RASSROCHKA_PAY_N
+from deleted, DATA_W693_RASSROCHKA_PAY_N
+where deleted.MOTCONSU_ID = DATA_W693_RASSROCHKA_PAY_N.MOTCONSU_ID
+
+delete DATA_W693_REDUK_MAMOPLAS
+from deleted, DATA_W693_REDUK_MAMOPLAS
+where deleted.MOTCONSU_ID = DATA_W693_REDUK_MAMOPLAS.MOTCONSU_ID
+
+delete DATA_W693_REPLACE_DRAINAGE
+from deleted, DATA_W693_REPLACE_DRAINAGE
+where deleted.MOTCONSU_ID = DATA_W693_REPLACE_DRAINAGE.MOTCONSU_ID
+
+delete DATA_W693_RETICULOCYTES
+from deleted, DATA_W693_RETICULOCYTES
+where deleted.MOTCONSU_ID = DATA_W693_RETICULOCYTES.MOTCONSU_ID
+
+delete DATA_W693_REZULT_HGCH
+from deleted, DATA_W693_REZULT_HGCH
+where deleted.MOTCONSU_ID = DATA_W693_REZULT_HGCH.MOTCONSU_ID
+
+delete DATA_W693_RINOCHITOGRAMMA
+from deleted, DATA_W693_RINOCHITOGRAMMA
+where deleted.MOTCONSU_ID = DATA_W693_RINOCHITOGRAMMA.MOTCONSU_ID
+
+delete DATA_W693_RISCI_BEREMENNOST
+from deleted, DATA_W693_RISCI_BEREMENNOST
+where deleted.MOTCONSU_ID = DATA_W693_RISCI_BEREMENNOST.MOTCONSU_ID
+
+delete DATA_W693_RISK_FACTORS_VTEO
+from deleted, DATA_W693_RISK_FACTORS_VTEO
+where deleted.MOTCONSU_ID = DATA_W693_RISK_FACTORS_VTEO.MOTCONSU_ID
+
+delete DATA_W693_RISK_R_SH_M
+from deleted, DATA_W693_RISK_R_SH_M
+where deleted.MOTCONSU_ID = DATA_W693_RISK_R_SH_M.MOTCONSU_ID
+
+delete DATA_W693_SAPOD
+from deleted, DATA_W693_SAPOD
+where deleted.MOTCONSU_ID = DATA_W693_SAPOD.MOTCONSU_ID
+
+delete DATA_W693_SAPOD_PEDIATR
+from deleted, DATA_W693_SAPOD_PEDIATR
+where deleted.MOTCONSU_ID = DATA_W693_SAPOD_PEDIATR.MOTCONSU_ID
+
+delete DATA_W693_SELECT_PROC
+from deleted, DATA_W693_SELECT_PROC
+where deleted.MOTCONSU_ID = DATA_W693_SELECT_PROC.MOTCONSU_ID
+
+delete DATA_W693_SKIDKI_PATIENTS
+from deleted, DATA_W693_SKIDKI_PATIENTS
+where deleted.MOTCONSU_ID = DATA_W693_SKIDKI_PATIENTS.MOTCONSU_ID
+
+delete DATA_W693_SNYATIE_SHVOV
+from deleted, DATA_W693_SNYATIE_SHVOV
+where deleted.MOTCONSU_ID = DATA_W693_SNYATIE_SHVOV.MOTCONSU_ID
+
+delete DATA_W693_SPAVKA_LN
+from deleted, DATA_W693_SPAVKA_LN
+where deleted.MOTCONSU_ID = DATA_W693_SPAVKA_LN.MOTCONSU_ID
+
+delete DATA_W693_SPERM_DIAGNOST
+from deleted, DATA_W693_SPERM_DIAGNOST
+where deleted.MOTCONSU_ID = DATA_W693_SPERM_DIAGNOST.MOTCONSU_ID
+
+delete DATA_W693_SPERM_SALE
+from deleted, DATA_W693_SPERM_SALE
+where deleted.MOTCONSU_ID = DATA_W693_SPERM_SALE.MOTCONSU_ID
+
+delete DATA_W693_SPERMA_NEW
+from deleted, DATA_W693_SPERMA_NEW
+where deleted.MOTCONSU_ID = DATA_W693_SPERMA_NEW.MOTCONSU_ID
+
+delete DATA_W693_SPIRAL
+from deleted, DATA_W693_SPIRAL
+where deleted.MOTCONSU_ID = DATA_W693_SPIRAL.MOTCONSU_ID
+
+delete DATA_W693_SPRAVKA_VB
+from deleted, DATA_W693_SPRAVKA_VB
+where deleted.MOTCONSU_ID = DATA_W693_SPRAVKA_VB.MOTCONSU_ID
+
+delete DATA_W693_STAC_DNEVNIK
+from deleted, DATA_W693_STAC_DNEVNIK
+where deleted.MOTCONSU_ID = DATA_W693_STAC_DNEVNIK.MOTCONSU_ID
+
+delete DATA_W693_STACIONAR_ANALIZ
+from deleted, DATA_W693_STACIONAR_ANALIZ
+where deleted.MOTCONSU_ID = DATA_W693_STACIONAR_ANALIZ.MOTCONSU_ID
+
+delete DATA_W693_STACIONAR_KN
+from deleted, DATA_W693_STACIONAR_KN
+where deleted.MOTCONSU_ID = DATA_W693_STACIONAR_KN.MOTCONSU_ID
+
+delete DATA_W693_STM
+from deleted, DATA_W693_STM
+where deleted.MOTCONSU_ID = DATA_W693_STM.MOTCONSU_ID
+
+delete DATA_W693_THYROID
+from deleted, DATA_W693_THYROID
+where deleted.MOTCONSU_ID = DATA_W693_THYROID.MOTCONSU_ID
+
+delete DATA_W693_TRANS_BIO
+from deleted, DATA_W693_TRANS_BIO
+where deleted.MOTCONSU_ID = DATA_W693_TRANS_BIO.MOTCONSU_ID
+
+delete DATA_W693_TRANS_OPRED_BIL
+from deleted, DATA_W693_TRANS_OPRED_BIL
+where deleted.MOTCONSU_ID = DATA_W693_TRANS_OPRED_BIL.MOTCONSU_ID
+
+delete DATA_W693_TRANSFER_INVOICE
+from deleted, DATA_W693_TRANSFER_INVOICE
+where deleted.MOTCONSU_ID = DATA_W693_TRANSFER_INVOICE.MOTCONSU_ID
+
+delete DATA_W693_TRNSFER_OOCITS
+from deleted, DATA_W693_TRNSFER_OOCITS
+where deleted.MOTCONSU_ID = DATA_W693_TRNSFER_OOCITS.MOTCONSU_ID
+
+delete DATA_W693_UCHET_PREPARATOV
+from deleted, DATA_W693_UCHET_PREPARATOV
+where deleted.MOTCONSU_ID = DATA_W693_UCHET_PREPARATOV.MOTCONSU_ID
+
+delete DATA_W693_UROLOG_STATUS
+from deleted, DATA_W693_UROLOG_STATUS
+where deleted.MOTCONSU_ID = DATA_W693_UROLOG_STATUS.MOTCONSU_ID
+
+delete DATA_W693_UZI_APPARATI
+from deleted, DATA_W693_UZI_APPARATI
+where deleted.MOTCONSU_ID = DATA_W693_UZI_APPARATI.MOTCONSU_ID
+
+delete DATA_W693_UZI_CHEST_LUNGS
+from deleted, DATA_W693_UZI_CHEST_LUNGS
+where deleted.MOTCONSU_ID = DATA_W693_UZI_CHEST_LUNGS.MOTCONSU_ID
+
+delete DATA_W693_UZI_IKDS
+from deleted, DATA_W693_UZI_IKDS
+where deleted.MOTCONSU_ID = DATA_W693_UZI_IKDS.MOTCONSU_ID
+
+delete DATA_W693_UZI_KNE
+from deleted, DATA_W693_UZI_KNE
+where deleted.MOTCONSU_ID = DATA_W693_UZI_KNE.MOTCONSU_ID
+
+delete DATA_W693_UZI_PORTALNOI_ZON
+from deleted, DATA_W693_UZI_PORTALNOI_ZON
+where deleted.MOTCONSU_ID = DATA_W693_UZI_PORTALNOI_ZON.MOTCONSU_ID
+
+delete DATA_W693_UZI_STOMACH
+from deleted, DATA_W693_UZI_STOMACH
+where deleted.MOTCONSU_ID = DATA_W693_UZI_STOMACH.MOTCONSU_ID
+
+delete DATA_W693_UZI_TCDS
+from deleted, DATA_W693_UZI_TCDS
+where deleted.MOTCONSU_ID = DATA_W693_UZI_TCDS.MOTCONSU_ID
+
+delete DATA_W693_UZI_TIMUS
+from deleted, DATA_W693_UZI_TIMUS
+where deleted.MOTCONSU_ID = DATA_W693_UZI_TIMUS.MOTCONSU_ID
+
+delete DATA_W693_UZI_VB_PLOD
+from deleted, DATA_W693_UZI_VB_PLOD
+where deleted.MOTCONSU_ID = DATA_W693_UZI_VB_PLOD.MOTCONSU_ID
+
+delete DATA_W693_UZI_VEN_NIZ_KON
+from deleted, DATA_W693_UZI_VEN_NIZ_KON
+where deleted.MOTCONSU_ID = DATA_W693_UZI_VEN_NIZ_KON.MOTCONSU_ID
+
+delete DATA_W693_VACCINE_SERTIF
+from deleted, DATA_W693_VACCINE_SERTIF
+where deleted.MOTCONSU_ID = DATA_W693_VACCINE_SERTIF.MOTCONSU_ID
+
+delete DATA_W693_VB_ANALIZES
+from deleted, DATA_W693_VB_ANALIZES
+where deleted.MOTCONSU_ID = DATA_W693_VB_ANALIZES.MOTCONSU_ID
+
+delete DATA_W693_VICH_SIFIL_GEPAT
+from deleted, DATA_W693_VICH_SIFIL_GEPAT
+where deleted.MOTCONSU_ID = DATA_W693_VICH_SIFIL_GEPAT.MOTCONSU_ID
+
+delete DATA_W693_VOZRAT_R_S
+from deleted, DATA_W693_VOZRAT_R_S
+where deleted.MOTCONSU_ID = DATA_W693_VOZRAT_R_S.MOTCONSU_ID
+
+delete DATA_W693_VOZVRAT_DENEG
+from deleted, DATA_W693_VOZVRAT_DENEG
+where deleted.MOTCONSU_ID = DATA_W693_VOZVRAT_DENEG.MOTCONSU_ID
+
+delete DATA_W693_VOZVRAT_GO
+from deleted, DATA_W693_VOZVRAT_GO
+where deleted.MOTCONSU_ID = DATA_W693_VOZVRAT_GO.MOTCONSU_ID
+
+delete DATA_W693_VOZVRAT_IMBRIO
+from deleted, DATA_W693_VOZVRAT_IMBRIO
+where deleted.MOTCONSU_ID = DATA_W693_VOZVRAT_IMBRIO.MOTCONSU_ID
+
+delete DATA_W693_VOZVRAT_USLUGI
+from deleted, DATA_W693_VOZVRAT_USLUGI
+where deleted.MOTCONSU_ID = DATA_W693_VOZVRAT_USLUGI.MOTCONSU_ID
+
+delete DATA_W693_VOZVRAT_VB
+from deleted, DATA_W693_VOZVRAT_VB
+where deleted.MOTCONSU_ID = DATA_W693_VOZVRAT_VB.MOTCONSU_ID
+
+delete DATA_W693_VRT_HIRURG_MOT
+from deleted, DATA_W693_VRT_HIRURG_MOT
+where deleted.MOTCONSU_ID = DATA_W693_VRT_HIRURG_MOT.MOTCONSU_ID
+
+delete DATA_W693_VRT_RECEPTU
+from deleted, DATA_W693_VRT_RECEPTU
+where deleted.MOTCONSU_ID = DATA_W693_VRT_RECEPTU.MOTCONSU_ID
+
+delete DATA_W693_VUI
+from deleted, DATA_W693_VUI
+where deleted.MOTCONSU_ID = DATA_W693_VUI.MOTCONSU_ID
+
+delete DATA_W693_VVED_DEL_IMPLAN
+from deleted, DATA_W693_VVED_DEL_IMPLAN
+where deleted.MOTCONSU_ID = DATA_W693_VVED_DEL_IMPLAN.MOTCONSU_ID
+
+delete DATA_W693_WORK_WITH_DEB_USL
+from deleted, DATA_W693_WORK_WITH_DEB_USL
+where deleted.MOTCONSU_ID = DATA_W693_WORK_WITH_DEB_USL.MOTCONSU_ID
+
+delete DATA_W693_WORK_WITH_DEBTORS
+from deleted, DATA_W693_WORK_WITH_DEBTORS
+where deleted.MOTCONSU_ID = DATA_W693_WORK_WITH_DEBTORS.MOTCONSU_ID
+
+delete DATA_W693_ZABOR_MAZKA
+from deleted, DATA_W693_ZABOR_MAZKA
+where deleted.MOTCONSU_ID = DATA_W693_ZABOR_MAZKA.MOTCONSU_ID
+
+delete DATA_W693_ZAYAV_CRYO
+from deleted, DATA_W693_ZAYAV_CRYO
+where deleted.MOTCONSU_ID = DATA_W693_ZAYAV_CRYO.MOTCONSU_ID
+
+delete DATA_W693_ZAYAVKA_DO
+from deleted, DATA_W693_ZAYAVKA_DO
+where deleted.MOTCONSU_ID = DATA_W693_ZAYAVKA_DO.MOTCONSU_ID
+
+delete DATA_W693_ZOND_NOS_KANAL
+from deleted, DATA_W693_ZOND_NOS_KANAL
+where deleted.MOTCONSU_ID = DATA_W693_ZOND_NOS_KANAL.MOTCONSU_ID
+
+delete DATA_W693_ZVONOK_PACIENTU
+from deleted, DATA_W693_ZVONOK_PACIENTU
+where deleted.MOTCONSU_ID = DATA_W693_ZVONOK_PACIENTU.MOTCONSU_ID
+
+delete DATA_W74_SPRAVKA_NALOGOVAYA
+from deleted, DATA_W74_SPRAVKA_NALOGOVAYA
+where deleted.MOTCONSU_ID = DATA_W74_SPRAVKA_NALOGOVAYA.MOTCONSU_ID
+
+delete DATA_W74_USLUGI_V_SPRAVKE
+from deleted, DATA_W74_USLUGI_V_SPRAVKE
+where deleted.MOTCONSU_ID = DATA_W74_USLUGI_V_SPRAVKE.MOTCONSU_ID
+
+delete DATA_W84_BIOPSY_MAN
+from deleted, DATA_W84_BIOPSY_MAN
+where deleted.MOTCONSU_ID = DATA_W84_BIOPSY_MAN.MOTCONSU_ID
+
+delete DATA_W84_CHECH_LIST_DE
+from deleted, DATA_W84_CHECH_LIST_DE
+where deleted.MOTCONSU_ID = DATA_W84_CHECH_LIST_DE.MOTCONSU_ID
+
+delete DATA_W84_CHEKI_DLYA_NALOG
+from deleted, DATA_W84_CHEKI_DLYA_NALOG
+where deleted.MOTCONSU_ID = DATA_W84_CHEKI_DLYA_NALOG.MOTCONSU_ID
+
+delete DATA_W84_CRYO_OOCIT_NEW
+from deleted, DATA_W84_CRYO_OOCIT_NEW
+where deleted.MOTCONSU_ID = DATA_W84_CRYO_OOCIT_NEW.MOTCONSU_ID
+
+delete DATA_W84_CRYOBANK_OOCITS
+from deleted, DATA_W84_CRYOBANK_OOCITS
+where deleted.MOTCONSU_ID = DATA_W84_CRYOBANK_OOCITS.MOTCONSU_ID
+
+delete DATA_W84_DATE_ANALIS
+from deleted, DATA_W84_DATE_ANALIS
+where deleted.MOTCONSU_ID = DATA_W84_DATE_ANALIS.MOTCONSU_ID
+
+delete DATA_W84_ENDOKRINOLOG
+from deleted, DATA_W84_ENDOKRINOLOG
+where deleted.MOTCONSU_ID = DATA_W84_ENDOKRINOLOG.MOTCONSU_ID
+
+delete DATA_W84_KOLPORAFIA
+from deleted, DATA_W84_KOLPORAFIA
+where deleted.MOTCONSU_ID = DATA_W84_KOLPORAFIA.MOTCONSU_ID
+
+delete DATA_W84_KONIZ_SH_MATKI
+from deleted, DATA_W84_KONIZ_SH_MATKI
+where deleted.MOTCONSU_ID = DATA_W84_KONIZ_SH_MATKI.MOTCONSU_ID
+
+delete DATA_W84_MOCHA_AT_KLETKI
+from deleted, DATA_W84_MOCHA_AT_KLETKI
+where deleted.MOTCONSU_ID = DATA_W84_MOCHA_AT_KLETKI.MOTCONSU_ID
+
+delete DATA_W84_NAPRAV_NA_OPER
+from deleted, DATA_W84_NAPRAV_NA_OPER
+where deleted.MOTCONSU_ID = DATA_W84_NAPRAV_NA_OPER.MOTCONSU_ID
+
+delete DATA_W84_NOT_RESULT
+from deleted, DATA_W84_NOT_RESULT
+where deleted.MOTCONSU_ID = DATA_W84_NOT_RESULT.MOTCONSU_ID
+
+delete DATA_W84_OPER_TVT
+from deleted, DATA_W84_OPER_TVT
+where deleted.MOTCONSU_ID = DATA_W84_OPER_TVT.MOTCONSU_ID
+
+delete DATA_W84_USLUGI_NASHI
+from deleted, DATA_W84_USLUGI_NASHI
+where deleted.MOTCONSU_ID = DATA_W84_USLUGI_NASHI.MOTCONSU_ID
+
+delete DATA_W84_USLUGI_NE_NASHI
+from deleted, DATA_W84_USLUGI_NE_NASHI
+where deleted.MOTCONSU_ID = DATA_W84_USLUGI_NE_NASHI.MOTCONSU_ID
+
+delete DATA_W84_UZI_TKANEI_LIMFOUZ
+from deleted, DATA_W84_UZI_TKANEI_LIMFOUZ
+where deleted.MOTCONSU_ID = DATA_W84_UZI_TKANEI_LIMFOUZ.MOTCONSU_ID
+
+delete DATA_W84_VIPISKA_EKO
+from deleted, DATA_W84_VIPISKA_EKO
+where deleted.MOTCONSU_ID = DATA_W84_VIPISKA_EKO.MOTCONSU_ID
+
+delete DATA_WAITING_SHEET
+from deleted, DATA_WAITING_SHEET
+where deleted.MOTCONSU_ID = DATA_WAITING_SHEET.MOTCONSU_ID
+
+delete DATA_WKLNUR_MZHELEZI
+from deleted, DATA_WKLNUR_MZHELEZI
+where deleted.MOTCONSU_ID = DATA_WKLNUR_MZHELEZI.MOTCONSU_ID
+
+delete DATA_X_RAY
+from deleted, DATA_X_RAY
+where deleted.MOTCONSU_ID = DATA_X_RAY.MOTCONSU_ID
+
+delete DATA_X_RAY_RADIAT_EXPOS
+from deleted, DATA_X_RAY_RADIAT_EXPOS
+where deleted.MOTCONSU_ID = DATA_X_RAY_RADIAT_EXPOS.MOTCONSU_ID
+
+delete DATA_X_RAY_RADIOGRAPH
+from deleted, DATA_X_RAY_RADIOGRAPH
+where deleted.MOTCONSU_ID = DATA_X_RAY_RADIOGRAPH.MOTCONSU_ID
+
+delete DATA_ZEMNITSKI_URINE_AN
+from deleted, DATA_ZEMNITSKI_URINE_AN
+where deleted.MOTCONSU_ID = DATA_ZEMNITSKI_URINE_AN.MOTCONSU_ID
+
+delete DATA178
+from deleted, DATA178
+where deleted.MOTCONSU_ID = DATA178.MOTCONSU_ID
+
+delete DATA213
+from deleted, DATA213
+where deleted.MOTCONSU_ID = DATA213.MOTCONSU_ID
+
+delete DATA246
+from deleted, DATA246
+where deleted.MOTCONSU_ID = DATA246.MOTCONSU_ID
+
+delete DATA277
+from deleted, DATA277
+where deleted.MOTCONSU_ID = DATA277.MOTCONSU_ID
+
+delete DATA278
+from deleted, DATA278
+where deleted.MOTCONSU_ID = DATA278.MOTCONSU_ID
+
+delete DATA285
+from deleted, DATA285
+where deleted.MOTCONSU_ID = DATA285.MOTCONSU_ID
+
+delete DATA293
+from deleted, DATA293
+where deleted.MOTCONSU_ID = DATA293.MOTCONSU_ID
+
+delete DATA296
+from deleted, DATA296
+where deleted.MOTCONSU_ID = DATA296.MOTCONSU_ID
+
+delete DATA3_EXAMINATION
+from deleted, DATA3_EXAMINATION
+where deleted.MOTCONSU_ID = DATA3_EXAMINATION.MOTCONSU_ID
+
+delete DATA300
+from deleted, DATA300
+where deleted.MOTCONSU_ID = DATA300.MOTCONSU_ID
+
+delete DATA302
+from deleted, DATA302
+where deleted.MOTCONSU_ID = DATA302.MOTCONSU_ID
+
+delete DATA303
+from deleted, DATA303
+where deleted.MOTCONSU_ID = DATA303.MOTCONSU_ID
+
+delete DATA304
+from deleted, DATA304
+where deleted.MOTCONSU_ID = DATA304.MOTCONSU_ID
+
+delete DATA307
+from deleted, DATA307
+where deleted.MOTCONSU_ID = DATA307.MOTCONSU_ID
+
+delete DATA328
+from deleted, DATA328
+where deleted.MOTCONSU_ID = DATA328.MOTCONSU_ID
+
+delete DATA332
+from deleted, DATA332
+where deleted.MOTCONSU_ID = DATA332.MOTCONSU_ID
+
+delete DATA335
+from deleted, DATA335
+where deleted.MOTCONSU_ID = DATA335.MOTCONSU_ID
+
+delete DATA339
+from deleted, DATA339
+where deleted.MOTCONSU_ID = DATA339.MOTCONSU_ID
+
+delete DATA344
+from deleted, DATA344
+where deleted.MOTCONSU_ID = DATA344.MOTCONSU_ID
+
+delete DATA58
+from deleted, DATA58
+where deleted.MOTCONSU_ID = DATA58.MOTCONSU_ID
+
+delete DATA_TRANSFUSIONS
+from deleted, DATA_TRANSFUSIONS
+where deleted.MOTCONSU_ID = DATA_TRANSFUSIONS.MOTCONSU_ID
+
+delete DATA_TRAUMATOLOGIST_EXAM
+from deleted, DATA_TRAUMATOLOGIST_EXAM
+where deleted.MOTCONSU_ID = DATA_TRAUMATOLOGIST_EXAM.MOTCONSU_ID
+
+delete DATA_TREPONEMA_EXAM
+from deleted, DATA_TREPONEMA_EXAM
+where deleted.MOTCONSU_ID = DATA_TREPONEMA_EXAM.MOTCONSU_ID
+
+delete DATA_URG_NOTICE_FORM_058
+from deleted, DATA_URG_NOTICE_FORM_058
+where deleted.MOTCONSU_ID = DATA_URG_NOTICE_FORM_058.MOTCONSU_ID
+
+delete DATA_URINE_AN_PROT_EXCRET
+from deleted, DATA_URINE_AN_PROT_EXCRET
+where deleted.MOTCONSU_ID = DATA_URINE_AN_PROT_EXCRET.MOTCONSU_ID
+
+delete DATA_URINE_ANALYS_NECHYP
+from deleted, DATA_URINE_ANALYS_NECHYP
+where deleted.MOTCONSU_ID = DATA_URINE_ANALYS_NECHYP.MOTCONSU_ID
+
+delete DATA_UROGENITAL_SYSTEM
+from deleted, DATA_UROGENITAL_SYSTEM
+where deleted.MOTCONSU_ID = DATA_UROGENITAL_SYSTEM.MOTCONSU_ID
+
+delete DATA_UROLOGIST_EXAM
+from deleted, DATA_UROLOGIST_EXAM
+where deleted.MOTCONSU_ID = DATA_UROLOGIST_EXAM.MOTCONSU_ID
+
+delete DATA_UROLOGIST_SEX_LIFE
+from deleted, DATA_UROLOGIST_SEX_LIFE
+where deleted.MOTCONSU_ID = DATA_UROLOGIST_SEX_LIFE.MOTCONSU_ID
+
+delete DATA_US_ABDOMINAL_ORGANS
+from deleted, DATA_US_ABDOMINAL_ORGANS
+where deleted.MOTCONSU_ID = DATA_US_ABDOMINAL_ORGANS.MOTCONSU_ID
+
+delete DATA_US_ADDIT_EXAMS
+from deleted, DATA_US_ADDIT_EXAMS
+where deleted.MOTCONSU_ID = DATA_US_ADDIT_EXAMS.MOTCONSU_ID
+
+delete DATA_US_BLADDER
+from deleted, DATA_US_BLADDER
+where deleted.MOTCONSU_ID = DATA_US_BLADDER.MOTCONSU_ID
+
+delete DATA_US_BRACHIOCEPH_ARTER
+from deleted, DATA_US_BRACHIOCEPH_ARTER
+where deleted.MOTCONSU_ID = DATA_US_BRACHIOCEPH_ARTER.MOTCONSU_ID
+
+delete DATA_US_BRAIN
+from deleted, DATA_US_BRAIN
+where deleted.MOTCONSU_ID = DATA_US_BRAIN.MOTCONSU_ID
+
+delete DATA_US_CIRCLE_OF_WILLIS
+from deleted, DATA_US_CIRCLE_OF_WILLIS
+where deleted.MOTCONSU_ID = DATA_US_CIRCLE_OF_WILLIS.MOTCONSU_ID
+
+delete DATA_US_COXOFEMORAL_CHILD
+from deleted, DATA_US_COXOFEMORAL_CHILD
+where deleted.MOTCONSU_ID = DATA_US_COXOFEMORAL_CHILD.MOTCONSU_ID
+
+delete DATA_US_COXOFEMORAL_JOINT
+from deleted, DATA_US_COXOFEMORAL_JOINT
+where deleted.MOTCONSU_ID = DATA_US_COXOFEMORAL_JOINT.MOTCONSU_ID
+
+delete DATA_US_ELBOW_JOINT
+from deleted, DATA_US_ELBOW_JOINT
+where deleted.MOTCONSU_ID = DATA_US_ELBOW_JOINT.MOTCONSU_ID
+
+delete DATA_US_FOOT
+from deleted, DATA_US_FOOT
+where deleted.MOTCONSU_ID = DATA_US_FOOT.MOTCONSU_ID
+
+delete DATA_US_GALLBLADDER
+from deleted, DATA_US_GALLBLADDER
+where deleted.MOTCONSU_ID = DATA_US_GALLBLADDER.MOTCONSU_ID
+
+delete DATA_US_GENERAL
+from deleted, DATA_US_GENERAL
+where deleted.MOTCONSU_ID = DATA_US_GENERAL.MOTCONSU_ID
+
+delete DATA_US_HEART
+from deleted, DATA_US_HEART
+where deleted.MOTCONSU_ID = DATA_US_HEART.MOTCONSU_ID
+
+delete DATA_US_HUMERAL_JOINT
+from deleted, DATA_US_HUMERAL_JOINT
+where deleted.MOTCONSU_ID = DATA_US_HUMERAL_JOINT.MOTCONSU_ID
+
+delete DATA_US_IMAGE
+from deleted, DATA_US_IMAGE
+where deleted.MOTCONSU_ID = DATA_US_IMAGE.MOTCONSU_ID
+
+delete DATA_US_KIDNEY_VESSELS
+from deleted, DATA_US_KIDNEY_VESSELS
+where deleted.MOTCONSU_ID = DATA_US_KIDNEY_VESSELS.MOTCONSU_ID
+
+delete DATA_US_KIDNEYS
+from deleted, DATA_US_KIDNEYS
+where deleted.MOTCONSU_ID = DATA_US_KIDNEYS.MOTCONSU_ID
+
+delete DATA_US_KNEE_JOINT
+from deleted, DATA_US_KNEE_JOINT
+where deleted.MOTCONSU_ID = DATA_US_KNEE_JOINT.MOTCONSU_ID
+
+delete DATA_US_LIVER
+from deleted, DATA_US_LIVER
+where deleted.MOTCONSU_ID = DATA_US_LIVER.MOTCONSU_ID
+
+delete DATA_US_LOW_EXTREM_ARTER
+from deleted, DATA_US_LOW_EXTREM_ARTER
+where deleted.MOTCONSU_ID = DATA_US_LOW_EXTREM_ARTER.MOTCONSU_ID
+
+delete DATA_US_LOW_EXTREM_VEINS
+from deleted, DATA_US_LOW_EXTREM_VEINS
+where deleted.MOTCONSU_ID = DATA_US_LOW_EXTREM_VEINS.MOTCONSU_ID
+
+delete DATA_US_MAMMARY_GLANDS
+from deleted, DATA_US_MAMMARY_GLANDS
+where deleted.MOTCONSU_ID = DATA_US_MAMMARY_GLANDS.MOTCONSU_ID
+
+delete DATA_US_PANCREAS
+from deleted, DATA_US_PANCREAS
+where deleted.MOTCONSU_ID = DATA_US_PANCREAS.MOTCONSU_ID
+
+delete DATA_US_PELVIC_BOTTOM
+from deleted, DATA_US_PELVIC_BOTTOM
+where deleted.MOTCONSU_ID = DATA_US_PELVIC_BOTTOM.MOTCONSU_ID
+
+delete DATA_US_PENIS
+from deleted, DATA_US_PENIS
+where deleted.MOTCONSU_ID = DATA_US_PENIS.MOTCONSU_ID
+
+delete DATA_US_PERIT_CAVITY_VESS
+from deleted, DATA_US_PERIT_CAVITY_VESS
+where deleted.MOTCONSU_ID = DATA_US_PERIT_CAVITY_VESS.MOTCONSU_ID
+
+delete DATA_US_PREGNANT
+from deleted, DATA_US_PREGNANT
+where deleted.MOTCONSU_ID = DATA_US_PREGNANT.MOTCONSU_ID
+
+delete DATA_US_PREGNANT_DOPPLER
+from deleted, DATA_US_PREGNANT_DOPPLER
+where deleted.MOTCONSU_ID = DATA_US_PREGNANT_DOPPLER.MOTCONSU_ID
+
+delete DATA_US_PREGNANT_WOMAN
+from deleted, DATA_US_PREGNANT_WOMAN
+where deleted.MOTCONSU_ID = DATA_US_PREGNANT_WOMAN.MOTCONSU_ID
+
+delete DATA_US_PROSTATE
+from deleted, DATA_US_PROSTATE
+where deleted.MOTCONSU_ID = DATA_US_PROSTATE.MOTCONSU_ID
+
+delete DATA_US_RADIOCARPAL_JOINT
+from deleted, DATA_US_RADIOCARPAL_JOINT
+where deleted.MOTCONSU_ID = DATA_US_RADIOCARPAL_JOINT.MOTCONSU_ID
+
+delete DATA_US_RECTUM
+from deleted, DATA_US_RECTUM
+where deleted.MOTCONSU_ID = DATA_US_RECTUM.MOTCONSU_ID
+
+delete DATA_US_SCROTUM
+from deleted, DATA_US_SCROTUM
+where deleted.MOTCONSU_ID = DATA_US_SCROTUM.MOTCONSU_ID
+
+delete DATA_US_SMALL_PELVIS
+from deleted, DATA_US_SMALL_PELVIS
+where deleted.MOTCONSU_ID = DATA_US_SMALL_PELVIS.MOTCONSU_ID
+
+delete DATA_US_SPLEEN
+from deleted, DATA_US_SPLEEN
+where deleted.MOTCONSU_ID = DATA_US_SPLEEN.MOTCONSU_ID
+
+delete DATA_US_THYROID_GLAND
+from deleted, DATA_US_THYROID_GLAND
+where deleted.MOTCONSU_ID = DATA_US_THYROID_GLAND.MOTCONSU_ID
+
+delete DATA_US_UP_EXTREM_ARTER
+from deleted, DATA_US_UP_EXTREM_ARTER
+where deleted.MOTCONSU_ID = DATA_US_UP_EXTREM_ARTER.MOTCONSU_ID
+
+delete DATA_US_UP_EXTREM_ARTER_COM
+from deleted, DATA_US_UP_EXTREM_ARTER_COM
+where deleted.MOTCONSU_ID = DATA_US_UP_EXTREM_ARTER_COM.MOTCONSU_ID
+
+delete DATA_US_UP_EXTREM_VEINS
+from deleted, DATA_US_UP_EXTREM_VEINS
+where deleted.MOTCONSU_ID = DATA_US_UP_EXTREM_VEINS.MOTCONSU_ID
+
+delete DATA_US_UTERUS_OVARIES
+from deleted, DATA_US_UTERUS_OVARIES
+where deleted.MOTCONSU_ID = DATA_US_UTERUS_OVARIES.MOTCONSU_ID
+
+delete DATA_VACCINATION_GENERAL
+from deleted, DATA_VACCINATION_GENERAL
+where deleted.MOTCONSU_ID = DATA_VACCINATION_GENERAL.MOTCONSU_ID
+
+delete DATA_VACCINATIONS
+from deleted, DATA_VACCINATIONS
+where deleted.MOTCONSU_ID = DATA_VACCINATIONS.MOTCONSU_ID
+
+delete DATA_VALUABLES
+from deleted, DATA_VALUABLES
+where deleted.MOTCONSU_ID = DATA_VALUABLES.MOTCONSU_ID
+
+delete DATA_VERTEBROLOGY_SCALES
+from deleted, DATA_VERTEBROLOGY_SCALES
+where deleted.MOTCONSU_ID = DATA_VERTEBROLOGY_SCALES.MOTCONSU_ID
+
+delete DATA_VLAG_EXAM
+from deleted, DATA_VLAG_EXAM
+where deleted.MOTCONSU_ID = DATA_VLAG_EXAM.MOTCONSU_ID
+
+delete DATA_W40_PMT_ART_DETI
+from deleted, DATA_W40_PMT_ART_DETI
+where deleted.MOTCONSU_ID = DATA_W40_PMT_ART_DETI.MOTCONSU_ID
+
+delete DATA_W40_PMT_ART_DIAG_B
+from deleted, DATA_W40_PMT_ART_DIAG_B
+where deleted.MOTCONSU_ID = DATA_W40_PMT_ART_DIAG_B.MOTCONSU_ID
+
+delete DATA_W40_PMT_DATA_ART_DOP
+from deleted, DATA_W40_PMT_DATA_ART_DOP
+where deleted.MOTCONSU_ID = DATA_W40_PMT_DATA_ART_DOP.MOTCONSU_ID
+
+delete DATA_W671_ANALIZ
+from deleted, DATA_W671_ANALIZ
+where deleted.MOTCONSU_ID = DATA_W671_ANALIZ.MOTCONSU_ID
+
+delete DATA_W671_ANVID
+from deleted, DATA_W671_ANVID
+where deleted.MOTCONSU_ID = DATA_W671_ANVID.MOTCONSU_ID
+
+delete DATA_W671_BIOPMAT
+from deleted, DATA_W671_BIOPMAT
+where deleted.MOTCONSU_ID = DATA_W671_BIOPMAT.MOTCONSU_ID
+
+delete DATA_W671_BIOPS
+from deleted, DATA_W671_BIOPS
+where deleted.MOTCONSU_ID = DATA_W671_BIOPS.MOTCONSU_ID
+
+delete DATA_W671_HOZPROCES
+from deleted, DATA_W671_HOZPROCES
+where deleted.MOTCONSU_ID = DATA_W671_HOZPROCES.MOTCONSU_ID
+
+delete DATA_W671_INECPRP
+from deleted, DATA_W671_INECPRP
+where deleted.MOTCONSU_ID = DATA_W671_INECPRP.MOTCONSU_ID
+
+delete DATA_W671_ISSLED_OVRIAL_REZ
+from deleted, DATA_W671_ISSLED_OVRIAL_REZ
+where deleted.MOTCONSU_ID = DATA_W671_ISSLED_OVRIAL_REZ.MOTCONSU_ID
+
+delete DATA_W671_KARIOTIP
+from deleted, DATA_W671_KARIOTIP
+where deleted.MOTCONSU_ID = DATA_W671_KARIOTIP.MOTCONSU_ID
+
+delete DATA_W671_KUZGSS
+from deleted, DATA_W671_KUZGSS
+where deleted.MOTCONSU_ID = DATA_W671_KUZGSS.MOTCONSU_ID
+
+delete DATA_W671_ONCOCITOL
+from deleted, DATA_W671_ONCOCITOL
+where deleted.MOTCONSU_ID = DATA_W671_ONCOCITOL.MOTCONSU_ID
+
+delete DATA_W671_PLANIRSTART
+from deleted, DATA_W671_PLANIRSTART
+where deleted.MOTCONSU_ID = DATA_W671_PLANIRSTART.MOTCONSU_ID
+
+delete DATA_W671_SCANANALIZ
+from deleted, DATA_W671_SCANANALIZ
+where deleted.MOTCONSU_ID = DATA_W671_SCANANALIZ.MOTCONSU_ID
+
+delete DATA_W671_VRT_HIR_VMESH
+from deleted, DATA_W671_VRT_HIR_VMESH
+where deleted.MOTCONSU_ID = DATA_W671_VRT_HIR_VMESH.MOTCONSU_ID
+
+delete DATA_W671_VRT_KRIO
+from deleted, DATA_W671_VRT_KRIO
+where deleted.MOTCONSU_ID = DATA_W671_VRT_KRIO.MOTCONSU_ID
+
+delete DATA_W671_VRT_OBZVON
+from deleted, DATA_W671_VRT_OBZVON
+where deleted.MOTCONSU_ID = DATA_W671_VRT_OBZVON.MOTCONSU_ID
+
+delete DATA_W671_VRT_PER_REPR_MUZ
+from deleted, DATA_W671_VRT_PER_REPR_MUZ
+where deleted.MOTCONSU_ID = DATA_W671_VRT_PER_REPR_MUZ.MOTCONSU_ID
+
+delete DATA_W671_VRT_REPR_FUNK
+from deleted, DATA_W671_VRT_REPR_FUNK
+where deleted.MOTCONSU_ID = DATA_W671_VRT_REPR_FUNK.MOTCONSU_ID
+
+delete DATA_W671_VRT_VAG_OSM
+from deleted, DATA_W671_VRT_VAG_OSM
+where deleted.MOTCONSU_ID = DATA_W671_VRT_VAG_OSM.MOTCONSU_ID
+
+delete DATA_W671_VRT_VNESH_OSM
+from deleted, DATA_W671_VRT_VNESH_OSM
+where deleted.MOTCONSU_ID = DATA_W671_VRT_VNESH_OSM.MOTCONSU_ID
+
+delete DATA_W671_VRT_VOZVRAT
+from deleted, DATA_W671_VRT_VOZVRAT
+where deleted.MOTCONSU_ID = DATA_W671_VRT_VOZVRAT.MOTCONSU_ID
+
+delete DATA_W671_VRT_ZAKL
+from deleted, DATA_W671_VRT_ZAKL
+where deleted.MOTCONSU_ID = DATA_W671_VRT_ZAKL.MOTCONSU_ID
+
+delete DATA_W671_VRTBL
+from deleted, DATA_W671_VRTBL
+where deleted.MOTCONSU_ID = DATA_W671_VRTBL.MOTCONSU_ID
+
+delete DATA_W693_057_COUNTER
+from deleted, DATA_W693_057_COUNTER
+where deleted.MOTCONSU_ID = DATA_W693_057_COUNTER.MOTCONSU_ID
+
+delete DATA_W693_ACT_DONE_SERV
+from deleted, DATA_W693_ACT_DONE_SERV
+where deleted.MOTCONSU_ID = DATA_W693_ACT_DONE_SERV.MOTCONSU_ID
+
+delete DATA_W693_AGREESTATUS
+from deleted, DATA_W693_AGREESTATUS
+where deleted.MOTCONSU_ID = DATA_W693_AGREESTATUS.MOTCONSU_ID
+
+delete DATA_W693_ALENA_OTCHET
+from deleted, DATA_W693_ALENA_OTCHET
+where deleted.MOTCONSU_ID = DATA_W693_ALENA_OTCHET.MOTCONSU_ID
+
+delete DATA_W693_ALENA_PERIOD
+from deleted, DATA_W693_ALENA_PERIOD
+where deleted.MOTCONSU_ID = DATA_W693_ALENA_PERIOD.MOTCONSU_ID
+
+delete DATA_W693_ALEXTEST
+from deleted, DATA_W693_ALEXTEST
+where deleted.MOTCONSU_ID = DATA_W693_ALEXTEST.MOTCONSU_ID
+
+delete DATA_W693_ANALISZ_SPERM_KDS
+from deleted, DATA_W693_ANALISZ_SPERM_KDS
+where deleted.MOTCONSU_ID = DATA_W693_ANALISZ_SPERM_KDS.MOTCONSU_ID
+
+delete DATA_W693_ANALIZ_DONORAM
+from deleted, DATA_W693_ANALIZ_DONORAM
+where deleted.MOTCONSU_ID = DATA_W693_ANALIZ_DONORAM.MOTCONSU_ID
+
+delete DATA_W693_ANALIZI_PRIEM
+from deleted, DATA_W693_ANALIZI_PRIEM
+where deleted.MOTCONSU_ID = DATA_W693_ANALIZI_PRIEM.MOTCONSU_ID
+
+delete DATA_W693_ANEST_POSOBIE
+from deleted, DATA_W693_ANEST_POSOBIE
+where deleted.MOTCONSU_ID = DATA_W693_ANEST_POSOBIE.MOTCONSU_ID
+
+delete DATA_W693_ANESWT_KATETER
+from deleted, DATA_W693_ANESWT_KATETER
+where deleted.MOTCONSU_ID = DATA_W693_ANESWT_KATETER.MOTCONSU_ID
+
+delete DATA_W693_ANKETA_KOVID
+from deleted, DATA_W693_ANKETA_KOVID
+where deleted.MOTCONSU_ID = DATA_W693_ANKETA_KOVID.MOTCONSU_ID
+
+delete DATA_W693_ANNUAL_GO
+from deleted, DATA_W693_ANNUAL_GO
+where deleted.MOTCONSU_ID = DATA_W693_ANNUAL_GO.MOTCONSU_ID
+
+delete DATA_W693_APPOINTMENT_LIST
+from deleted, DATA_W693_APPOINTMENT_LIST
+where deleted.MOTCONSU_ID = DATA_W693_APPOINTMENT_LIST.MOTCONSU_ID
+
+delete DATA_W693_ART_AFTER_PUNC
+from deleted, DATA_W693_ART_AFTER_PUNC
+where deleted.MOTCONSU_ID = DATA_W693_ART_AFTER_PUNC.MOTCONSU_ID
+
+delete DATA_W693_ART_BRON_SPERM
+from deleted, DATA_W693_ART_BRON_SPERM
+where deleted.MOTCONSU_ID = DATA_W693_ART_BRON_SPERM.MOTCONSU_ID
+
+delete DATA_W693_ART_CRYO_OOCITS
+from deleted, DATA_W693_ART_CRYO_OOCITS
+where deleted.MOTCONSU_ID = DATA_W693_ART_CRYO_OOCITS.MOTCONSU_ID
+
+delete DATA_W693_ART_DOSTUP_OOCITS
+from deleted, DATA_W693_ART_DOSTUP_OOCITS
+where deleted.MOTCONSU_ID = DATA_W693_ART_DOSTUP_OOCITS.MOTCONSU_ID
+
+delete DATA_W693_ART_EMBR_DEFRIZ
+from deleted, DATA_W693_ART_EMBR_DEFRIZ
+where deleted.MOTCONSU_ID = DATA_W693_ART_EMBR_DEFRIZ.MOTCONSU_ID
+
+delete DATA_W693_ART_HRAN
+from deleted, DATA_W693_ART_HRAN
+where deleted.MOTCONSU_ID = DATA_W693_ART_HRAN.MOTCONSU_ID
+
+delete DATA_W693_ART_OOCITS_TRANS
+from deleted, DATA_W693_ART_OOCITS_TRANS
+where deleted.MOTCONSU_ID = DATA_W693_ART_OOCITS_TRANS.MOTCONSU_ID
+
+delete DATA_W693_ART_POKUPKA_SPERM
+from deleted, DATA_W693_ART_POKUPKA_SPERM
+where deleted.MOTCONSU_ID = DATA_W693_ART_POKUPKA_SPERM.MOTCONSU_ID
+
+delete DATA_W693_ART_SPERM_DEFREEZ
+from deleted, DATA_W693_ART_SPERM_DEFREEZ
+where deleted.MOTCONSU_ID = DATA_W693_ART_SPERM_DEFREEZ.MOTCONSU_ID
+
+delete DATA_W693_ART_TH_OOCITS
+from deleted, DATA_W693_ART_TH_OOCITS
+where deleted.MOTCONSU_ID = DATA_W693_ART_TH_OOCITS.MOTCONSU_ID
+
+delete DATA_W693_ART_TRAN_INFO
+from deleted, DATA_W693_ART_TRAN_INFO
+where deleted.MOTCONSU_ID = DATA_W693_ART_TRAN_INFO.MOTCONSU_ID
+
+delete DATA_W693_AVANSOVII_PLATEG
+from deleted, DATA_W693_AVANSOVII_PLATEG
+where deleted.MOTCONSU_ID = DATA_W693_AVANSOVII_PLATEG.MOTCONSU_ID
+
+delete DATA_W693_BANK_CRYOS_SVOD
+from deleted, DATA_W693_BANK_CRYOS_SVOD
+where deleted.MOTCONSU_ID = DATA_W693_BANK_CRYOS_SVOD.MOTCONSU_ID
+
+delete DATA_W693_BANK_CRYOSPERM
+from deleted, DATA_W693_BANK_CRYOSPERM
+where deleted.MOTCONSU_ID = DATA_W693_BANK_CRYOSPERM.MOTCONSU_ID
+
+delete DATA_W693_BELOK_MOCHA
+from deleted, DATA_W693_BELOK_MOCHA
+where deleted.MOTCONSU_ID = DATA_W693_BELOK_MOCHA.MOTCONSU_ID
+
+delete DATA_W693_BEREM_OBZV
+from deleted, DATA_W693_BEREM_OBZV
+where deleted.MOTCONSU_ID = DATA_W693_BEREM_OBZV.MOTCONSU_ID
+
+delete DATA_W693_BIM
+from deleted, DATA_W693_BIM
+where deleted.MOTCONSU_ID = DATA_W693_BIM.MOTCONSU_ID
+
+delete DATA_W693_BUGIROVANIE
+from deleted, DATA_W693_BUGIROVANIE
+where deleted.MOTCONSU_ID = DATA_W693_BUGIROVANIE.MOTCONSU_ID
+
+delete DATA_W693_CALL_BY_PRISKA
+from deleted, DATA_W693_CALL_BY_PRISKA
+where deleted.MOTCONSU_ID = DATA_W693_CALL_BY_PRISKA.MOTCONSU_ID
+
+delete DATA_W693_CATEGORY_DOCTOR
+from deleted, DATA_W693_CATEGORY_DOCTOR
+where deleted.MOTCONSU_ID = DATA_W693_CATEGORY_DOCTOR.MOTCONSU_ID
+
+delete DATA_W693_CEL_ZNACH_SPER
+from deleted, DATA_W693_CEL_ZNACH_SPER
+where deleted.MOTCONSU_ID = DATA_W693_CEL_ZNACH_SPER.MOTCONSU_ID
+
+delete DATA_W693_CERTIFICATE
+from deleted, DATA_W693_CERTIFICATE
+where deleted.MOTCONSU_ID = DATA_W693_CERTIFICATE.MOTCONSU_ID
+
+delete DATA_W693_CHECK_LIST_DE_SV
+from deleted, DATA_W693_CHECK_LIST_DE_SV
+where deleted.MOTCONSU_ID = DATA_W693_CHECK_LIST_DE_SV.MOTCONSU_ID
+
+delete DATA_W693_CHECK_LIST_DO
+from deleted, DATA_W693_CHECK_LIST_DO
+where deleted.MOTCONSU_ID = DATA_W693_CHECK_LIST_DO.MOTCONSU_ID
+
+delete DATA_W693_CHECK_PP
+from deleted, DATA_W693_CHECK_PP
+where deleted.MOTCONSU_ID = DATA_W693_CHECK_PP.MOTCONSU_ID
+
+delete DATA_W693_CHITOLOG_PR_GHIDK
+from deleted, DATA_W693_CHITOLOG_PR_GHIDK
+where deleted.MOTCONSU_ID = DATA_W693_CHITOLOG_PR_GHIDK.MOTCONSU_ID
+
+delete DATA_W693_CITOLOGY_BREAST
+from deleted, DATA_W693_CITOLOGY_BREAST
+where deleted.MOTCONSU_ID = DATA_W693_CITOLOGY_BREAST.MOTCONSU_ID
+
+delete DATA_W693_COMMUNICATION
+from deleted, DATA_W693_COMMUNICATION
+where deleted.MOTCONSU_ID = DATA_W693_COMMUNICATION.MOTCONSU_ID
+
+delete DATA_W693_CONTR_KARTA_VESA
+from deleted, DATA_W693_CONTR_KARTA_VESA
+where deleted.MOTCONSU_ID = DATA_W693_CONTR_KARTA_VESA.MOTCONSU_ID
+
+delete DATA_W693_CONVERSATION_CITO
+from deleted, DATA_W693_CONVERSATION_CITO
+where deleted.MOTCONSU_ID = DATA_W693_CONVERSATION_CITO.MOTCONSU_ID
+
+delete DATA_W693_COPROGRAM
+from deleted, DATA_W693_COPROGRAM
+where deleted.MOTCONSU_ID = DATA_W693_COPROGRAM.MOTCONSU_ID
+
+delete DATA_W693_CRYO_CICLE_FREEZ
+from deleted, DATA_W693_CRYO_CICLE_FREEZ
+where deleted.MOTCONSU_ID = DATA_W693_CRYO_CICLE_FREEZ.MOTCONSU_ID
+
+delete DATA_W693_CRYO_ISHOD
+from deleted, DATA_W693_CRYO_ISHOD
+where deleted.MOTCONSU_ID = DATA_W693_CRYO_ISHOD.MOTCONSU_ID
+
+delete DATA_W693_CRYO_POKUP_SPERM
+from deleted, DATA_W693_CRYO_POKUP_SPERM
+where deleted.MOTCONSU_ID = DATA_W693_CRYO_POKUP_SPERM.MOTCONSU_ID
+
+delete DATA_W693_CRYO_ZHYRN_ZAYAV
+from deleted, DATA_W693_CRYO_ZHYRN_ZAYAV
+where deleted.MOTCONSU_ID = DATA_W693_CRYO_ZHYRN_ZAYAV.MOTCONSU_ID
+
+delete DATA_W693_CRYOBANK_SPERMI
+from deleted, DATA_W693_CRYOBANK_SPERMI
+where deleted.MOTCONSU_ID = DATA_W693_CRYOBANK_SPERMI.MOTCONSU_ID
+
+delete DATA_W693_DANNUE_KRIOBANK
+from deleted, DATA_W693_DANNUE_KRIOBANK
+where deleted.MOTCONSU_ID = DATA_W693_DANNUE_KRIOBANK.MOTCONSU_ID
+
+delete DATA_W693_DATA_SPR_NALOG
+from deleted, DATA_W693_DATA_SPR_NALOG
+where deleted.MOTCONSU_ID = DATA_W693_DATA_SPR_NALOG.MOTCONSU_ID
+
+delete DATA_W693_DATA185
+from deleted, DATA_W693_DATA185
+where deleted.MOTCONSU_ID = DATA_W693_DATA185.MOTCONSU_ID
+
+delete DATA_W693_DATA249
+from deleted, DATA_W693_DATA249
+where deleted.MOTCONSU_ID = DATA_W693_DATA249.MOTCONSU_ID
+
+delete DATA_W693_DATA258
+from deleted, DATA_W693_DATA258
+where deleted.MOTCONSU_ID = DATA_W693_DATA258.MOTCONSU_ID
+
+delete DATA_W693_DATA259
+from deleted, DATA_W693_DATA259
+where deleted.MOTCONSU_ID = DATA_W693_DATA259.MOTCONSU_ID
+
+delete DATA_W693_DATA260
+from deleted, DATA_W693_DATA260
+where deleted.MOTCONSU_ID = DATA_W693_DATA260.MOTCONSU_ID
+
+delete DATA_W693_DATA262
+from deleted, DATA_W693_DATA262
+where deleted.MOTCONSU_ID = DATA_W693_DATA262.MOTCONSU_ID
+
+delete DATA_W693_DATA286
+from deleted, DATA_W693_DATA286
+where deleted.MOTCONSU_ID = DATA_W693_DATA286.MOTCONSU_ID
+
+delete DATA_W693_DATA287
+from deleted, DATA_W693_DATA287
+where deleted.MOTCONSU_ID = DATA_W693_DATA287.MOTCONSU_ID
+
+delete DATA_W693_DATA288
+from deleted, DATA_W693_DATA288
+where deleted.MOTCONSU_ID = DATA_W693_DATA288.MOTCONSU_ID
+
+delete DATA_W693_DATA298
+from deleted, DATA_W693_DATA298
+where deleted.MOTCONSU_ID = DATA_W693_DATA298.MOTCONSU_ID
+
+delete DATA_W693_DATA306
+from deleted, DATA_W693_DATA306
+where deleted.MOTCONSU_ID = DATA_W693_DATA306.MOTCONSU_ID
+
+delete DATA_W693_DATA311
+from deleted, DATA_W693_DATA311
+where deleted.MOTCONSU_ID = DATA_W693_DATA311.MOTCONSU_ID
+
+delete DATA_W693_DATA312
+from deleted, DATA_W693_DATA312
+where deleted.MOTCONSU_ID = DATA_W693_DATA312.MOTCONSU_ID
+
+delete DATA_W693_DATA315
+from deleted, DATA_W693_DATA315
+where deleted.MOTCONSU_ID = DATA_W693_DATA315.MOTCONSU_ID
+
+delete DATA_W693_DATA327
+from deleted, DATA_W693_DATA327
+where deleted.MOTCONSU_ID = DATA_W693_DATA327.MOTCONSU_ID
+
+delete DATA_W693_DATA334
+from deleted, DATA_W693_DATA334
+where deleted.MOTCONSU_ID = DATA_W693_DATA334.MOTCONSU_ID
+
+delete DATA_W693_DATA336
+from deleted, DATA_W693_DATA336
+where deleted.MOTCONSU_ID = DATA_W693_DATA336.MOTCONSU_ID
+
+delete DATA_W693_DATA337
+from deleted, DATA_W693_DATA337
+where deleted.MOTCONSU_ID = DATA_W693_DATA337.MOTCONSU_ID
+
+delete DATA_W693_DATA345
+from deleted, DATA_W693_DATA345
+where deleted.MOTCONSU_ID = DATA_W693_DATA345.MOTCONSU_ID
+
+delete DATA_W693_DECRET
+from deleted, DATA_W693_DECRET
+where deleted.MOTCONSU_ID = DATA_W693_DECRET.MOTCONSU_ID
+
+delete DATA_W693_DEFLORATION
+from deleted, DATA_W693_DEFLORATION
+where deleted.MOTCONSU_ID = DATA_W693_DEFLORATION.MOTCONSU_ID
+
+delete DATA_W693_DISCOUNT_BOSS
+from deleted, DATA_W693_DISCOUNT_BOSS
+where deleted.MOTCONSU_ID = DATA_W693_DISCOUNT_BOSS.MOTCONSU_ID
+
+delete DATA_W693_DISTR_CERTIFICATE
+from deleted, DATA_W693_DISTR_CERTIFICATE
+where deleted.MOTCONSU_ID = DATA_W693_DISTR_CERTIFICATE.MOTCONSU_ID
+
+delete DATA_W693_DNEVNIK_NABLUDENI
+from deleted, DATA_W693_DNEVNIK_NABLUDENI
+where deleted.MOTCONSU_ID = DATA_W693_DNEVNIK_NABLUDENI.MOTCONSU_ID
+
+delete DATA_W693_DOC_FOMS
+from deleted, DATA_W693_DOC_FOMS
+where deleted.MOTCONSU_ID = DATA_W693_DOC_FOMS.MOTCONSU_ID
+
+delete DATA_W693_DOCTORS_VACATIOT
+from deleted, DATA_W693_DOCTORS_VACATIOT
+where deleted.MOTCONSU_ID = DATA_W693_DOCTORS_VACATIOT.MOTCONSU_ID
+
+delete DATA_W693_DOPUSK
+from deleted, DATA_W693_DOPUSK
+where deleted.MOTCONSU_ID = DATA_W693_DOPUSK.MOTCONSU_ID
+
+delete DATA_W693_DOPUSK_K_DONOR
+from deleted, DATA_W693_DOPUSK_K_DONOR
+where deleted.MOTCONSU_ID = DATA_W693_DOPUSK_K_DONOR.MOTCONSU_ID
+
+delete DATA_W693_DOPUSK_K_MATERI
+from deleted, DATA_W693_DOPUSK_K_MATERI
+where deleted.MOTCONSU_ID = DATA_W693_DOPUSK_K_MATERI.MOTCONSU_ID
+
+delete DATA_W693_DOPUSK_K_PROCEDUR
+from deleted, DATA_W693_DOPUSK_K_PROCEDUR
+where deleted.MOTCONSU_ID = DATA_W693_DOPUSK_K_PROCEDUR.MOTCONSU_ID
+
+delete DATA_W693_DOPUSK_K_STARTU
+from deleted, DATA_W693_DOPUSK_K_STARTU
+where deleted.MOTCONSU_ID = DATA_W693_DOPUSK_K_STARTU.MOTCONSU_ID
+
+delete DATA_W693_DOPUSK_POREZANAL1
+from deleted, DATA_W693_DOPUSK_POREZANAL1
+where deleted.MOTCONSU_ID = DATA_W693_DOPUSK_POREZANAL1.MOTCONSU_ID
+
+delete DATA_W693_DYNAMIC_ENDOCRIN
+from deleted, DATA_W693_DYNAMIC_ENDOCRIN
+where deleted.MOTCONSU_ID = DATA_W693_DYNAMIC_ENDOCRIN.MOTCONSU_ID
+
+delete DATA_W693_DYNAMICS_ENDOC
+from deleted, DATA_W693_DYNAMICS_ENDOC
+where deleted.MOTCONSU_ID = DATA_W693_DYNAMICS_ENDOC.MOTCONSU_ID
+
+delete DATA_W693_ECHOCARDIOGRAPHY
+from deleted, DATA_W693_ECHOCARDIOGRAPHY
+where deleted.MOTCONSU_ID = DATA_W693_ECHOCARDIOGRAPHY.MOTCONSU_ID
+
+delete DATA_W693_ENDOC_THERAPY
+from deleted, DATA_W693_ENDOC_THERAPY
+where deleted.MOTCONSU_ID = DATA_W693_ENDOC_THERAPY.MOTCONSU_ID
+
+delete DATA_W693_ENDOMETR_QUESTION
+from deleted, DATA_W693_ENDOMETR_QUESTION
+where deleted.MOTCONSU_ID = DATA_W693_ENDOMETR_QUESTION.MOTCONSU_ID
+
+delete DATA_W693_GENETIC_SCREENING
+from deleted, DATA_W693_GENETIC_SCREENING
+where deleted.MOTCONSU_ID = DATA_W693_GENETIC_SCREENING.MOTCONSU_ID
+
+delete DATA_W693_GENETIK
+from deleted, DATA_W693_GENETIK
+where deleted.MOTCONSU_ID = DATA_W693_GENETIK.MOTCONSU_ID
+
+delete DATA_W693_GENETIS_ANAMNEZ
+from deleted, DATA_W693_GENETIS_ANAMNEZ
+where deleted.MOTCONSU_ID = DATA_W693_GENETIS_ANAMNEZ.MOTCONSU_ID
+
+delete DATA_W693_GINEKOLOG_OPOSNIK
+from deleted, DATA_W693_GINEKOLOG_OPOSNIK
+where deleted.MOTCONSU_ID = DATA_W693_GINEKOLOG_OPOSNIK.MOTCONSU_ID
+
+delete DATA_W693_GISTEROSKOPIYA
+from deleted, DATA_W693_GISTEROSKOPIYA
+where deleted.MOTCONSU_ID = DATA_W693_GISTEROSKOPIYA.MOTCONSU_ID
+
+delete DATA_W693_GLASS_RECIEPT
+from deleted, DATA_W693_GLASS_RECIEPT
+where deleted.MOTCONSU_ID = DATA_W693_GLASS_RECIEPT.MOTCONSU_ID
+
+delete DATA_W693_GODOVOE_OBSL
+from deleted, DATA_W693_GODOVOE_OBSL
+where deleted.MOTCONSU_ID = DATA_W693_GODOVOE_OBSL.MOTCONSU_ID
+
+delete DATA_W693_GORMONU
+from deleted, DATA_W693_GORMONU
+where deleted.MOTCONSU_ID = DATA_W693_GORMONU.MOTCONSU_ID
+
+delete DATA_W693_HTB
+from deleted, DATA_W693_HTB
+where deleted.MOTCONSU_ID = DATA_W693_HTB.MOTCONSU_ID
+
+delete DATA_W693_INFECTION_EXPRESS
+from deleted, DATA_W693_INFECTION_EXPRESS
+where deleted.MOTCONSU_ID = DATA_W693_INFECTION_EXPRESS.MOTCONSU_ID
+
+delete DATA_W693_INFO_FEO
+from deleted, DATA_W693_INFO_FEO
+where deleted.MOTCONSU_ID = DATA_W693_INFO_FEO.MOTCONSU_ID
+
+delete DATA_W693_INTIM_PLASTIC
+from deleted, DATA_W693_INTIM_PLASTIC
+where deleted.MOTCONSU_ID = DATA_W693_INTIM_PLASTIC.MOTCONSU_ID
+
+delete DATA_W693_IRA_TEST
+from deleted, DATA_W693_IRA_TEST
+where deleted.MOTCONSU_ID = DATA_W693_IRA_TEST.MOTCONSU_ID
+
+delete DATA_W693_ISHOD_BEREM_2
+from deleted, DATA_W693_ISHOD_BEREM_2
+where deleted.MOTCONSU_ID = DATA_W693_ISHOD_BEREM_2.MOTCONSU_ID
+
+delete DATA_W693_ISHOD_OPERACII
+from deleted, DATA_W693_ISHOD_OPERACII
+where deleted.MOTCONSU_ID = DATA_W693_ISHOD_OPERACII.MOTCONSU_ID
+
+delete DATA_W693_KAL
+from deleted, DATA_W693_KAL
+where deleted.MOTCONSU_ID = DATA_W693_KAL.MOTCONSU_ID
+
+delete DATA_W693_KARTA_DON_OOCIT
+from deleted, DATA_W693_KARTA_DON_OOCIT
+where deleted.MOTCONSU_ID = DATA_W693_KARTA_DON_OOCIT.MOTCONSU_ID
+
+delete DATA_W693_KARTADONSPERM
+from deleted, DATA_W693_KARTADONSPERM
+where deleted.MOTCONSU_ID = DATA_W693_KARTADONSPERM.MOTCONSU_ID
+
+delete DATA_W693_KOLPOTEST
+from deleted, DATA_W693_KOLPOTEST
+where deleted.MOTCONSU_ID = DATA_W693_KOLPOTEST.MOTCONSU_ID
+
+delete DATA_W693_KONSILIUM
+from deleted, DATA_W693_KONSILIUM
+where deleted.MOTCONSU_ID = DATA_W693_KONSILIUM.MOTCONSU_ID
+
+delete DATA_W693_KTG
+from deleted, DATA_W693_KTG
+where deleted.MOTCONSU_ID = DATA_W693_KTG.MOTCONSU_ID
+
+delete DATA_W693_LAPAROSCOPYA
+from deleted, DATA_W693_LAPAROSCOPYA
+where deleted.MOTCONSU_ID = DATA_W693_LAPAROSCOPYA.MOTCONSU_ID
+
+delete DATA_W693_LIST_SERV
+from deleted, DATA_W693_LIST_SERV
+where deleted.MOTCONSU_ID = DATA_W693_LIST_SERV.MOTCONSU_ID
+
+delete DATA_W693_LN
+from deleted, DATA_W693_LN
+where deleted.MOTCONSU_ID = DATA_W693_LN.MOTCONSU_ID
+
+delete DATA_W693_NAPR_MEDPRED
+from deleted, DATA_W693_NAPR_MEDPRED
+where deleted.MOTCONSU_ID = DATA_W693_NAPR_MEDPRED.MOTCONSU_ID
+
+delete DATA_W693_NAPR_PROC
+from deleted, DATA_W693_NAPR_PROC
+where deleted.MOTCONSU_ID = DATA_W693_NAPR_PROC.MOTCONSU_ID
+
+delete DATA_W693_NEINFORMAT_BIOMAT
+from deleted, DATA_W693_NEINFORMAT_BIOMAT
+where deleted.MOTCONSU_ID = DATA_W693_NEINFORMAT_BIOMAT.MOTCONSU_ID
+
+delete DATA_W693_OBZVON_CHZ
+from deleted, DATA_W693_OBZVON_CHZ
+where deleted.MOTCONSU_ID = DATA_W693_OBZVON_CHZ.MOTCONSU_ID
+
+delete DATA_W693_OBZVON_TERAPEVT
+from deleted, DATA_W693_OBZVON_TERAPEVT
+where deleted.MOTCONSU_ID = DATA_W693_OBZVON_TERAPEVT.MOTCONSU_ID
+
+delete DATA_W693_OBZVON_VP
+from deleted, DATA_W693_OBZVON_VP
+where deleted.MOTCONSU_ID = DATA_W693_OBZVON_VP.MOTCONSU_ID
+
+delete DATA_W693_OBZVON_VRT
+from deleted, DATA_W693_OBZVON_VRT
+where deleted.MOTCONSU_ID = DATA_W693_OBZVON_VRT.MOTCONSU_ID
+
+delete DATA_W693_OFTALMO_EXAM
+from deleted, DATA_W693_OFTALMO_EXAM
+where deleted.MOTCONSU_ID = DATA_W693_OFTALMO_EXAM.MOTCONSU_ID
+
+delete DATA_W693_OPER_ANAMNEZ
+from deleted, DATA_W693_OPER_ANAMNEZ
+where deleted.MOTCONSU_ID = DATA_W693_OPER_ANAMNEZ.MOTCONSU_ID
+
+delete DATA_W693_OSLOJNENIE
+from deleted, DATA_W693_OSLOJNENIE
+where deleted.MOTCONSU_ID = DATA_W693_OSLOJNENIE.MOTCONSU_ID
+
+delete DATA_W693_OSMOTR_AKUSHERKI
+from deleted, DATA_W693_OSMOTR_AKUSHERKI
+where deleted.MOTCONSU_ID = DATA_W693_OSMOTR_AKUSHERKI.MOTCONSU_ID
+
+delete DATA_W693_OSTATKI_PREP
+from deleted, DATA_W693_OSTATKI_PREP
+where deleted.MOTCONSU_ID = DATA_W693_OSTATKI_PREP.MOTCONSU_ID
+
+delete DATA_W693_OSTATKI_PREP_CHZ
+from deleted, DATA_W693_OSTATKI_PREP_CHZ
+where deleted.MOTCONSU_ID = DATA_W693_OSTATKI_PREP_CHZ.MOTCONSU_ID
+
+delete DATA_W693_OTMENA_PREDSTARTA
+from deleted, DATA_W693_OTMENA_PREDSTARTA
+where deleted.MOTCONSU_ID = DATA_W693_OTMENA_PREDSTARTA.MOTCONSU_ID
+
+delete DATA_W693_OTMENPROCEDUR
+from deleted, DATA_W693_OTMENPROCEDUR
+where deleted.MOTCONSU_ID = DATA_W693_OTMENPROCEDUR.MOTCONSU_ID
+
+delete DATA_W693_OTSROCHKA_PAY
+from deleted, DATA_W693_OTSROCHKA_PAY
+where deleted.MOTCONSU_ID = DATA_W693_OTSROCHKA_PAY.MOTCONSU_ID
+
+delete DATA_W693_PARSED_ANALYSIS
+from deleted, DATA_W693_PARSED_ANALYSIS
+where deleted.MOTCONSU_ID = DATA_W693_PARSED_ANALYSIS.MOTCONSU_ID
+
+delete DATA_W693_PAT_GENETIC
+from deleted, DATA_W693_PAT_GENETIC
+where deleted.MOTCONSU_ID = DATA_W693_PAT_GENETIC.MOTCONSU_ID
+
+delete DATA_W693_PATRONAG_7_DAY
+from deleted, DATA_W693_PATRONAG_7_DAY
+where deleted.MOTCONSU_ID = DATA_W693_PATRONAG_7_DAY.MOTCONSU_ID
+
+delete DATA_W693_PATRONAGH_YAVKI
+from deleted, DATA_W693_PATRONAGH_YAVKI
+where deleted.MOTCONSU_ID = DATA_W693_PATRONAGH_YAVKI.MOTCONSU_ID
+
+delete DATA_W693_PAYMENT_AFTER
+from deleted, DATA_W693_PAYMENT_AFTER
+where deleted.MOTCONSU_ID = DATA_W693_PAYMENT_AFTER.MOTCONSU_ID
+
+delete DATA_W693_PCR_EJACULATE
+from deleted, DATA_W693_PCR_EJACULATE
+where deleted.MOTCONSU_ID = DATA_W693_PCR_EJACULATE.MOTCONSU_ID
+
+delete DATA_W693_PCR_GENETIKA
+from deleted, DATA_W693_PCR_GENETIKA
+where deleted.MOTCONSU_ID = DATA_W693_PCR_GENETIKA.MOTCONSU_ID
+
+delete DATA_W693_PCR_KOZA
+from deleted, DATA_W693_PCR_KOZA
+where deleted.MOTCONSU_ID = DATA_W693_PCR_KOZA.MOTCONSU_ID
+
+delete DATA_W693_PCR_SLIZ_RTA
+from deleted, DATA_W693_PCR_SLIZ_RTA
+where deleted.MOTCONSU_ID = DATA_W693_PCR_SLIZ_RTA.MOTCONSU_ID
+
+delete DATA_W693_PCR_SMEAR
+from deleted, DATA_W693_PCR_SMEAR
+where deleted.MOTCONSU_ID = DATA_W693_PCR_SMEAR.MOTCONSU_ID
+
+delete DATA_W693_PCR_URINE
+from deleted, DATA_W693_PCR_URINE
+where deleted.MOTCONSU_ID = DATA_W693_PCR_URINE.MOTCONSU_ID
+
+delete DATA_W693_PED_PROC
+from deleted, DATA_W693_PED_PROC
+where deleted.MOTCONSU_ID = DATA_W693_PED_PROC.MOTCONSU_ID
+
+delete DATA_W693_PEDIATR_OSMOTR
+from deleted, DATA_W693_PEDIATR_OSMOTR
+where deleted.MOTCONSU_ID = DATA_W693_PEDIATR_OSMOTR.MOTCONSU_ID
+
+delete DATA_W693_PEDIATR_REFERENCE
+from deleted, DATA_W693_PEDIATR_REFERENCE
+where deleted.MOTCONSU_ID = DATA_W693_PEDIATR_REFERENCE.MOTCONSU_ID
+
+delete DATA_W693_PERINATAL_RISK
+from deleted, DATA_W693_PERINATAL_RISK
+where deleted.MOTCONSU_ID = DATA_W693_PERINATAL_RISK.MOTCONSU_ID
+
+delete DATA_W693_PGS_RODSTVENNIKI
+from deleted, DATA_W693_PGS_RODSTVENNIKI
+where deleted.MOTCONSU_ID = DATA_W693_PGS_RODSTVENNIKI.MOTCONSU_ID
+
+delete DATA_W693_PLANING_PROCEDURE
+from deleted, DATA_W693_PLANING_PROCEDURE
+where deleted.MOTCONSU_ID = DATA_W693_PLANING_PROCEDURE.MOTCONSU_ID
+
+delete DATA_W693_PLANNING_PREG
+from deleted, DATA_W693_PLANNING_PREG
+where deleted.MOTCONSU_ID = DATA_W693_PLANNING_PREG.MOTCONSU_ID
+
+delete DATA_W693_PODVEDENIE_ITOG
+from deleted, DATA_W693_PODVEDENIE_ITOG
+where deleted.MOTCONSU_ID = DATA_W693_PODVEDENIE_ITOG.MOTCONSU_ID
+
+delete DATA_W693_POKUPKA_OOCITOV
+from deleted, DATA_W693_POKUPKA_OOCITOV
+where deleted.MOTCONSU_ID = DATA_W693_POKUPKA_OOCITOV.MOTCONSU_ID
+
+delete DATA_W693_POSTORGAZM_MOCHA
+from deleted, DATA_W693_POSTORGAZM_MOCHA
+where deleted.MOTCONSU_ID = DATA_W693_POSTORGAZM_MOCHA.MOTCONSU_ID
+
+delete DATA_W693_PRCYHYRETR
+from deleted, DATA_W693_PRCYHYRETR
+where deleted.MOTCONSU_ID = DATA_W693_PRCYHYRETR.MOTCONSU_ID
+
+delete DATA_W693_PREGNANCY_LEVEL
+from deleted, DATA_W693_PREGNANCY_LEVEL
+where deleted.MOTCONSU_ID = DATA_W693_PREGNANCY_LEVEL.MOTCONSU_ID
+
+delete DATA_W693_PROCEDURES_DOP
+from deleted, DATA_W693_PROCEDURES_DOP
+where deleted.MOTCONSU_ID = DATA_W693_PROCEDURES_DOP.MOTCONSU_ID
+
+delete DATA_W693_PROTOKOL_DLT
+from deleted, DATA_W693_PROTOKOL_DLT
+where deleted.MOTCONSU_ID = DATA_W693_PROTOKOL_DLT.MOTCONSU_ID
+
+delete DATA_W693_PROTOKOL_UR_SPORA
+from deleted, DATA_W693_PROTOKOL_UR_SPORA
+where deleted.MOTCONSU_ID = DATA_W693_PROTOKOL_UR_SPORA.MOTCONSU_ID
+
+delete DATA_W693_PROTOKOL_VK
+from deleted, DATA_W693_PROTOKOL_VK
+where deleted.MOTCONSU_ID = DATA_W693_PROTOKOL_VK.MOTCONSU_ID
+
+delete DATA_W693_PROVED_VRT_MOT
+from deleted, DATA_W693_PROVED_VRT_MOT
+where deleted.MOTCONSU_ID = DATA_W693_PROVED_VRT_MOT.MOTCONSU_ID
+
+delete DATA_PREGNANCY_PARTUS
+from deleted, DATA_PREGNANCY_PARTUS
+where deleted.MOTCONSU_ID = DATA_PREGNANCY_PARTUS.MOTCONSU_ID
+
+delete DATA_PRENATAL_EXAM
+from deleted, DATA_PRENATAL_EXAM
+where deleted.MOTCONSU_ID = DATA_PRENATAL_EXAM.MOTCONSU_ID
+
+delete DATA_PREPARATION_CHILDBIRTH
+from deleted, DATA_PREPARATION_CHILDBIRTH
+where deleted.MOTCONSU_ID = DATA_PREPARATION_CHILDBIRTH.MOTCONSU_ID
+
+delete DATA_PRESCR_AND_RECOMMEND
+from deleted, DATA_PRESCR_AND_RECOMMEND
+where deleted.MOTCONSU_ID = DATA_PRESCR_AND_RECOMMEND.MOTCONSU_ID
+
+delete DATA_PRESCRIPTIONS
+from deleted, DATA_PRESCRIPTIONS
+where deleted.MOTCONSU_ID = DATA_PRESCRIPTIONS.MOTCONSU_ID
+
+delete DATA_PRIDATKI_MATKI
+from deleted, DATA_PRIDATKI_MATKI
+where deleted.MOTCONSU_ID = DATA_PRIDATKI_MATKI.MOTCONSU_ID
+
+delete DATA_PROCEDURES_PERFORM
+from deleted, DATA_PROCEDURES_PERFORM
+where deleted.MOTCONSU_ID = DATA_PROCEDURES_PERFORM.MOTCONSU_ID
+
+delete DATA_PROFOSM_DISEASE
+from deleted, DATA_PROFOSM_DISEASE
+where deleted.MOTCONSU_ID = DATA_PROFOSM_DISEASE.MOTCONSU_ID
+
+delete DATA_PROFOSM_RES_DETAILS
+from deleted, DATA_PROFOSM_RES_DETAILS
+where deleted.MOTCONSU_ID = DATA_PROFOSM_RES_DETAILS.MOTCONSU_ID
+
+delete DATA_PROFOSM_RESPATDIR
+from deleted, DATA_PROFOSM_RESPATDIR
+where deleted.MOTCONSU_ID = DATA_PROFOSM_RESPATDIR.MOTCONSU_ID
+
+delete DATA_PROSTATE_SECRETION
+from deleted, DATA_PROSTATE_SECRETION
+where deleted.MOTCONSU_ID = DATA_PROSTATE_SECRETION.MOTCONSU_ID
+
+delete DATA_REFERR_MED_SOC_COMM
+from deleted, DATA_REFERR_MED_SOC_COMM
+where deleted.MOTCONSU_ID = DATA_REFERR_MED_SOC_COMM.MOTCONSU_ID
+
+delete DATA_RESEARCH_TECHNIC
+from deleted, DATA_RESEARCH_TECHNIC
+where deleted.MOTCONSU_ID = DATA_RESEARCH_TECHNIC.MOTCONSU_ID
+
+delete DATA_RESPIRATORY_ORGANS
+from deleted, DATA_RESPIRATORY_ORGANS
+where deleted.MOTCONSU_ID = DATA_RESPIRATORY_ORGANS.MOTCONSU_ID
+
+delete DATA_SANATORIUM_SPA_CARD
+from deleted, DATA_SANATORIUM_SPA_CARD
+where deleted.MOTCONSU_ID = DATA_SANATORIUM_SPA_CARD.MOTCONSU_ID
+
+delete DATA_SATISFACT_LEVEL_FORM
+from deleted, DATA_SATISFACT_LEVEL_FORM
+where deleted.MOTCONSU_ID = DATA_SATISFACT_LEVEL_FORM.MOTCONSU_ID
+
+delete DATA_SCRAT_TEST_ALLERGENS
+from deleted, DATA_SCRAT_TEST_ALLERGENS
+where deleted.MOTCONSU_ID = DATA_SCRAT_TEST_ALLERGENS.MOTCONSU_ID
+
+delete DATA_SCRATCH_TEST_HEADING
+from deleted, DATA_SCRATCH_TEST_HEADING
+where deleted.MOTCONSU_ID = DATA_SCRATCH_TEST_HEADING.MOTCONSU_ID
+
+delete DATA_SERVICE_CALCULATION
+from deleted, DATA_SERVICE_CALCULATION
+where deleted.MOTCONSU_ID = DATA_SERVICE_CALCULATION.MOTCONSU_ID
+
+delete DATA_SKIN_NAILS_HAIR
+from deleted, DATA_SKIN_NAILS_HAIR
+where deleted.MOTCONSU_ID = DATA_SKIN_NAILS_HAIR.MOTCONSU_ID
+
+delete DATA_SPEECH_THERAP_EXAM
+from deleted, DATA_SPEECH_THERAP_EXAM
+where deleted.MOTCONSU_ID = DATA_SPEECH_THERAP_EXAM.MOTCONSU_ID
+
+delete DATA_SPERMOGRAM
+from deleted, DATA_SPERMOGRAM
+where deleted.MOTCONSU_ID = DATA_SPERMOGRAM.MOTCONSU_ID
+
+delete DATA_SPINAL_EPIDURAL_ANES
+from deleted, DATA_SPINAL_EPIDURAL_ANES
+where deleted.MOTCONSU_ID = DATA_SPINAL_EPIDURAL_ANES.MOTCONSU_ID
+
+delete DATA_STAGE_EPICRISIS
+from deleted, DATA_STAGE_EPICRISIS
+where deleted.MOTCONSU_ID = DATA_STAGE_EPICRISIS.MOTCONSU_ID
+
+delete DATA_STAT_COUPON
+from deleted, DATA_STAT_COUPON
+where deleted.MOTCONSU_ID = DATA_STAT_COUPON.MOTCONSU_ID
+
+delete DATA_STATUS_PRAESENS
+from deleted, DATA_STATUS_PRAESENS
+where deleted.MOTCONSU_ID = DATA_STATUS_PRAESENS.MOTCONSU_ID
+
+delete DATA_STUDENT_SERTIFICATES
+from deleted, DATA_STUDENT_SERTIFICATES
+where deleted.MOTCONSU_ID = DATA_STUDENT_SERTIFICATES.MOTCONSU_ID
+
+delete DATA_STUFF
+from deleted, DATA_STUFF
+where deleted.MOTCONSU_ID = DATA_STUFF.MOTCONSU_ID
+
+delete DATA_SURG_CONSULT_JOINTS
+from deleted, DATA_SURG_CONSULT_JOINTS
+where deleted.MOTCONSU_ID = DATA_SURG_CONSULT_JOINTS.MOTCONSU_ID
+
+delete DATA_SURG_EXAM_MAM_GLANDS
+from deleted, DATA_SURG_EXAM_MAM_GLANDS
+where deleted.MOTCONSU_ID = DATA_SURG_EXAM_MAM_GLANDS.MOTCONSU_ID
+
+delete DATA_SURGEON_EXAM
+from deleted, DATA_SURGEON_EXAM
+where deleted.MOTCONSU_ID = DATA_SURGEON_EXAM.MOTCONSU_ID
+
+delete DATA_SURGICAL_MANIPULAT
+from deleted, DATA_SURGICAL_MANIPULAT
+where deleted.MOTCONSU_ID = DATA_SURGICAL_MANIPULAT.MOTCONSU_ID
+
+delete DATA_SURGICAL_OPER
+from deleted, DATA_SURGICAL_OPER
+where deleted.MOTCONSU_ID = DATA_SURGICAL_OPER.MOTCONSU_ID
+
+delete DATA_SURGIKAL_BRIGADE
+from deleted, DATA_SURGIKAL_BRIGADE
+where deleted.MOTCONSU_ID = DATA_SURGIKAL_BRIGADE.MOTCONSU_ID
+
+delete DATA_TEETH_MAP
+from deleted, DATA_TEETH_MAP
+where deleted.MOTCONSU_ID = DATA_TEETH_MAP.MOTCONSU_ID
+
+delete DATA_TELO_MATKI
+from deleted, DATA_TELO_MATKI
+where deleted.MOTCONSU_ID = DATA_TELO_MATKI.MOTCONSU_ID
+
+delete DATA_TRAFF_ACCID_NOTIFIC
+from deleted, DATA_TRAFF_ACCID_NOTIFIC
+where deleted.MOTCONSU_ID = DATA_TRAFF_ACCID_NOTIFIC.MOTCONSU_ID
+
+delete DATA_TRANSESOPHELECTROEX
+from deleted, DATA_TRANSESOPHELECTROEX
+where deleted.MOTCONSU_ID = DATA_TRANSESOPHELECTROEX.MOTCONSU_ID
+
+delete DATA_PHONE_MESSAGES
+from deleted, DATA_PHONE_MESSAGES
+where deleted.MOTCONSU_ID = DATA_PHONE_MESSAGES.MOTCONSU_ID
+
+delete DATA_PHYSIOTHERAPY
+from deleted, DATA_PHYSIOTHERAPY
+where deleted.MOTCONSU_ID = DATA_PHYSIOTHERAPY.MOTCONSU_ID
+
+delete DATA_PMT_ABNORM_JOINT_MOBIL
+from deleted, DATA_PMT_ABNORM_JOINT_MOBIL
+where deleted.MOTCONSU_ID = DATA_PMT_ABNORM_JOINT_MOBIL.MOTCONSU_ID
+
+delete DATA_PMT_ANTIBIOT
+from deleted, DATA_PMT_ANTIBIOT
+where deleted.MOTCONSU_ID = DATA_PMT_ANTIBIOT.MOTCONSU_ID
+
+delete DATA_PMT_APACHE_CALC
+from deleted, DATA_PMT_APACHE_CALC
+where deleted.MOTCONSU_ID = DATA_PMT_APACHE_CALC.MOTCONSU_ID
+
+delete DATA_PMT_ART_BIOPSIA_ENDOM
+from deleted, DATA_PMT_ART_BIOPSIA_ENDOM
+where deleted.MOTCONSU_ID = DATA_PMT_ART_BIOPSIA_ENDOM.MOTCONSU_ID
+
+delete DATA_PMT_ART_CYCLE
+from deleted, DATA_PMT_ART_CYCLE
+where deleted.MOTCONSU_ID = DATA_PMT_ART_CYCLE.MOTCONSU_ID
+
+delete DATA_PMT_ART_HORM_TREAT
+from deleted, DATA_PMT_ART_HORM_TREAT
+where deleted.MOTCONSU_ID = DATA_PMT_ART_HORM_TREAT.MOTCONSU_ID
+
+delete DATA_PMT_ART_INFERT_ANAM
+from deleted, DATA_PMT_ART_INFERT_ANAM
+where deleted.MOTCONSU_ID = DATA_PMT_ART_INFERT_ANAM.MOTCONSU_ID
+
+delete DATA_PMT_ART_OVARIA
+from deleted, DATA_PMT_ART_OVARIA
+where deleted.MOTCONSU_ID = DATA_PMT_ART_OVARIA.MOTCONSU_ID
+
+delete DATA_PMT_ART_PRESCRIP
+from deleted, DATA_PMT_ART_PRESCRIP
+where deleted.MOTCONSU_ID = DATA_PMT_ART_PRESCRIP.SSYLKA_NA_SOBYTIE
+
+delete DATA_PMT_ART_PRESCRIP
+from deleted, DATA_PMT_ART_PRESCRIP
+where deleted.MOTCONSU_ID = DATA_PMT_ART_PRESCRIP.SSYLKA_NA_ZAPIS_
+
+delete DATA_PMT_ART_SPERMOGRAM
+from deleted, DATA_PMT_ART_SPERMOGRAM
+where deleted.MOTCONSU_ID = DATA_PMT_ART_SPERMOGRAM.MOTCONSU_ID
+
+delete DATA_PMT_ART_SPOUSE
+from deleted, DATA_PMT_ART_SPOUSE
+where deleted.MOTCONSU_ID = DATA_PMT_ART_SPOUSE.MOTCONSU_ID
+
+delete DATA_PMT_ART_SURGICAL_TREAT
+from deleted, DATA_PMT_ART_SURGICAL_TREAT
+where deleted.MOTCONSU_ID = DATA_PMT_ART_SURGICAL_TREAT.MOTCONSU_ID
+
+delete DATA_PMT_ART_SURR_MOTHER
+from deleted, DATA_PMT_ART_SURR_MOTHER
+where deleted.MOTCONSU_ID = DATA_PMT_ART_SURR_MOTHER.MOTCONSU_ID
+
+delete DATA_PMT_ART_TRANSFER_CATH
+from deleted, DATA_PMT_ART_TRANSFER_CATH
+where deleted.MOTCONSU_ID = DATA_PMT_ART_TRANSFER_CATH.MOTCONSU_ID
+
+delete DATA_PMT_CRANIAL_EXAM
+from deleted, DATA_PMT_CRANIAL_EXAM
+where deleted.MOTCONSU_ID = DATA_PMT_CRANIAL_EXAM.MOTCONSU_ID
+
+delete DATA_PMT_DONOR_CARD
+from deleted, DATA_PMT_DONOR_CARD
+where deleted.MOTCONSU_ID = DATA_PMT_DONOR_CARD.MOTCONSU_ID
+
+delete DATA_PMT_ISS_RTS_TRISS_CALC
+from deleted, DATA_PMT_ISS_RTS_TRISS_CALC
+where deleted.MOTCONSU_ID = DATA_PMT_ISS_RTS_TRISS_CALC.MOTCONSU_ID
+
+delete DATA_PMT_PAST_ILLNESSES
+from deleted, DATA_PMT_PAST_ILLNESSES
+where deleted.MOTCONSU_ID = DATA_PMT_PAST_ILLNESSES.MOTCONSU_ID
+
+delete DATA_PMT_PSY_INSPECTION
+from deleted, DATA_PMT_PSY_INSPECTION
+where deleted.MOTCONSU_ID = DATA_PMT_PSY_INSPECTION.MOTCONSU_ID
+
+delete DATA_PMT_PSY_TESTS
+from deleted, DATA_PMT_PSY_TESTS
+where deleted.MOTCONSU_ID = DATA_PMT_PSY_TESTS.MOTCONSU_ID
+
+delete DATA_PMT_PULMONOLOG_ASTHMA
+from deleted, DATA_PMT_PULMONOLOG_ASTHMA
+where deleted.MOTCONSU_ID = DATA_PMT_PULMONOLOG_ASTHMA.MOTCONSU_ID
+
+delete DATA_PMT_PULMONOLOG_COPD
+from deleted, DATA_PMT_PULMONOLOG_COPD
+where deleted.MOTCONSU_ID = DATA_PMT_PULMONOLOG_COPD.MOTCONSU_ID
+
+delete DATA_PMT_SPINAL_FLUID
+from deleted, DATA_PMT_SPINAL_FLUID
+where deleted.MOTCONSU_ID = DATA_PMT_SPINAL_FLUID.MOTCONSU_ID
+
+delete DATA_PMT_SPORT_ANAMNESIS_C
+from deleted, DATA_PMT_SPORT_ANAMNESIS_C
+where deleted.MOTCONSU_ID = DATA_PMT_SPORT_ANAMNESIS_C.MOTCONSU_ID
+
+delete DATA_PMT_TEST_PWC170
+from deleted, DATA_PMT_TEST_PWC170
+where deleted.MOTCONSU_ID = DATA_PMT_TEST_PWC170.MOTCONSU_ID
+
+delete DATA_PMT_TR_PLAN_CONCLUSION
+from deleted, DATA_PMT_TR_PLAN_CONCLUSION
+where deleted.MOTCONSU_ID = DATA_PMT_TR_PLAN_CONCLUSION.MOTCONSU_ID
+
+delete DATA_PMT_TRANSP_COM_PROT
+from deleted, DATA_PMT_TRANSP_COM_PROT
+where deleted.MOTCONSU_ID = DATA_PMT_TRANSP_COM_PROT.MOTCONSU_ID
+
+delete DATA_PMT_TRANSP_CONCLUSION
+from deleted, DATA_PMT_TRANSP_CONCLUSION
+where deleted.MOTCONSU_ID = DATA_PMT_TRANSP_CONCLUSION.MOTCONSU_ID
+
+delete DATA_PMT_US_ABD_AORTA
+from deleted, DATA_PMT_US_ABD_AORTA
+where deleted.MOTCONSU_ID = DATA_PMT_US_ABD_AORTA.MOTCONSU_ID
+
+delete DATA_PMT_US_ABD_CAV_L_NODES
+from deleted, DATA_PMT_US_ABD_CAV_L_NODES
+where deleted.MOTCONSU_ID = DATA_PMT_US_ABD_CAV_L_NODES.MOTCONSU_ID
+
+delete DATA_PMT_US_BILE_DUCTULES
+from deleted, DATA_PMT_US_BILE_DUCTULES
+where deleted.MOTCONSU_ID = DATA_PMT_US_BILE_DUCTULES.MOTCONSU_ID
+
+delete DATA_PMT_US_GALL_CHANG
+from deleted, DATA_PMT_US_GALL_CHANG
+where deleted.MOTCONSU_ID = DATA_PMT_US_GALL_CHANG.MOTCONSU_ID
+
+delete DATA_PMT_US_LOC_LYMPGH_NODES
+from deleted, DATA_PMT_US_LOC_LYMPGH_NODES
+where deleted.MOTCONSU_ID = DATA_PMT_US_LOC_LYMPGH_NODES.MOTCONSU_ID
+
+delete DATA_PMT_US_LOW_EXTREM_VEINS
+from deleted, DATA_PMT_US_LOW_EXTREM_VEINS
+where deleted.MOTCONSU_ID = DATA_PMT_US_LOW_EXTREM_VEINS.MOTCONSU_ID
+
+delete DATA_PMT_VISCERAL_EXAM
+from deleted, DATA_PMT_VISCERAL_EXAM
+where deleted.MOTCONSU_ID = DATA_PMT_VISCERAL_EXAM.MOTCONSU_ID
+
+delete DATA_POSTNATAL_EXAM
+from deleted, DATA_POSTNATAL_EXAM
+where deleted.MOTCONSU_ID = DATA_POSTNATAL_EXAM.MOTCONSU_ID
+
+delete DATA_PREGNANCY_COUNT
+from deleted, DATA_PREGNANCY_COUNT
+where deleted.MOTCONSU_ID = DATA_PREGNANCY_COUNT.MOTCONSU_ID
+
+delete DATA_OBZVON_LAB
+from deleted, DATA_OBZVON_LAB
+where deleted.MOTCONSU_ID = DATA_OBZVON_LAB.MOTCONSU_ID
+
+delete DATA_OPER_COMPLICATIONS
+from deleted, DATA_OPER_COMPLICATIONS
+where deleted.MOTCONSU_ID = DATA_OPER_COMPLICATIONS.MOTCONSU_ID
+
+delete DATA_OPER_PAT_CONSUL_PROT
+from deleted, DATA_OPER_PAT_CONSUL_PROT
+where deleted.MOTCONSU_ID = DATA_OPER_PAT_CONSUL_PROT.MOTCONSU_ID
+
+delete DATA_OPERATION_DISCHARGE
+from deleted, DATA_OPERATION_DISCHARGE
+where deleted.MOTCONSU_ID = DATA_OPERATION_DISCHARGE.MOTCONSU_ID
+
+delete DATA_OPERATIONS_F_066U_03
+from deleted, DATA_OPERATIONS_F_066U_03
+where deleted.MOTCONSU_ID = DATA_OPERATIONS_F_066U_03.MOTCONSU_ID
+
+delete DATA_OPHTAL_PSYCHOPHYS_EX
+from deleted, DATA_OPHTAL_PSYCHOPHYS_EX
+where deleted.MOTCONSU_ID = DATA_OPHTAL_PSYCHOPHYS_EX.MOTCONSU_ID
+
+delete DATA_OPHTALMOL_REFRACTOM
+from deleted, DATA_OPHTALMOL_REFRACTOM
+where deleted.MOTCONSU_ID = DATA_OPHTALMOL_REFRACTOM.MOTCONSU_ID
+
+delete DATA_OPHTHALMOLOG_GLASSES
+from deleted, DATA_OPHTHALMOLOG_GLASSES
+where deleted.MOTCONSU_ID = DATA_OPHTHALMOLOG_GLASSES.MOTCONSU_ID
+
+delete DATA_OPHTHALMOLOG_SURGERY
+from deleted, DATA_OPHTHALMOLOG_SURGERY
+where deleted.MOTCONSU_ID = DATA_OPHTHALMOLOG_SURGERY.MOTCONSU_ID
+
+delete DATA_OPHTHALMOLOGIST_DIAG
+from deleted, DATA_OPHTHALMOLOGIST_DIAG
+where deleted.MOTCONSU_ID = DATA_OPHTHALMOLOGIST_DIAG.MOTCONSU_ID
+
+delete DATA_OPHTHALMOLOGIST_EXAM
+from deleted, DATA_OPHTHALMOLOGIST_EXAM
+where deleted.MOTCONSU_ID = DATA_OPHTHALMOLOGIST_EXAM.MOTCONSU_ID
+
+delete DATA_OTOLARYNGOLOG_STATUS
+from deleted, DATA_OTOLARYNGOLOG_STATUS
+where deleted.MOTCONSU_ID = DATA_OTOLARYNGOLOG_STATUS.MOTCONSU_ID
+
+delete DATA_OTOLARYNGOLOGY
+from deleted, DATA_OTOLARYNGOLOGY
+where deleted.MOTCONSU_ID = DATA_OTOLARYNGOLOGY.MOTCONSU_ID
+
+delete DATA_PAIN_SCALE
+from deleted, DATA_PAIN_SCALE
+where deleted.MOTCONSU_ID = DATA_PAIN_SCALE.MOTCONSU_ID
+
+delete DATA_PARTUS_PROTOCOL
+from deleted, DATA_PARTUS_PROTOCOL
+where deleted.MOTCONSU_ID = DATA_PARTUS_PROTOCOL.MOTCONSU_ID
+
+delete DATA_PAT_TEMPERAT_SHEET
+from deleted, DATA_PAT_TEMPERAT_SHEET
+where deleted.MOTCONSU_ID = DATA_PAT_TEMPERAT_SHEET.MOTCONSU_ID
+
+delete DATA_PAT_TRANSF_F_066U_02
+from deleted, DATA_PAT_TRANSF_F_066U_02
+where deleted.MOTCONSU_ID = DATA_PAT_TRANSF_F_066U_02.MOTCONSU_ID
+
+delete DATA_PATDIREC
+from deleted, DATA_PATDIREC
+where deleted.MOTCONSU_ID = DATA_PATDIREC.MOTCONSU_ID
+
+delete DATA_PATIENT_DYNAM_INDEX
+from deleted, DATA_PATIENT_DYNAM_INDEX
+where deleted.MOTCONSU_ID = DATA_PATIENT_DYNAM_INDEX.MOTCONSU_ID
+
+delete DATA_PATIENT_REGISTRATION
+from deleted, DATA_PATIENT_REGISTRATION
+where deleted.MOTCONSU_ID = DATA_PATIENT_REGISTRATION.MOTCONSU_ID
+
+delete DATA_PATOMORPHOLOGIC_EXAM
+from deleted, DATA_PATOMORPHOLOGIC_EXAM
+where deleted.MOTCONSU_ID = DATA_PATOMORPHOLOGIC_EXAM.MOTCONSU_ID
+
+delete DATA_PEDIATR_PATRONAGE
+from deleted, DATA_PEDIATR_PATRONAGE
+where deleted.MOTCONSU_ID = DATA_PEDIATR_PATRONAGE.MOTCONSU_ID
+
+delete DATA_PERFUSION_CONSUMPT
+from deleted, DATA_PERFUSION_CONSUMPT
+where deleted.MOTCONSU_ID = DATA_PERFUSION_CONSUMPT.MOTCONSU_ID
+
+delete DATA_PERFUSION_PROTOCOL
+from deleted, DATA_PERFUSION_PROTOCOL
+where deleted.MOTCONSU_ID = DATA_PERFUSION_PROTOCOL.MOTCONSU_ID
+
+delete DATA_INSTRUMENTAL_DIAGNOS
+from deleted, DATA_INSTRUMENTAL_DIAGNOS
+where deleted.MOTCONSU_ID = DATA_INSTRUMENTAL_DIAGNOS.MOTCONSU_ID
+
+delete DATA_INSTRUMENTS
+from deleted, DATA_INSTRUMENTS
+where deleted.MOTCONSU_ID = DATA_INSTRUMENTS.MOTCONSU_ID
+
+delete DATA_INTRAVENOUS_ANESTHESIA
+from deleted, DATA_INTRAVENOUS_ANESTHESIA
+where deleted.MOTCONSU_ID = DATA_INTRAVENOUS_ANESTHESIA.MOTCONSU_ID
+
+delete DATA_LEISHMANIA_EXAM
+from deleted, DATA_LEISHMANIA_EXAM
+where deleted.MOTCONSU_ID = DATA_LEISHMANIA_EXAM.MOTCONSU_ID
+
+delete DATA_LFK_PROCEDURE_RESULTS
+from deleted, DATA_LFK_PROCEDURE_RESULTS
+where deleted.MOTCONSU_ID = DATA_LFK_PROCEDURE_RESULTS.MOTCONSU_ID
+
+delete DATA_LIFE_ANAMNESIS
+from deleted, DATA_LIFE_ANAMNESIS
+where deleted.MOTCONSU_ID = DATA_LIFE_ANAMNESIS.MOTCONSU_ID
+
+delete DATA_LOCAL_ANESTHESIA
+from deleted, DATA_LOCAL_ANESTHESIA
+where deleted.MOTCONSU_ID = DATA_LOCAL_ANESTHESIA.MOTCONSU_ID
+
+delete DATA_LOCOMOTORY_EXAMINATION
+from deleted, DATA_LOCOMOTORY_EXAMINATION
+where deleted.MOTCONSU_ID = DATA_LOCOMOTORY_EXAMINATION.MOTCONSU_ID
+
+delete DATA_MAMMOLOG_EXAM
+from deleted, DATA_MAMMOLOG_EXAM
+where deleted.MOTCONSU_ID = DATA_MAMMOLOG_EXAM.MOTCONSU_ID
+
+delete DATA_MANT_SCHICK_TEST
+from deleted, DATA_MANT_SCHICK_TEST
+where deleted.MOTCONSU_ID = DATA_MANT_SCHICK_TEST.MOTCONSU_ID
+
+delete DATA_MANT_SCHICK_TESTS
+from deleted, DATA_MANT_SCHICK_TESTS
+where deleted.MOTCONSU_ID = DATA_MANT_SCHICK_TESTS.MOTCONSU_ID
+
+delete DATA_MANUAL_THERAPY
+from deleted, DATA_MANUAL_THERAPY
+where deleted.MOTCONSU_ID = DATA_MANUAL_THERAPY.MOTCONSU_ID
+
+delete DATA_MARR_PUNCTATE_ANALYS
+from deleted, DATA_MARR_PUNCTATE_ANALYS
+where deleted.MOTCONSU_ID = DATA_MARR_PUNCTATE_ANALYS.MOTCONSU_ID
+
+delete DATA_MEDEXAM_DIAGNOSES
+from deleted, DATA_MEDEXAM_DIAGNOSES
+where deleted.MOTCONSU_ID = DATA_MEDEXAM_DIAGNOSES.MOTCONSU_ID
+
+delete DATA_MEDEXAM_FACTORS
+from deleted, DATA_MEDEXAM_FACTORS
+where deleted.MOTCONSU_ID = DATA_MEDEXAM_FACTORS.MOTCONSU_ID
+
+delete DATA_MEDEXAM_MEROPRIATIA
+from deleted, DATA_MEDEXAM_MEROPRIATIA
+where deleted.MOTCONSU_ID = DATA_MEDEXAM_MEROPRIATIA.MOTCONSU_ID
+
+delete DATA_MEDICAL_CHECK_UP
+from deleted, DATA_MEDICAL_CHECK_UP
+where deleted.MOTCONSU_ID = DATA_MEDICAL_CHECK_UP.MOTCONSU_ID
+
+delete DATA_MOTCONSU_BILLDET
+from deleted, DATA_MOTCONSU_BILLDET
+where deleted.MOTCONSU_ID = DATA_MOTCONSU_BILLDET.MOTCONSU_ID
+
+delete DATA_MR_EXAM
+from deleted, DATA_MR_EXAM
+where deleted.MOTCONSU_ID = DATA_MR_EXAM.MOTCONSU_ID
+
+delete DATA_MR_EXAM_IMAGE
+from deleted, DATA_MR_EXAM_IMAGE
+where deleted.MOTCONSU_ID = DATA_MR_EXAM_IMAGE.MOTCONSU_ID
+
+delete DATA_MYCOSIS_AGENTS_IDENT
+from deleted, DATA_MYCOSIS_AGENTS_IDENT
+where deleted.MOTCONSU_ID = DATA_MYCOSIS_AGENTS_IDENT.MOTCONSU_ID
+
+delete DATA_NEER_CRITERIA_SCALE
+from deleted, DATA_NEER_CRITERIA_SCALE
+where deleted.MOTCONSU_ID = DATA_NEER_CRITERIA_SCALE.MOTCONSU_ID
+
+delete DATA_NEURO_DETAIL_EXAM
+from deleted, DATA_NEURO_DETAIL_EXAM
+where deleted.MOTCONSU_ID = DATA_NEURO_DETAIL_EXAM.MOTCONSU_ID
+
+delete DATA_NEURO_DIAGN_NBORN
+from deleted, DATA_NEURO_DIAGN_NBORN
+where deleted.MOTCONSU_ID = DATA_NEURO_DIAGN_NBORN.MOTCONSU_ID
+
+delete DATA_NEURO_SCALES
+from deleted, DATA_NEURO_SCALES
+where deleted.MOTCONSU_ID = DATA_NEURO_SCALES.MOTCONSU_ID
+
+delete DATA_NEUROLOGIC_STATUS
+from deleted, DATA_NEUROLOGIC_STATUS
+where deleted.MOTCONSU_ID = DATA_NEUROLOGIC_STATUS.MOTCONSU_ID
+
+delete DATA_NEUROSURGEON_EXAM
+from deleted, DATA_NEUROSURGEON_EXAM
+where deleted.MOTCONSU_ID = DATA_NEUROSURGEON_EXAM.MOTCONSU_ID
+
+delete DATA_NEWBORN
+from deleted, DATA_NEWBORN
+where deleted.MOTCONSU_ID = DATA_NEWBORN.MOTCONSU_ID
+
+delete DATA_NEWBORN_FIRST_EXAM
+from deleted, DATA_NEWBORN_FIRST_EXAM
+where deleted.MOTCONSU_ID = DATA_NEWBORN_FIRST_EXAM.MOTCONSU_ID
+
+delete DATA_ART_DONOR_FORM
+from deleted, DATA_ART_DONOR_FORM
+where deleted.MOTCONSU_ID = DATA_ART_DONOR_FORM.MOTCONSU_ID
+
+delete DATA_ART_DONOR_OOCYTE
+from deleted, DATA_ART_DONOR_OOCYTE
+where deleted.MOTCONSU_ID = DATA_ART_DONOR_OOCYTE.MOTCONSU_ID
+
+delete DATA_ART_DONOR_SPERM
+from deleted, DATA_ART_DONOR_SPERM
+where deleted.MOTCONSU_ID = DATA_ART_DONOR_SPERM.MOTCONSU_ID
+
+delete DATA_ART_ECTOPIC_PREGN
+from deleted, DATA_ART_ECTOPIC_PREGN
+where deleted.MOTCONSU_ID = DATA_ART_ECTOPIC_PREGN.MOTCONSU_ID
+
+delete DATA_ART_EF_IN_ANAMNESIS
+from deleted, DATA_ART_EF_IN_ANAMNESIS
+where deleted.MOTCONSU_ID = DATA_ART_EF_IN_ANAMNESIS.MOTCONSU_ID
+
+delete DATA_ART_GSG_V_OSMOTRE
+from deleted, DATA_ART_GSG_V_OSMOTRE
+where deleted.MOTCONSU_ID = DATA_ART_GSG_V_OSMOTRE.MOTCONSU_ID
+
+delete DATA_ART_GYN_EXAM_INFECT
+from deleted, DATA_ART_GYN_EXAM_INFECT
+where deleted.MOTCONSU_ID = DATA_ART_GYN_EXAM_INFECT.MOTCONSU_ID
+
+delete DATA_ART_HYSTEROSALPING
+from deleted, DATA_ART_HYSTEROSALPING
+where deleted.MOTCONSU_ID = DATA_ART_HYSTEROSALPING.MOTCONSU_ID
+
+delete DATA_ART_HYSTEROSCOPY
+from deleted, DATA_ART_HYSTEROSCOPY
+where deleted.MOTCONSU_ID = DATA_ART_HYSTEROSCOPY.MOTCONSU_ID
+
+delete DATA_ART_INFERTILITY_HIST
+from deleted, DATA_ART_INFERTILITY_HIST
+where deleted.MOTCONSU_ID = DATA_ART_INFERTILITY_HIST.MOTCONSU_ID
+
+delete DATA_ART_INSEMIN_PROTOCOL
+from deleted, DATA_ART_INSEMIN_PROTOCOL
+where deleted.MOTCONSU_ID = DATA_ART_INSEMIN_PROTOCOL.MOTCONSU_ID
+
+delete DATA_ART_PLAN_THERAPY
+from deleted, DATA_ART_PLAN_THERAPY
+where deleted.MOTCONSU_ID = DATA_ART_PLAN_THERAPY.MOTCONSU_ID
+
+delete DATA_ART_PUNCTION
+from deleted, DATA_ART_PUNCTION
+where deleted.MOTCONSU_ID = DATA_ART_PUNCTION.MOTCONSU_ID
+
+delete DATA_ART_PUNCTION_PROTOCOL
+from deleted, DATA_ART_PUNCTION_PROTOCOL
+where deleted.MOTCONSU_ID = DATA_ART_PUNCTION_PROTOCOL.MOTCONSU_ID
+
+delete DATA_ART_SPERM_DONOR_SURV
+from deleted, DATA_ART_SPERM_DONOR_SURV
+where deleted.MOTCONSU_ID = DATA_ART_SPERM_DONOR_SURV.MOTCONSU_ID
+
+delete DATA_ART_SUM_OF_CULTIVATION
+from deleted, DATA_ART_SUM_OF_CULTIVATION
+where deleted.MOTCONSU_ID = DATA_ART_SUM_OF_CULTIVATION.MOTCONSU_ID
+
+delete DATA_315U
+from deleted, DATA_315U
+where deleted.MOTCONSU_ID = DATA_315U.MOTCONSU_ID
+
+delete DATA_ACTIONS
+from deleted, DATA_ACTIONS
+where deleted.MOTCONSU_ID = DATA_ACTIONS.MOTCONSU_ID
+
+delete DATA_ADDITIONAL_FOOD
+from deleted, DATA_ADDITIONAL_FOOD
+where deleted.MOTCONSU_ID = DATA_ADDITIONAL_FOOD.MOTCONSU_ID
+
+delete DATA_AMBULAT_PATIENT_COUPON
+from deleted, DATA_AMBULAT_PATIENT_COUPON
+where deleted.MOTCONSU_ID = DATA_AMBULAT_PATIENT_COUPON.MOTCONSU_ID
+
+delete DATA_ANAESTH_PRELIM_EXAM
+from deleted, DATA_ANAESTH_PRELIM_EXAM
+where deleted.MOTCONSU_ID = DATA_ANAESTH_PRELIM_EXAM.MOTCONSU_ID
+
+delete DATA_ANAESTHESIA_FORM
+from deleted, DATA_ANAESTHESIA_FORM
+where deleted.MOTCONSU_ID = DATA_ANAESTHESIA_FORM.MOTCONSU_ID
+
+delete DATA_ANAESTHESIA_INDICAT
+from deleted, DATA_ANAESTHESIA_INDICAT
+where deleted.MOTCONSU_ID = DATA_ANAESTHESIA_INDICAT.MOTCONSU_ID
+
+delete DATA_ANAESTHESIA_PROTOCOL
+from deleted, DATA_ANAESTHESIA_PROTOCOL
+where deleted.MOTCONSU_ID = DATA_ANAESTHESIA_PROTOCOL.MOTCONSU_ID
+
+delete DATA_ANAESTHETIC_FORM
+from deleted, DATA_ANAESTHETIC_FORM
+where deleted.MOTCONSU_ID = DATA_ANAESTHETIC_FORM.MOTCONSU_ID
+
+delete DATA_ANAESTHETIST_EXAM
+from deleted, DATA_ANAESTHETIST_EXAM
+where deleted.MOTCONSU_ID = DATA_ANAESTHETIST_EXAM.MOTCONSU_ID
+
+delete DATA_ANESTH_PROT_ANNEX1
+from deleted, DATA_ANESTH_PROT_ANNEX1
+where deleted.MOTCONSU_ID = DATA_ANESTH_PROT_ANNEX1.MOTCONSU_ID
+
+delete DATA_ANESTHESIA
+from deleted, DATA_ANESTHESIA
+where deleted.MOTCONSU_ID = DATA_ANESTHESIA.MOTCONSU_ID
+
+delete DATA_ANESTHESIA_PROTOCOL
+from deleted, DATA_ANESTHESIA_PROTOCOL
+where deleted.MOTCONSU_ID = DATA_ANESTHESIA_PROTOCOL.MOTCONSU_ID
+
+delete DATA_ANGIOGRAPHY_ACCESS
+from deleted, DATA_ANGIOGRAPHY_ACCESS
+where deleted.MOTCONSU_ID = DATA_ANGIOGRAPHY_ACCESS.MOTCONSU_ID
+
+delete DATA_ANTI_BACT_A_BODIES
+from deleted, DATA_ANTI_BACT_A_BODIES
+where deleted.MOTCONSU_ID = DATA_ANTI_BACT_A_BODIES.MOTCONSU_ID
+
+delete DATA_ANTIRAB_PATIENT_REC
+from deleted, DATA_ANTIRAB_PATIENT_REC
+where deleted.MOTCONSU_ID = DATA_ANTIRAB_PATIENT_REC.MOTCONSU_ID
+
+delete DATA_APPENDECTOMY
+from deleted, DATA_APPENDECTOMY
+where deleted.MOTCONSU_ID = DATA_APPENDECTOMY.MOTCONSU_ID
+
+delete DATA_ART_ABORT_IN_ANAMN
+from deleted, DATA_ART_ABORT_IN_ANAMN
+where deleted.MOTCONSU_ID = DATA_ART_ABORT_IN_ANAMN.MOTCONSU_ID
+
+delete DATA_ART_BIRTH_IN_ANAMN
+from deleted, DATA_ART_BIRTH_IN_ANAMN
+where deleted.MOTCONSU_ID = DATA_ART_BIRTH_IN_ANAMN.MOTCONSU_ID
+
+delete DATA_ART_CRYOCONS_STAGES
+from deleted, DATA_ART_CRYOCONS_STAGES
+where deleted.MOTCONSU_ID = DATA_ART_CRYOCONS_STAGES.MOTCONSU_ID
+
+delete DATA_ART_CRYOSPERM_STAGES
+from deleted, DATA_ART_CRYOSPERM_STAGES
+where deleted.MOTCONSU_ID = DATA_ART_CRYOSPERM_STAGES.MOTCONSU_ID
+
+delete DATA_ART_CULTIVATION
+from deleted, DATA_ART_CULTIVATION
+where deleted.MOTCONSU_ID = DATA_ART_CULTIVATION.MOTCONSU_ID
+
+delete DATA_ART_CULTIVATION_PROT
+from deleted, DATA_ART_CULTIVATION_PROT
+where deleted.MOTCONSU_ID = DATA_ART_CULTIVATION_PROT.MOTCONSU_ID
+
+delete DATA_DISPENSARY_CARD
+from deleted, DATA_DISPENSARY_CARD
+where deleted.MOTCONSU_ID = DATA_DISPENSARY_CARD.MOTCONSU_ID
+
+delete DATA_DOCTOR_IN_CHARGE
+from deleted, DATA_DOCTOR_IN_CHARGE
+where deleted.MOTCONSU_ID = DATA_DOCTOR_IN_CHARGE.MOTCONSU_ID
+
+delete DATA_DOCTOR_REFERENCES
+from deleted, DATA_DOCTOR_REFERENCES
+where deleted.MOTCONSU_ID = DATA_DOCTOR_REFERENCES.MOTCONSU_ID
+
+delete DATA_DRUNK_STATUS
+from deleted, DATA_DRUNK_STATUS
+where deleted.MOTCONSU_ID = DATA_DRUNK_STATUS.MOTCONSU_ID
+
+delete DATA_EMERG_TEAM_ACTIONS
+from deleted, DATA_EMERG_TEAM_ACTIONS
+where deleted.MOTCONSU_ID = DATA_EMERG_TEAM_ACTIONS.MOTCONSU_ID
+
+delete DATA_EMR_COMPLAINT_DESCR
+from deleted, DATA_EMR_COMPLAINT_DESCR
+where deleted.MOTCONSU_ID = DATA_EMR_COMPLAINT_DESCR.MOTCONSU_ID
+
+delete DATA_ENDOCRINOLOG_STATUS
+from deleted, DATA_ENDOCRINOLOG_STATUS
+where deleted.MOTCONSU_ID = DATA_ENDOCRINOLOG_STATUS.MOTCONSU_ID
+
+delete DATA_ENDOSC_EX_COLONOSCOP
+from deleted, DATA_ENDOSC_EX_COLONOSCOP
+where deleted.MOTCONSU_ID = DATA_ENDOSC_EX_COLONOSCOP.MOTCONSU_ID
+
+delete DATA_ENDOSC_EXAM_FEGDS
+from deleted, DATA_ENDOSC_EXAM_FEGDS
+where deleted.MOTCONSU_ID = DATA_ENDOSC_EXAM_FEGDS.MOTCONSU_ID
+
+delete DATA_ENDOSCOPIC_EX_BIOPSY
+from deleted, DATA_ENDOSCOPIC_EX_BIOPSY
+where deleted.MOTCONSU_ID = DATA_ENDOSCOPIC_EX_BIOPSY.MOTCONSU_ID
+
+delete DATA_ENDOTRACHEAL_ANESTH
+from deleted, DATA_ENDOTRACHEAL_ANESTH
+where deleted.MOTCONSU_ID = DATA_ENDOTRACHEAL_ANESTH.MOTCONSU_ID
+
+delete DATA_EPICRISIS
+from deleted, DATA_EPICRISIS
+where deleted.MOTCONSU_ID = DATA_EPICRISIS.MOTCONSU_ID
+
+delete DATA_EPICRISIS_ONCO_TRTMNT
+from deleted, DATA_EPICRISIS_ONCO_TRTMNT
+where deleted.MOTCONSU_ID = DATA_EPICRISIS_ONCO_TRTMNT.MOTCONSU_ID
+
+delete DATA_EPICRISIS_ONCOLOGY
+from deleted, DATA_EPICRISIS_ONCOLOGY
+where deleted.MOTCONSU_ID = DATA_EPICRISIS_ONCOLOGY.MOTCONSU_ID
+
+delete DATA_EXAM_EXT_ORG
+from deleted, DATA_EXAM_EXT_ORG
+where deleted.MOTCONSU_ID = DATA_EXAM_EXT_ORG.MOTCONSU_ID
+
+delete DATA_EXAM_PROPHILAC_ONKO
+from deleted, DATA_EXAM_PROPHILAC_ONKO
+where deleted.MOTCONSU_ID = DATA_EXAM_PROPHILAC_ONKO.MOTCONSU_ID
+
+delete DATA_EXT_EXAMS
+from deleted, DATA_EXT_EXAMS
+where deleted.MOTCONSU_ID = DATA_EXT_EXAMS.MOTCONSU_ID
+
+delete DATA_F_052U_FLUOROGR_CARD
+from deleted, DATA_F_052U_FLUOROGR_CARD
+where deleted.MOTCONSU_ID = DATA_F_052U_FLUOROGR_CARD.MOTCONSU_ID
+
+delete DATA_F039_DENTIST
+from deleted, DATA_F039_DENTIST
+where deleted.MOTCONSU_ID = DATA_F039_DENTIST.MOTCONSU_ID
+
+delete DATA_F039_ORTHODONTIST
+from deleted, DATA_F039_ORTHODONTIST
+where deleted.MOTCONSU_ID = DATA_F039_ORTHODONTIST.MOTCONSU_ID
+
+delete DATA_F039_ORTHOPEDIST
+from deleted, DATA_F039_ORTHOPEDIST
+where deleted.MOTCONSU_ID = DATA_F039_ORTHOPEDIST.MOTCONSU_ID
+
+delete DATA_F039_ORTHOPEDIST_NEW
+from deleted, DATA_F039_ORTHOPEDIST_NEW
+where deleted.MOTCONSU_ID = DATA_F039_ORTHOPEDIST_NEW.MOTCONSU_ID
+
+delete DATA_FORM_027_1U
+from deleted, DATA_FORM_027_1U
+where deleted.MOTCONSU_ID = DATA_FORM_027_1U.MOTCONSU_ID
+
+delete DATA_FORM_027_2U
+from deleted, DATA_FORM_027_2U
+where deleted.MOTCONSU_ID = DATA_FORM_027_2U.MOTCONSU_ID
+
+delete DATA_FORM_042U
+from deleted, DATA_FORM_042U
+where deleted.MOTCONSU_ID = DATA_FORM_042U.MOTCONSU_ID
+
+delete DATA_FORM_086U
+from deleted, DATA_FORM_086U
+where deleted.MOTCONSU_ID = DATA_FORM_086U.MOTCONSU_ID
+
+delete DATA_FORM_088U_06
+from deleted, DATA_FORM_088U_06
+where deleted.MOTCONSU_ID = DATA_FORM_088U_06.MOTCONSU_ID
+
+delete DATA_FORM_089_U_TUB
+from deleted, DATA_FORM_089_U_TUB
+where deleted.MOTCONSU_ID = DATA_FORM_089_U_TUB.MOTCONSU_ID
+
+delete DATA_FORM_089_U_TUB_DIAG
+from deleted, DATA_FORM_089_U_TUB_DIAG
+where deleted.MOTCONSU_ID = DATA_FORM_089_U_TUB_DIAG.MOTCONSU_ID
+
+delete DATA_FORM_089U_KV
+from deleted, DATA_FORM_089U_KV
+where deleted.MOTCONSU_ID = DATA_FORM_089U_KV.MOTCONSU_ID
+
+delete DATA_FORM_089U_KV_RESULT
+from deleted, DATA_FORM_089U_KV_RESULT
+where deleted.MOTCONSU_ID = DATA_FORM_089U_KV_RESULT.MOTCONSU_ID
+
+delete DATA_FORM_090U
+from deleted, DATA_FORM_090U
+where deleted.MOTCONSU_ID = DATA_FORM_090U.MOTCONSU_ID
+
+delete DATA_FORM_O30_6TD
+from deleted, DATA_FORM_O30_6TD
+where deleted.MOTCONSU_ID = DATA_FORM_O30_6TD.MOTCONSU_ID
+
+delete DATA_FUN_DIAG_VEM_TREDMIL
+from deleted, DATA_FUN_DIAG_VEM_TREDMIL
+where deleted.MOTCONSU_ID = DATA_FUN_DIAG_VEM_TREDMIL.MOTCONSU_ID
+
+delete DATA_FUNC_DIAG_AP
+from deleted, DATA_FUNC_DIAG_AP
+where deleted.MOTCONSU_ID = DATA_FUNC_DIAG_AP.MOTCONSU_ID
+
+delete DATA_FUNC_DIAG_CM_ECG
+from deleted, DATA_FUNC_DIAG_CM_ECG
+where deleted.MOTCONSU_ID = DATA_FUNC_DIAG_CM_ECG.MOTCONSU_ID
+
+delete DATA_FUNC_DIAG_ECG
+from deleted, DATA_FUNC_DIAG_ECG
+where deleted.MOTCONSU_ID = DATA_FUNC_DIAG_ECG.MOTCONSU_ID
+
+delete DATA_FUNC_DIAG_EEG
+from deleted, DATA_FUNC_DIAG_EEG
+where deleted.MOTCONSU_ID = DATA_FUNC_DIAG_EEG.MOTCONSU_ID
+
+delete DATA_FUNC_DIAG_RESPIRAT
+from deleted, DATA_FUNC_DIAG_RESPIRAT
+where deleted.MOTCONSU_ID = DATA_FUNC_DIAG_RESPIRAT.MOTCONSU_ID
+
+delete DATA_FUNC_DIAG_RHEOGRAPHY
+from deleted, DATA_FUNC_DIAG_RHEOGRAPHY
+where deleted.MOTCONSU_ID = DATA_FUNC_DIAG_RHEOGRAPHY.MOTCONSU_ID
+
+delete DATA_FUNC_DIAG_SCALES
+from deleted, DATA_FUNC_DIAG_SCALES
+where deleted.MOTCONSU_ID = DATA_FUNC_DIAG_SCALES.MOTCONSU_ID
+
+delete DATA_FUNCTION_TESTS
+from deleted, DATA_FUNCTION_TESTS
+where deleted.MOTCONSU_ID = DATA_FUNCTION_TESTS.MOTCONSU_ID
+
+delete DATA_GENERAL_EXAM
+from deleted, DATA_GENERAL_EXAM
+where deleted.MOTCONSU_ID = DATA_GENERAL_EXAM.MOTCONSU_ID
+
+delete DATA_GENERAL_EXAM_FORM
+from deleted, DATA_GENERAL_EXAM_FORM
+where deleted.MOTCONSU_ID = DATA_GENERAL_EXAM_FORM.MOTCONSU_ID
+
+delete DATA_GETTING_ANTIRAB_DRUG
+from deleted, DATA_GETTING_ANTIRAB_DRUG
+where deleted.MOTCONSU_ID = DATA_GETTING_ANTIRAB_DRUG.MOTCONSU_ID
+
+delete DATA_GINEK_OCENKA_RISKA
+from deleted, DATA_GINEK_OCENKA_RISKA
+where deleted.MOTCONSU_ID = DATA_GINEK_OCENKA_RISKA.MOTCONSU_ID
+
+delete DATA_GLOBAL_BLOOD_ANALYS
+from deleted, DATA_GLOBAL_BLOOD_ANALYS
+where deleted.MOTCONSU_ID = DATA_GLOBAL_BLOOD_ANALYS.MOTCONSU_ID
+
+delete DATA_GLOBAL_URINE_ANALYS
+from deleted, DATA_GLOBAL_URINE_ANALYS
+where deleted.MOTCONSU_ID = DATA_GLOBAL_URINE_ANALYS.MOTCONSU_ID
+
+delete DATA_GLUCOSURIA_PROFILE
+from deleted, DATA_GLUCOSURIA_PROFILE
+where deleted.MOTCONSU_ID = DATA_GLUCOSURIA_PROFILE.MOTCONSU_ID
+
+delete DATA_GRACE_FOR_COUPON
+from deleted, DATA_GRACE_FOR_COUPON
+where deleted.MOTCONSU_ID = DATA_GRACE_FOR_COUPON.MOTCONSU_ID
+
+delete DATA_GRACE_PRESCRIPTION
+from deleted, DATA_GRACE_PRESCRIPTION
+where deleted.MOTCONSU_ID = DATA_GRACE_PRESCRIPTION.MOTCONSU_ID
+
+delete DATA_GYNAECOL_STATUS
+from deleted, DATA_GYNAECOL_STATUS
+where deleted.MOTCONSU_ID = DATA_GYNAECOL_STATUS.MOTCONSU_ID
+
+delete DATA_GYNAECOLOG_PROCED
+from deleted, DATA_GYNAECOLOG_PROCED
+where deleted.MOTCONSU_ID = DATA_GYNAECOLOG_PROCED.MOTCONSU_ID
+
+delete DATA_GYNAECOLOGICAL_EXAM
+from deleted, DATA_GYNAECOLOGICAL_EXAM
+where deleted.MOTCONSU_ID = DATA_GYNAECOLOGICAL_EXAM.MOTCONSU_ID
+
+delete DATA_HAEMODYNAMICS
+from deleted, DATA_HAEMODYNAMICS
+where deleted.MOTCONSU_ID = DATA_HAEMODYNAMICS.MOTCONSU_ID
+
+delete DATA_HARRIS_SCALE
+from deleted, DATA_HARRIS_SCALE
+where deleted.MOTCONSU_ID = DATA_HARRIS_SCALE.MOTCONSU_ID
+
+delete DATA_HEART_US_AVD_CHD
+from deleted, DATA_HEART_US_AVD_CHD
+where deleted.MOTCONSU_ID = DATA_HEART_US_AVD_CHD.MOTCONSU_ID
+
+delete DATA_HEART_US_IHD
+from deleted, DATA_HEART_US_IHD
+where deleted.MOTCONSU_ID = DATA_HEART_US_IHD.MOTCONSU_ID
+
+delete DATA_HEART_US_SERIOUS_CHD
+from deleted, DATA_HEART_US_SERIOUS_CHD
+where deleted.MOTCONSU_ID = DATA_HEART_US_SERIOUS_CHD.MOTCONSU_ID
+
+delete DATA_HELMINTH_EXAM
+from deleted, DATA_HELMINTH_EXAM
+where deleted.MOTCONSU_ID = DATA_HELMINTH_EXAM.MOTCONSU_ID
+
+delete DATA_HISTOLOGIC_EXAM
+from deleted, DATA_HISTOLOGIC_EXAM
+where deleted.MOTCONSU_ID = DATA_HISTOLOGIC_EXAM.MOTCONSU_ID
+
+delete DATA_HIV_SYPHILIS_HEPATIT
+from deleted, DATA_HIV_SYPHILIS_HEPATIT
+where deleted.MOTCONSU_ID = DATA_HIV_SYPHILIS_HEPATIT.MOTCONSU_ID
+
+delete DATA_HL7
+from deleted, DATA_HL7
+where deleted.MOTCONSU_ID = DATA_HL7.MOTCONSU_ID
+
+delete DATA_HOSP_DOCT_PRESCR
+from deleted, DATA_HOSP_DOCT_PRESCR
+where deleted.MOTCONSU_ID = DATA_HOSP_DOCT_PRESCR.MOTCONSU_ID
+
+delete DATA_HOSPITAL_DIARY
+from deleted, DATA_HOSPITAL_DIARY
+where deleted.MOTCONSU_ID = DATA_HOSPITAL_DIARY.MOTCONSU_ID
+
+delete DATA_HOSPITALIZ_ADM_ROOM
+from deleted, DATA_HOSPITALIZ_ADM_ROOM
+where deleted.MOTCONSU_ID = DATA_HOSPITALIZ_ADM_ROOM.MOTCONSU_ID
+
+delete DATA_ART_SUPEROVUL_INDUCT
+from deleted, DATA_ART_SUPEROVUL_INDUCT
+where deleted.MOTCONSU_ID = DATA_ART_SUPEROVUL_INDUCT.MOTCONSU_ID
+
+delete DATA_ART_TRANSFER
+from deleted, DATA_ART_TRANSFER
+where deleted.MOTCONSU_ID = DATA_ART_TRANSFER.MOTCONSU_ID
+
+delete DATA_ART_TRANSFER_PROTOCOL
+from deleted, DATA_ART_TRANSFER_PROTOCOL
+where deleted.MOTCONSU_ID = DATA_ART_TRANSFER_PROTOCOL.MOTCONSU_ID
+
+delete DATA_ARTERIAL_INVOLVEMENT
+from deleted, DATA_ARTERIAL_INVOLVEMENT
+where deleted.MOTCONSU_ID = DATA_ARTERIAL_INVOLVEMENT.MOTCONSU_ID
+
+delete DATA_ARTERY_CORONOGRAPHY
+from deleted, DATA_ARTERY_CORONOGRAPHY
+where deleted.MOTCONSU_ID = DATA_ARTERY_CORONOGRAPHY.MOTCONSU_ID
+
+delete DATA_AUTODONOR_RECORD
+from deleted, DATA_AUTODONOR_RECORD
+where deleted.MOTCONSU_ID = DATA_AUTODONOR_RECORD.MOTCONSU_ID
+
+delete DATA_AUTOP_CLIN_DIAG_ERR
+from deleted, DATA_AUTOP_CLIN_DIAG_ERR
+where deleted.MOTCONSU_ID = DATA_AUTOP_CLIN_DIAG_ERR.MOTCONSU_ID
+
+delete DATA_AUTOP_DEATH_CAUSE
+from deleted, DATA_AUTOP_DEATH_CAUSE
+where deleted.MOTCONSU_ID = DATA_AUTOP_DEATH_CAUSE.MOTCONSU_ID
+
+delete DATA_AUTOP_DIAG_DIVERG
+from deleted, DATA_AUTOP_DIAG_DIVERG
+where deleted.MOTCONSU_ID = DATA_AUTOP_DIAG_DIVERG.MOTCONSU_ID
+
+delete DATA_AUTOP_POSTMORT_EX_PR
+from deleted, DATA_AUTOP_POSTMORT_EX_PR
+where deleted.MOTCONSU_ID = DATA_AUTOP_POSTMORT_EX_PR.MOTCONSU_ID
+
+delete DATA_AUTOPSY_ABD_CAVITY
+from deleted, DATA_AUTOPSY_ABD_CAVITY
+where deleted.MOTCONSU_ID = DATA_AUTOPSY_ABD_CAVITY.MOTCONSU_ID
+
+delete DATA_AUTOPSY_CIRC_ORGANS
+from deleted, DATA_AUTOPSY_CIRC_ORGANS
+where deleted.MOTCONSU_ID = DATA_AUTOPSY_CIRC_ORGANS.MOTCONSU_ID
+
+delete DATA_AUTOPSY_DIGEST_APP
+from deleted, DATA_AUTOPSY_DIGEST_APP
+where deleted.MOTCONSU_ID = DATA_AUTOPSY_DIGEST_APP.MOTCONSU_ID
+
+delete DATA_AUTOPSY_EXT_EXAM
+from deleted, DATA_AUTOPSY_EXT_EXAM
+where deleted.MOTCONSU_ID = DATA_AUTOPSY_EXT_EXAM.MOTCONSU_ID
+
+delete DATA_AUTOPSY_HEAD_CAVITY
+from deleted, DATA_AUTOPSY_HEAD_CAVITY
+where deleted.MOTCONSU_ID = DATA_AUTOPSY_HEAD_CAVITY.MOTCONSU_ID
+
+delete DATA_AUTOPSY_HEMATOSIS
+from deleted, DATA_AUTOPSY_HEMATOSIS
+where deleted.MOTCONSU_ID = DATA_AUTOPSY_HEMATOSIS.MOTCONSU_ID
+
+delete DATA_AUTOPSY_INCRETION
+from deleted, DATA_AUTOPSY_INCRETION
+where deleted.MOTCONSU_ID = DATA_AUTOPSY_INCRETION.MOTCONSU_ID
+
+delete DATA_AUTOPSY_RESP_ORGANS
+from deleted, DATA_AUTOPSY_RESP_ORGANS
+where deleted.MOTCONSU_ID = DATA_AUTOPSY_RESP_ORGANS.MOTCONSU_ID
+
+delete DATA_AUTOPSY_THOR_CAVITY
+from deleted, DATA_AUTOPSY_THOR_CAVITY
+where deleted.MOTCONSU_ID = DATA_AUTOPSY_THOR_CAVITY.MOTCONSU_ID
+
+delete DATA_AUTOPSY_UROGEN_SYST
+from deleted, DATA_AUTOPSY_UROGEN_SYST
+where deleted.MOTCONSU_ID = DATA_AUTOPSY_UROGEN_SYST.MOTCONSU_ID
+
+delete DATA_BALLARD
+from deleted, DATA_BALLARD
+where deleted.MOTCONSU_ID = DATA_BALLARD.MOTCONSU_ID
+
+delete DATA_BIOCH_BLOOD_ANALYSIS
+from deleted, DATA_BIOCH_BLOOD_ANALYSIS
+where deleted.MOTCONSU_ID = DATA_BIOCH_BLOOD_ANALYSIS.MOTCONSU_ID
+
+delete DATA_BIOCHEM_URINE_ANALYS
+from deleted, DATA_BIOCHEM_URINE_ANALYS
+where deleted.MOTCONSU_ID = DATA_BIOCHEM_URINE_ANALYS.MOTCONSU_ID
+
+delete DATA_BIOLOGY_RESEARCH_DRUNK
+from deleted, DATA_BIOLOGY_RESEARCH_DRUNK
+where deleted.MOTCONSU_ID = DATA_BIOLOGY_RESEARCH_DRUNK.MOTCONSU_ID
+
+delete DATA_BIOPSY
+from deleted, DATA_BIOPSY
+where deleted.MOTCONSU_ID = DATA_BIOPSY.MOTCONSU_ID
+
+delete DATA_BL_ANALYS_PROTHR_IND
+from deleted, DATA_BL_ANALYS_PROTHR_IND
+where deleted.MOTCONSU_ID = DATA_BL_ANALYS_PROTHR_IND.MOTCONSU_ID
+
+delete DATA_BL_AUTOCOMP_PR_PROT
+from deleted, DATA_BL_AUTOCOMP_PR_PROT
+where deleted.MOTCONSU_ID = DATA_BL_AUTOCOMP_PR_PROT.MOTCONSU_ID
+
+delete DATA_BL_GAS_ACID_BASE_ST
+from deleted, DATA_BL_GAS_ACID_BASE_ST
+where deleted.MOTCONSU_ID = DATA_BL_GAS_ACID_BASE_ST.MOTCONSU_ID
+
+delete DATA_BL_SERUM_EX_HORMONES
+from deleted, DATA_BL_SERUM_EX_HORMONES
+where deleted.MOTCONSU_ID = DATA_BL_SERUM_EX_HORMONES.MOTCONSU_ID
+
+delete DATA_BLOCK_ANESTHESIA
+from deleted, DATA_BLOCK_ANESTHESIA
+where deleted.MOTCONSU_ID = DATA_BLOCK_ANESTHESIA.MOTCONSU_ID
+
+delete DATA_BLOOD_AN_GLUCOSE
+from deleted, DATA_BLOOD_AN_GLUCOSE
+where deleted.MOTCONSU_ID = DATA_BLOOD_AN_GLUCOSE.MOTCONSU_ID
+
+delete DATA_BLOOD_AN_INFECT_AB
+from deleted, DATA_BLOOD_AN_INFECT_AB
+where deleted.MOTCONSU_ID = DATA_BLOOD_AN_INFECT_AB.MOTCONSU_ID
+
+delete DATA_BLOOD_ANALYS_COAGUL
+from deleted, DATA_BLOOD_ANALYS_COAGUL
+where deleted.MOTCONSU_ID = DATA_BLOOD_ANALYS_COAGUL.MOTCONSU_ID
+
+delete DATA_BLOOD_CLOTTING_TIME
+from deleted, DATA_BLOOD_CLOTTING_TIME
+where deleted.MOTCONSU_ID = DATA_BLOOD_CLOTTING_TIME.MOTCONSU_ID
+
+delete DATA_BLOOD_GROUP_RHESUS
+from deleted, DATA_BLOOD_GROUP_RHESUS
+where deleted.MOTCONSU_ID = DATA_BLOOD_GROUP_RHESUS.MOTCONSU_ID
+
+delete DATA_BLOOD_SERUM_ALL_EXAM
+from deleted, DATA_BLOOD_SERUM_ALL_EXAM
+where deleted.MOTCONSU_ID = DATA_BLOOD_SERUM_ALL_EXAM.MOTCONSU_ID
+
+delete DATA_BRONCHOSCOPY
+from deleted, DATA_BRONCHOSCOPY
+where deleted.MOTCONSU_ID = DATA_BRONCHOSCOPY.MOTCONSU_ID
+
+delete DATA_CALL
+from deleted, DATA_CALL
+where deleted.MOTCONSU_ID = DATA_CALL.MOTCONSU_ID
+
+delete DATA_CARDIOL_OPERATION
+from deleted, DATA_CARDIOL_OPERATION
+where deleted.MOTCONSU_ID = DATA_CARDIOL_OPERATION.MOTCONSU_ID
+
+delete DATA_CARDIOPLEGIA_PERFUS
+from deleted, DATA_CARDIOPLEGIA_PERFUS
+where deleted.MOTCONSU_ID = DATA_CARDIOPLEGIA_PERFUS.MOTCONSU_ID
+
+delete DATA_CARDIOVASC_SYSTEM
+from deleted, DATA_CARDIOVASC_SYSTEM
+where deleted.MOTCONSU_ID = DATA_CARDIOVASC_SYSTEM.MOTCONSU_ID
+
+delete DATA_CARE_EFFICENCY_CARD
+from deleted, DATA_CARE_EFFICENCY_CARD
+where deleted.MOTCONSU_ID = DATA_CARE_EFFICENCY_CARD.MOTCONSU_ID
+
+delete DATA_CASE_RECORD
+from deleted, DATA_CASE_RECORD
+where deleted.MOTCONSU_ID = DATA_CASE_RECORD.MOTCONSU_ID
+
+delete DATA_CENTRAL_VIEN_CATHETER
+from deleted, DATA_CENTRAL_VIEN_CATHETER
+where deleted.MOTCONSU_ID = DATA_CENTRAL_VIEN_CATHETER.MOTCONSU_ID
+
+delete DATA_CHERBOB_RADIAT_VICT
+from deleted, DATA_CHERBOB_RADIAT_VICT
+where deleted.MOTCONSU_ID = DATA_CHERBOB_RADIAT_VICT.MOTCONSU_ID
+
+delete DATA_CHL_TRACH_CULT_TEST
+from deleted, DATA_CHL_TRACH_CULT_TEST
+where deleted.MOTCONSU_ID = DATA_CHL_TRACH_CULT_TEST.MOTCONSU_ID
+
+delete DATA_CHL_TRACH_DIR_IMMUNO
+from deleted, DATA_CHL_TRACH_DIR_IMMUNO
+where deleted.MOTCONSU_ID = DATA_CHL_TRACH_DIR_IMMUNO.MOTCONSU_ID
+
+delete DATA_CLAIMS_COMPLAINTS
+from deleted, DATA_CLAIMS_COMPLAINTS
+where deleted.MOTCONSU_ID = DATA_CLAIMS_COMPLAINTS.MOTCONSU_ID
+
+delete DATA_CLINICAL_EXAM
+from deleted, DATA_CLINICAL_EXAM
+where deleted.MOTCONSU_ID = DATA_CLINICAL_EXAM.MOTCONSU_ID
+
+delete DATA_COLPOSCOPY
+from deleted, DATA_COLPOSCOPY
+where deleted.MOTCONSU_ID = DATA_COLPOSCOPY.MOTCONSU_ID
+
+delete DATA_COMBINED_ANESTHESIA
+from deleted, DATA_COMBINED_ANESTHESIA
+where deleted.MOTCONSU_ID = DATA_COMBINED_ANESTHESIA.MOTCONSU_ID
+
+delete DATA_COMPLICAT_F_066U_03
+from deleted, DATA_COMPLICAT_F_066U_03
+where deleted.MOTCONSU_ID = DATA_COMPLICAT_F_066U_03.MOTCONSU_ID
+
+delete DATA_CONCEPTS
+from deleted, DATA_CONCEPTS
+where deleted.MOTCONSU_ID = DATA_CONCEPTS.MOTCONSU_ID
+
+delete DATA_CORONOGRAPHY_PROT
+from deleted, DATA_CORONOGRAPHY_PROT
+where deleted.MOTCONSU_ID = DATA_CORONOGRAPHY_PROT.MOTCONSU_ID
+
+delete DATA_COSMETOLOGIST
+from deleted, DATA_COSMETOLOGIST
+where deleted.MOTCONSU_ID = DATA_COSMETOLOGIST.MOTCONSU_ID
+
+delete DATA_COUNCIL_DECISION
+from deleted, DATA_COUNCIL_DECISION
+where deleted.MOTCONSU_ID = DATA_COUNCIL_DECISION.MOTCONSU_ID
+
+delete DATA_COUNCIL_PARTICIPANTS
+from deleted, DATA_COUNCIL_PARTICIPANTS
+where deleted.MOTCONSU_ID = DATA_COUNCIL_PARTICIPANTS.MOTCONSU_ID
+
+delete DATA_CT_IMAGE
+from deleted, DATA_CT_IMAGE
+where deleted.MOTCONSU_ID = DATA_CT_IMAGE.MOTCONSU_ID
+
+delete DATA_CT_SCAN
+from deleted, DATA_CT_SCAN
+where deleted.MOTCONSU_ID = DATA_CT_SCAN.MOTCONSU_ID
+
+delete DATA_CURR_DISABIL_CERTIF
+from deleted, DATA_CURR_DISABIL_CERTIF
+where deleted.MOTCONSU_ID = DATA_CURR_DISABIL_CERTIF.MOTCONSU_ID
+
+delete DATA_CYCLE_RESULT
+from deleted, DATA_CYCLE_RESULT
+where deleted.MOTCONSU_ID = DATA_CYCLE_RESULT.MOTCONSU_ID
+
+delete DATA_CYSTOSCOPY
+from deleted, DATA_CYSTOSCOPY
+where deleted.MOTCONSU_ID = DATA_CYSTOSCOPY.MOTCONSU_ID
+
+delete DATA_DEATH_CERTIFICATE
+from deleted, DATA_DEATH_CERTIFICATE
+where deleted.MOTCONSU_ID = DATA_DEATH_CERTIFICATE.MOTCONSU_ID
+
+delete DATA_DENTAL_FORM
+from deleted, DATA_DENTAL_FORM
+where deleted.MOTCONSU_ID = DATA_DENTAL_FORM.MOTCONSU_ID
+
+delete DATA_DENTAL_OPERATIONS
+from deleted, DATA_DENTAL_OPERATIONS
+where deleted.MOTCONSU_ID = DATA_DENTAL_OPERATIONS.MOTCONSU_ID
+
+delete DATA_DENTIST_EXAMINATION
+from deleted, DATA_DENTIST_EXAMINATION
+where deleted.MOTCONSU_ID = DATA_DENTIST_EXAMINATION.MOTCONSU_ID
+
+delete DATA_DIAGNOSIS
+from deleted, DATA_DIAGNOSIS
+where deleted.MOTCONSU_ID = DATA_DIAGNOSIS.MOTCONSU_ID
+
+delete DATA_DIETARY_COOKERY
+from deleted, DATA_DIETARY_COOKERY
+where deleted.MOTCONSU_ID = DATA_DIETARY_COOKERY.MOTCONSU_ID
+
+delete DATA_DIGESTIVE_APPARATUS
+from deleted, DATA_DIGESTIVE_APPARATUS
+where deleted.MOTCONSU_ID = DATA_DIGESTIVE_APPARATUS.MOTCONSU_ID
+
+delete DATA_DIREC_EXT_ORG
+from deleted, DATA_DIREC_EXT_ORG
+where deleted.MOTCONSU_ID = DATA_DIREC_EXT_ORG.MOTCONSU_ID
+
+update DATA_TRANSFERS
+set DATA_TRANSFERS.MOTCONSU_EV_ID = NULL
+from deleted, DATA_TRANSFERS
+where deleted.MOTCONSU_ID = DATA_TRANSFERS.MOTCONSU_EV_ID
+  and DATA_TRANSFERS.MOTCONSU_EV_ID is not null 
+
+update DS_RESTESTS
+set DS_RESTESTS.MOTCONSU_ID = NULL
+from deleted, DS_RESTESTS
+where deleted.MOTCONSU_ID = DS_RESTESTS.MOTCONSU_ID
+  and DS_RESTESTS.MOTCONSU_ID is not null 
+
+update DIR_ANSW
+set DIR_ANSW.MOTCONSU_RESP_ID = NULL
+from deleted, DIR_ANSW
+where deleted.MOTCONSU_ID = DIR_ANSW.MOTCONSU_RESP_ID
+  and DIR_ANSW.MOTCONSU_RESP_ID is not null 
+
+update MOTCONSU
+set MOTCONSU.MOTCONSU_EV_ID = NULL
+from deleted, MOTCONSU
+where deleted.MOTCONSU_ID = MOTCONSU.MOTCONSU_EV_ID
+  and MOTCONSU.MOTCONSU_EV_ID is not null 
+
+update FM_BILL
+set FM_BILL.MOTCONSU_EV_ID = NULL
+from deleted, FM_BILL
+where deleted.MOTCONSU_ID = FM_BILL.MOTCONSU_EV_ID
+  and FM_BILL.MOTCONSU_EV_ID is not null 
+
+update MSG_MESSAGES
+set MSG_MESSAGES.MOTCONSU_ID = NULL
+from deleted, MSG_MESSAGES
+where deleted.MOTCONSU_ID = MSG_MESSAGES.MOTCONSU_ID
+  and MSG_MESSAGES.MOTCONSU_ID is not null 
+
+Declare @EXTERNAL_USER_ID int
+select @EXTERNAL_USER_ID = USER_ID From KRN_SYS_SESSIONS with (nolock)
+where SESSION_ID = @@SPID
+insert KRN_SYS_DELETE_TRACE(TABLE_NAME, REC_ID, KRN_GUID, EXTERNAL_USER_ID, KRN_CREATE_DATABASE_ID)
+select 'MOTCONSU', MOTCONSU_ID, KRN_GUID, @EXTERNAL_USER_ID, KRN_CREATE_DATABASE_ID
+from deleted
+
+insert into KRN_SYS_TRACE(TABLE_NAME,REC_ID,ACTION, KRN_GUID, EXTERNAL_USER_ID)
+select 'MOTCONSU', MOTCONSU_ID, 'D', KRN_GUID, 
+  (select top 1 USER_ID from KRN_SYS_SESSIONS with (nolock) where SESSION_ID = @@SPID)
+from deleted
+
+return
+
+usererror:
+  raiserror (100000, 16, 1, @ERRMSG)
+  rollback transaction
+  return
+
+error:
+  raiserror (@ERRNO, 16, 1, @ERRPARENT, @ERRCHILD)
+  rollback transaction
+end
+go
+
+CREATE trigger tI_MOTCONSU on MOTCONSU for INSERT as
+begin
+declare  @NUMROWS int,
+         @NULLCNT int,
+         @VALIDCNT int,
+         @ERRNO   int,
+         @ERRMSG  varchar(255),
+         @ERRCHILD  varchar(255),
+         @ERRPARENT  varchar(255),
+         @IROWCNT int
+set @NUMROWS = @@ROWCOUNT
+if @NUMROWS = 0 or dbo.TriggersEnabled() = 0
+  return
+select @NULLCNT = 0
+--------- Begin of user section -----------
+
+if update(EV_NAME)
+begin
+          /* Если становится событием, то прописываем ему MOTCONSU_EV_ID */
+          update MOTCONSU set MOTCONSU_EV_ID = inserted.MOTCONSU_ID
+          from inserted inner join MOTCONSU on MOTCONSU.MOTCONSU_ID = inserted.MOTCONSU_ID
+          where isnull(inserted.EV_NAME , '') <> ''
+end
+
+---------- End of user section ------------
+select @VALIDCNT = count(*) from inserted I
+  left join CP_PLAN Z with (nolock)
+    on Z.CP_PLAN_ID = I.STANDART
+  where (I.STANDART is null) or Z.CP_PLAN_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'CP_PLAN'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join DATA_NUMBER_KART_PATIENTS Z with (nolock)
+    on Z.DATA_NUMBER_KART_PATIENTS_ID = I.NOMER_AMBULATORNOY_KARTY_
+  where (I.NOMER_AMBULATORNOY_KARTY_ is null) or Z.DATA_NUMBER_KART_PATIENTS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'DATA_NUMBER_KART_PATIENTS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join DATA_TRANSFERS Z with (nolock)
+    on Z.DATA_TRANSFERS_ID = I.DATA_TRANSFERS_ID
+  where (I.DATA_TRANSFERS_ID is null) or Z.DATA_TRANSFERS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'DATA_TRANSFERS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join FM_BILL Z with (nolock)
+    on Z.FM_BILL_ID = I.FM_BILL_ID
+  where (I.FM_BILL_ID is null) or Z.FM_BILL_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'FM_BILL'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join FM_DEP Z with (nolock)
+    on Z.FM_DEP_ID = I.FM_DEP_ID
+  where (I.FM_DEP_ID is null) or Z.FM_DEP_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'FM_DEP'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join FM_ORG Z with (nolock)
+    on Z.FM_ORG_ID = I.LPU
+  where (I.LPU is null) or Z.FM_ORG_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'FM_ORG'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join HO_RESERV Z with (nolock)
+    on Z.HO_RESERV_ID = I.HO_RESERV_ID
+  where (I.HO_RESERV_ID is null) or Z.HO_RESERV_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'HO_RESERV'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDDEP Z with (nolock)
+    on Z.MEDDEP_ID = I.MEDDEP_ID
+  where (I.MEDDEP_ID is null) or Z.MEDDEP_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MEDDEP'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.AV_TRIM_1
+  where (I.AV_TRIM_1 is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.AV_TRIM_2
+  where (I.AV_TRIM_2 is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.FV_TRIM_3
+  where (I.FV_TRIM_3 is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.LEHAHIJ_VRAH
+  where (I.LEHAHIJ_VRAH is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.MEDECINS_APPROVED_ID
+  where (I.MEDECINS_APPROVED_ID is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.MEDECINS_CANCEL_ID
+  where (I.MEDECINS_CANCEL_ID is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.MEDECINS_CREATE_ID
+  where (I.MEDECINS_CREATE_ID is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.MEDECINS_ID
+  where (I.MEDECINS_ID is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.MEDECINS_MODIFY_ID
+  where (I.MEDECINS_MODIFY_ID is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.SOZDAL
+  where (I.SOZDAL is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.VRACH_NAPRAVIVSHIY
+  where (I.VRACH_NAPRAVIVSHIY is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.VRT_EMBRIOLOG
+  where (I.VRT_EMBRIOLOG is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MEDECINS Z with (nolock)
+    on Z.MEDECINS_ID = I.VTOROY_LABORANT
+  where (I.VTOROY_LABORANT is null) or Z.MEDECINS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MEDECINS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MODELS Z with (nolock)
+    on Z.Models_ID = I.MODELS_ID
+  where (I.MODELS_ID is null) or Z.Models_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MODELS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MODELSGROUP Z with (nolock)
+    on Z.MODELSGROUP_ID = I.MEROPRIQTIE
+  where (I.MEROPRIQTIE is null) or Z.MODELSGROUP_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MODELSGROUP'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MOTCONSU Z with (nolock)
+    on Z.MOTCONSU_ID = I.MOTCONSU_EV_ID
+  where (I.MOTCONSU_EV_ID is null) or Z.MOTCONSU_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MOTCONSU'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join MOTCONSU_EVENT_TYPES Z with (nolock)
+    on Z.MOTCONSU_EVENT_TYPES_ID = I.MOTCONSU_EVENT_TYPES_ID
+  where (I.MOTCONSU_EVENT_TYPES_ID is null) or Z.MOTCONSU_EVENT_TYPES_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'MOTCONSU_EVENT_TYPES'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join PATIENTS Z with (nolock)
+    on Z.PATIENTS_ID = I.KONTRAGENT_ID
+  where (I.KONTRAGENT_ID is null) or Z.PATIENTS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join PATIENTS Z with (nolock)
+    on Z.PATIENTS_ID = I.PATIENTS_ID
+  where (I.PATIENTS_ID is null) or Z.PATIENTS_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'PATIENTS'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join PLANNING Z with (nolock)
+    on Z.PLANNING_ID = I.PLANNING_ID
+  where (I.PLANNING_ID is null) or Z.PLANNING_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'PLANNING'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join RM_DATABASES Z with (nolock)
+    on Z.RM_DATABASES_ID = I.KRN_CREATE_DATABASE_ID
+  where (I.KRN_CREATE_DATABASE_ID is null) or Z.RM_DATABASES_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'RM_DATABASES'
+  goto error
+end
+
+select @VALIDCNT = count(*) from inserted I
+  left join RM_DATABASES Z with (nolock)
+    on Z.RM_DATABASES_ID = I.KRN_MODIFY_DATABASE_ID
+  where (I.KRN_MODIFY_DATABASE_ID is null) or Z.RM_DATABASES_ID is not null
+if @VALIDCNT != @NUMROWS
+begin
+  select @ERRNO = 51001, @ERRCHILD = 'MOTCONSU', @ERRPARENT = 'RM_DATABASES'
+  goto error
+end
+
+Declare
+  @DBKERNEL_USER_ID int,
+  @DBKERNEL_HOST_DATABASE_ID int,
+  @DBKERNEL_SERVER_DATE DateTime
+
+update t set KRN_GUID = convert(varchar(36), dbo.pmt_guid())
+from MOTCONSU t, inserted i
+where t.MOTCONSU_ID = i.MOTCONSU_ID
+  and IsNull(i.KRN_GUID, '') = ''
+
+set @DBKERNEL_USER_ID = (select USER_ID From KRN_SYS_SESSIONS with (nolock) where SESSION_ID = @@SPID)
+set @DBKERNEL_HOST_DATABASE_ID = (select top 1 RM_DATABASES_ID from RM_DATABASES where IS_LOCAL = 1)
+set @DBKERNEL_SERVER_DATE = GetDate()
+set @DBKERNEL_SERVER_DATE = DateAdd(ms, -DatePart(ms, @DBKERNEL_SERVER_DATE), @DBKERNEL_SERVER_DATE)
+
+update t set
+  KRN_CREATE_DATE = @DBKERNEL_SERVER_DATE,
+  KRN_CREATE_USER_ID = @DBKERNEL_USER_ID,
+  KRN_CREATE_DATABASE_ID = @DBKERNEL_HOST_DATABASE_ID
+from MOTCONSU t, inserted i
+where t.MOTCONSU_ID = i.MOTCONSU_ID
+
+return
+
+usererror:
+  raiserror (100000, 16, 1, @ERRMSG)
+  rollback transaction
+  return
+
+error:
+  raiserror (@ERRNO, 16, 1, @ERRCHILD, @ERRPARENT)
+  rollback transaction
+end
+go
+
+CREATE trigger tU_MOTCONSU on MOTCONSU for UPDATE as
+begin
+declare  @ERRNO   int,
+         @NUMROWS int,
+         @ERRMSG  varchar(255),
+         @UROWCNT int
+set @NUMROWS = @@ROWCOUNT
+if @NUMROWS = 0 or dbo.TriggersEnabled() = 0
+  return
+--------- Begin of user section -----------
+
+if update(EV_NAME)
+begin
+          /* Если запись перестала быть событием, то очищаем его у всех своих подчиненных записей */
+          /* Это выполняется только для заголовка события */
+          update MOTCONSU set MOTCONSU_EV_ID = NULL
+          from inserted inner join deleted  on inserted.MOTCONSU_ID = deleted.MOTCONSU_ID
+                        inner join MOTCONSU on MOTCONSU.MOTCONSU_EV_ID = inserted.MOTCONSU_ID
+          where isnull(deleted.EV_NAME, '') <> '' and isnull(inserted.EV_NAME, '') = '' 
+
+          /* Если запись становится событием, то прописываем себе поле MOTCONSU_EV_ID */
+          update MOTCONSU set MOTCONSU_EV_ID = inserted.MOTCONSU_ID
+          from inserted inner join deleted  on inserted.MOTCONSU_ID = deleted.MOTCONSU_ID
+                        inner join MOTCONSU on MOTCONSU.MOTCONSU_ID = inserted.MOTCONSU_ID
+          where isnull(deleted.EV_NAME, '') = '' and isnull(inserted.EV_NAME, '') <> '' 
+end
+
+if update(MOTCONSU_EV_ID)
+begin
+          /* При присвоении события */
+          /* прописываем всем привязанным через направления записям свой MOTCONSU_EV_ID */
+          /* (только если ответные записи не привязаны к другому событию) */
+          update MOTCONSU set MOTCONSU_EV_ID = inserted.MOTCONSU_EV_ID
+          from inserted inner join deleted  on inserted.MOTCONSU_ID = deleted.MOTCONSU_ID
+                        inner join PATDIREC on inserted.MOTCONSU_ID = PATDIREC.MOTCONSU_ID
+                        inner join DIR_ANSW on PATDIREC.PATDIREC_ID = DIR_ANSW.PATDIREC_ID
+                        inner join MOTCONSU on MOTCONSU.MOTCONSU_ID = DIR_ANSW.MOTCONSU_RESP_ID
+                                               and MOTCONSU.MOTCONSU_EV_ID is null and MOTCONSU.MOTCONSU_ID <> inserted.MOTCONSU_ID
+          /* Если новое значение не NULL и MOTCONSU_EV_ID изменилось */
+          where inserted.MOTCONSU_EV_ID is not null
+                and isnull(inserted.MOTCONSU_EV_ID, 0) <> isnull(deleted.MOTCONSU_EV_ID, 0)
+
+          /* прописываем привязку к событию для талонов, созданным по неотвеченным направлениям */
+          update FM_BILL set MOTCONSU_EV_ID = inserted.MOTCONSU_EV_ID
+          from inserted inner join FM_BILL on FM_BILL.MOTCONSU_DIR_ID = inserted.MOTCONSU_ID
+                                              and FM_BILL.MOTCONSU_ID is null
+                                              and isnull(FM_BILL.MOTCONSU_EV_ID, 0) <> isnull(inserted.MOTCONSU_EV_ID, 0)
+
+          /* прописываем привязку к событию для талонов привязанных к консультации */
+          update FM_BILL set MOTCONSU_EV_ID = inserted.MOTCONSU_EV_ID
+          from inserted inner join FM_BILL on FM_BILL.MOTCONSU_ID = inserted.MOTCONSU_ID
+                                              and isnull(FM_BILL.MOTCONSU_EV_ID, 0) <> isnull(inserted.MOTCONSU_EV_ID, 0)
+end
+
+---------- End of user section ------------
+if TRIGGER_NESTLEVEL(OBJECT_ID('tU_MOTCONSU')) > 1
+  return
+
+Declare
+  @DBKERNEL_USER_ID int,
+  @DBKERNEL_HOST_DATABASE_ID int,
+  @DBKERNEL_SERVER_DATE DateTime
+
+set @DBKERNEL_USER_ID = (select USER_ID From KRN_SYS_SESSIONS with (nolock) where SESSION_ID = @@SPID)
+set @DBKERNEL_HOST_DATABASE_ID = (select top 1 RM_DATABASES_ID from RM_DATABASES where IS_LOCAL = 1)
+set @DBKERNEL_SERVER_DATE = GetDate()
+set @DBKERNEL_SERVER_DATE = DateAdd(ms, -DatePart(ms, @DBKERNEL_SERVER_DATE), @DBKERNEL_SERVER_DATE)
+
+update t set
+  KRN_CREATE_DATE = coalesce(d.KRN_CREATE_DATE, i.KRN_CREATE_DATE),
+  KRN_CREATE_USER_ID = coalesce(d.KRN_CREATE_USER_ID, i.KRN_CREATE_USER_ID),
+  KRN_CREATE_DATABASE_ID = coalesce(d.KRN_CREATE_DATABASE_ID, i.KRN_CREATE_DATABASE_ID),
+  KRN_GUID = coalesce(d.KRN_GUID, i.KRN_GUID),
+  KRN_MODIFY_DATE = @DBKERNEL_SERVER_DATE,
+  KRN_MODIFY_USER_ID = @DBKERNEL_USER_ID,
+  KRN_MODIFY_DATABASE_ID = @DBKERNEL_HOST_DATABASE_ID
+from MOTCONSU t, inserted i, deleted d
+where t.MOTCONSU_ID = i.MOTCONSU_ID
+  and i.MOTCONSU_ID = d.MOTCONSU_ID
+
+insert into KRN_SYS_TRACE(TABLE_NAME, REC_ID, ACTION, KRN_GUID, EXTERNAL_USER_ID)
+select 'MOTCONSU', MOTCONSU_ID, 'U', KRN_GUID,
+  (select top 1 USER_ID from KRN_SYS_SESSIONS with (nolock) where SESSION_ID = @@SPID)
+from deleted
+
+return
+
+usererror:
+  raiserror (100000, 16, 1, @ERRMSG)
+  rollback transaction
+  return
+
+error:
+  raiserror (@ERRNO, 16, 1, @ERRMSG)
+  rollback transaction
+end
+go
+
+deny alter, control, delete, insert, references, select, take ownership, update, view change tracking, view definition on MOTCONSU to MEDBOT
+go
+
+grant control, references, select, view change tracking, view definition on MOTCONSU to NALOG
+go
+
+deny alter, delete, insert, take ownership, update on MOTCONSU to NALOG
+go
+
+grant alter, control, references, select, view change tracking, view definition on MOTCONSU to [NNPLUS\EGISZ]
+go
+
+deny delete, insert, take ownership, update on MOTCONSU to [NNPLUS\EGISZ]
+go
+
+deny alter, control, delete, insert, references, select, take ownership, update, view change tracking, view definition on MOTCONSU to [NNPLUS\Satori_mob]
+go
+
+deny alter, control, delete, insert, references, select, take ownership, update, view change tracking, view definition on MOTCONSU to PIX
+go
+
+grant control, insert, select, view change tracking, view definition on MOTCONSU to PIXBOT
+go
+
+deny delete, references, take ownership, update on MOTCONSU to PIXBOT
+go
+
+grant alter, control, insert, references, select, update, view change tracking, view definition on MOTCONSU to SITE
+go
+
+deny delete, take ownership on MOTCONSU to SITE
+go
+
+deny alter, control, delete, insert, references, select, take ownership, update, view change tracking, view definition on MOTCONSU to cryocyte
+go
+
+deny alter, control, delete, insert, references, select, take ownership, update, view change tracking, view definition on MOTCONSU to dbuser
+go
+
+grant alter, control, references, select, view change tracking, view definition on MOTCONSU to egisz
+go
+
+deny delete, insert, take ownership, update on MOTCONSU to egisz
+go
+
+grant control, select, view change tracking, view definition on MOTCONSU to igs
+go
+
+deny alter, delete, insert, references, take ownership, update on MOTCONSU to igs
+go
+
+grant alter, delete, insert, select, update on MOTCONSU to [public]
+go
+
+

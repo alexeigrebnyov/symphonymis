@@ -1,0 +1,56 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Модели и шаблоны · Symphony Study{% endblock %}
+
+{% block body %}
+    <div class="page-heading">
+        <div><p class="eyebrow">MODELS + MODEL_TEMPLATES</p><h1>Модели и шаблоны</h1></div>
+        <a class="button button-primary" href="{{ path('app_care_model_new') }}">Новая модель</a>
+    </div>
+
+    {% if models is empty %}
+        <section class="panel empty-state"><h3>Создайте первую модель приёма</h3><p>Без активной модели создать приём нельзя.</p></section>
+    {% else %}
+        <div class="model-grid">
+            {% for model in models %}
+                <section class="panel model-card">
+                    <div class="section-heading">
+                        <div><code>{{ model.code }}</code><h2>{{ model.name }}</h2></div>
+                        <a href="{{ path('app_care_model_edit', {id: model.id}) }}">Изменить</a>
+                    </div>
+                    <p>{{ model.formTitle ?: 'Без отдельного заголовка формы' }}</p>
+                    <div class="tag-row">
+                        <span class="badge">{{ model.consultationEnabled ? 'приёмы включены' : 'отключена' }}</span>
+                        {% if model.approvalRequired %}<span class="badge">требует утверждения</span>{% endif %}
+                    </div>
+
+                    <div class="subsection">
+                        <div class="section-heading">
+                            <h3>Шаблоны ({{ model.templates|length }})</h3>
+                            <a href="{{ path('app_model_template_new', {model: model.id}) }}">Добавить</a>
+                        </div>
+                        {% for template in model.templates %}
+                            <div class="template-row">
+                                <span><strong>#{{ template.sourceTemplateId }}</strong> · {{ template.language }}</span>
+                                <span>
+                                    <a href="{{ path('app_model_template_edit', {id: template.id}) }}">Править</a>
+                                    <form class="inline-form" method="post" action="{{ path('app_model_template_delete', {id: template.id}) }}" onsubmit="return confirm('Удалить шаблон?')">
+                                        <input type="hidden" name="_token" value="{{ csrf_token('delete-template-' ~ template.id) }}">
+                                        <button class="link-button" type="submit">Удалить</button>
+                                    </form>
+                                </span>
+                            </div>
+                        {% else %}
+                            <p class="muted">Шаблонов пока нет.</p>
+                        {% endfor %}
+                    </div>
+
+                    <form method="post" action="{{ path('app_care_model_delete', {id: model.id}) }}" onsubmit="return confirm('Удалить модель?')">
+                        <input type="hidden" name="_token" value="{{ csrf_token('delete-model-' ~ model.id) }}">
+                        <button class="button button-danger button-small" type="submit">Удалить модель</button>
+                    </form>
+                </section>
+            {% endfor %}
+        </div>
+    {% endif %}
+{% endblock %}

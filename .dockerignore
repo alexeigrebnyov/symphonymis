@@ -1,0 +1,13 @@
+.git
+.docker-codex
+.symfony-scaffold
+.idea
+var
+vendor
+tests
+docs
+Patients
+motconsu
+models
+modelsTemplate
+DATA_W671_VRT_ZAKL

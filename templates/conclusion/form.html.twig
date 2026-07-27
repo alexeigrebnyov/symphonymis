@@ -1,0 +1,28 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ title }} · Symphony Study{% endblock %}
+
+{% block body %}
+    <div class="page-heading">
+        <div>
+            <p class="eyebrow">DATA_W671_VRT_ZAKL</p>
+            <h1>{{ title }}</h1>
+            <p>{{ conclusion.consultation.patient.fullName }} · {{ conclusion.consultationDate|date('d.m.Y H:i') }}</p>
+        </div>
+    </div>
+    <section class="panel form-panel">
+        {{ form_start(form) }}
+            <div class="form-grid">
+                {{ form_row(form.primaryDiagnosisId) }}
+                {{ form_row(form.recommendedTreatmentMethodId) }}
+            </div>
+            {{ form_row(form.additionalDiagnoses) }}
+            {{ form_row(form.examinationPlan) }}
+            {{ form_row(form.followUp) }}
+            <div class="form-actions">
+                <button class="button button-primary" type="submit">Сохранить</button>
+                <a class="button button-ghost" href="{{ path('app_consultation_show', {id: conclusion.consultation.id}) }}">Отмена</a>
+            </div>
+        {{ form_end(form) }}
+    </section>
+{% endblock %}
