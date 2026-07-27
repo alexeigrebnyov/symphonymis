@@ -2,6 +2,7 @@ FROM php:8.4-fpm-alpine
 
 RUN apk add --no-cache \
         icu-dev \
+        icu-data-full \
         postgresql-dev \
     && docker-php-ext-install -j"$(nproc)" intl opcache pdo_pgsql
 

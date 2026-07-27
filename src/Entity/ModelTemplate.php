@@ -35,7 +35,7 @@ class ModelTemplate
     private ?string $formula = null;
 
     #[ORM\Column(name: 'LANG', length: 10, options: ['default' => 'ru'])]
-    #[Assert\Locale]
+    #[Assert\Locale(canonicalize: true)]
     private string $language = 'ru';
 
     public function getId(): ?int { return $this->id; }
