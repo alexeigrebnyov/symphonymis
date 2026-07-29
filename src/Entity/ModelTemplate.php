@@ -7,6 +7,8 @@ namespace App\Entity;
 use App\Repository\ModelTemplateRepository;
 use Doctrine\DBAL\Types\Types;
 use Doctrine\ORM\Mapping as ORM;
+use Doctrine\Common\Collections\ArrayCollection;
+use Doctrine\Common\Collections\Collection;
 use Symfony\Component\Validator\Constraints as Assert;
 
 #[ORM\Entity(repositoryClass: ModelTemplateRepository::class)]
@@ -27,9 +29,9 @@ class ModelTemplate
      * TEMPLATE_ID оставлен скаляром: DDL таблицы TEMPLATE в исходниках отсутствует.
      * Когда справочник появится, поле можно заменить связью ManyToOne.
      */
-    #[ORM\Column(name: 'TEMPLATE_ID')]
-    #[Assert\Positive]
-    private int $sourceTemplateId = 1;
+      /** @var Collection<int, ModelTemplate> */
+     #[ORM\OneToMany(mappedBy: 'modelTemplate', targetEntity: Template::class, cascade: ['persist'], orphanRemoval: true)]
+     private Collection $modelTemplates;
 
     #[ORM\Column(name: 'FORMULE', type: Types::TEXT, nullable: true)]
     private ?string $formula = null;
@@ -41,10 +43,10 @@ class ModelTemplate
     public function getId(): ?int { return $this->id; }
     public function getCareModel(): ?CareModel { return $this->careModel; }
     public function setCareModel(?CareModel $value): self { $this->careModel = $value; return $this; }
-    public function getSourceTemplateId(): int { return $this->sourceTemplateId; }
-    public function setSourceTemplateId(int $value): self { $this->sourceTemplateId = $value; return $this; }
     public function getFormula(): ?string { return $this->formula; }
     public function setFormula(?string $value): self { $this->formula = $value ? trim($value) : null; return $this; }
     public function getLanguage(): string { return $this->language; }
     public function setLanguage(string $value): self { $this->language = mb_strtolower(trim($value)); return $this; }
+    public function getModelTemplates(): Collection { return $this->modelTemplates; }
+    public function setModelTemplates(?Collection $value): self { $this->modelTemplates = $value; return $this; }
 }

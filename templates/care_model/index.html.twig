@@ -31,7 +31,7 @@
                         </div>
                         {% for template in model.templates %}
                             <div class="template-row">
-                                <span><strong>#{{ template.sourceTemplateId }}</strong> · {{ template.language }}</span>
+                                <span><strong>#{{ template.id }}</strong> · {{ template.language }}</span>
                                 <span>
                                     <a href="{{ path('app_model_template_edit', {id: template.id}) }}">Править</a>
                                     <form class="inline-form" method="post" action="{{ path('app_model_template_delete', {id: template.id}) }}" onsubmit="return confirm('Удалить шаблон?')">
