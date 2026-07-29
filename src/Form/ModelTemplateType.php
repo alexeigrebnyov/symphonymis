@@ -19,14 +19,16 @@ final class ModelTemplateType extends AbstractType
     public function buildForm(FormBuilderInterface $builder, array $options): void
     {
         $builder
+            ->add('id', IntegerType::class, ['label' => 'ID', 'required' => false, 'attr' => ['cols' => 2], 'disabled'=>true])
             ->add('modelTemplates', EntityType::class, [
                 'class' => Template::class,
                 'multiple' => true,
                 'by_reference' => false,
+                'disabled'=>true,
                 'label' => 'Макеты связанные с шаблоном',
+                'help' => 'Макеты в общем списке, связанные с шаблоном выделены серым',
             ])
             ->add('language', null, ['label' => 'Язык', 'help' => 'Код локали: ru, en и т. п.'])
-            ->add('id', IntegerType::class, ['label' => 'ID', 'required' => false, 'attr' => ['cols' => 2], 'disabled'=>true])
             ->add('formula', TextareaType::class, [
                 'label' => 'Формула / содержимое',
                 'required' => false,

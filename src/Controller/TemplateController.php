@@ -13,10 +13,19 @@ use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\Attribute\Route;
+use App\Repository\TemplateRepository;
 
 #[Route('/settings/sourcetemplates', name: 'app_template_')]
 final class TemplateController extends AbstractController
 {
+
+ #[Route('', name: 'index', methods: ['GET'])]
+    public function index(TemplateRepository $repository): Response
+    {
+        return $this->render('template/index.html.twig', [
+            'templates' => $repository->findBy([], ['id' => 'ASC']),
+        ]);
+    }
 
      #[Route('/new', name: 'new', methods: ['GET', 'POST'])]
         public function newTemplate(
@@ -62,7 +71,7 @@ final class TemplateController extends AbstractController
         $entityManager->flush();
         $this->addFlash('success', 'макет удалён.');
 
-        return $this->redirectToRoute('app_care_model_index');
+        return $this->redirectToRoute('app_template_index');
     }
 
     private function handleForm(
@@ -79,7 +88,7 @@ final class TemplateController extends AbstractController
             $entityManager->flush();
             $this->addFlash('success', 'макет сохранён.');
 
-            return $this->redirectToRoute('app_care_model_index');
+            return $this->redirectToRoute('app_template_index');
         }
 
         return $this->render('template/form.html.twig', [

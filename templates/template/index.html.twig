@@ -1,0 +1,32 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Макеты · Symphony Study{% endblock %}
+
+{% block body %}
+    <div class="page-heading">
+        <div><p class="eyebrow">TEMPLATES</p><h1>Макеты</h1></div>
+        <a class="button button-primary" href="{{ path('app_template_new') }}">Новый макет</a>
+    </div>
+
+    {% if templates is empty %}
+        <section class="panel empty-state"><h3>Создайте первый макет</h3></section>
+    {% else %}
+        <div class="template-grid">
+            {% for template in templates %}
+                <section class="panel template-card">
+                    <div class="section-heading">
+                        <div><code>{{ template.type }}</code><h2>{{ template.fileName }}</h2><h2>{{ template.descriptor }}</h2></div>
+                        <a href="{{ path('app_template_edit', {id: template.id}) }}">Изменить</a>
+                    </div>
+
+
+
+                    <form method="post" action="{{ path('app_template_delete', {id: template.id}) }}" onsubmit="return confirm('Удалить макет?')">
+                        <input type="hidden" name="_token" value="{{ csrf_token('delete-template-' ~ template.id) }}">
+                        <button class="button button-danger button-small" type="submit">Удалить макет</button>
+                    </form>
+                </section>
+            {% endfor %}
+        </div>
+    {% endif %}
+{% endblock %}
